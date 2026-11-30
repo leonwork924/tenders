@@ -162,6 +162,7 @@ def write_json(rows, path: str | Path, meta: dict, source_health: list[dict] | N
     filters by country instead.
     """
     import json
+    from .brief import build_brief
 
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -177,6 +178,7 @@ def write_json(rows, path: str | Path, meta: dict, source_health: list[dict] | N
                 is_new = age_days <= 2
             except ValueError:
                 pass
+        brief = build_brief({**d, "description": d.get("description")})
         items.append({
             "uid": d.get("uid"),
             "score": round(float(d.get("score") or 0), 1),
@@ -194,6 +196,7 @@ def write_json(rows, path: str | Path, meta: dict, source_health: list[dict] | N
             "matched": d.get("matched"),
             "description": _excerpt(d.get("description")),
             "is_new": is_new,
+            "brief": brief,
         })
 
     payload = {
