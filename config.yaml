@@ -35,7 +35,6 @@ sources:
   ted:
     enabled: true
     type: ted
-    lookback_days: 30   # TEMPORARY catch-up (2026-11-30); remove after the next run
     # NB: one FT~() per term - FT~("a" OR "b") behaves like AND on TED.
     # Built by tender_radar.sources.ted.build_expert_query.
     ft_terms:
@@ -232,7 +231,6 @@ sources:
   boamp:
     enabled: true
     type: boamp
-    lookback_days: 30   # TEMPORARY catch-up (2026-11-30); remove after the next run
     page_size: 100
     max_pages: 10
     fail_if_empty_days: 4   # BOAMP publishes hundreds of notices a day: 0 for 4 days = broken
