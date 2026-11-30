@@ -40,6 +40,38 @@ COUNTRY_NAME_OVERRIDES = {
     "YF": "Yougoslavie (ancien code)",
     "ZR": "Congo (RD)",
     "UNI": "Regional / multi-pays",
+    # Non-ISO codes seen in World Bank / OCP feeds (they were shown raw).
+    "CHI": "Chile",
+    "GUA": "Guatemala",
+    "LIB": "Liberia",
+    "ENG": "United Kingdom",
+    "XKS": "Kosovo",
+    "3W": "Regional / multi-pays",
+    "3E": "Regional / multi-pays",
+    "3T": "Regional / multi-pays",
+    "7C": "Regional / multi-pays",
+}
+
+# pycountry returns formal UN names ("Viet Nam", "Korea, Republic of"). Use one
+# short spelling per country so the Country filter and regions.json agree and a
+# country is never split in two entries.
+CANONICAL_NAMES = {
+    "Viet Nam": "Vietnam",
+    "Korea, Republic of": "South Korea",
+    "Korea, Democratic People's Republic of": "North Korea",
+    "Türkiye": "Turkey",
+    "Iran, Islamic Republic of": "Iran",
+    "Taiwan, Province of China": "Taiwan",
+    "Syrian Arab Republic": "Syria",
+    "Lao People's Democratic Republic": "Laos",
+    "Palestine, State of": "Palestine",
+    "Moldova, Republic of": "Moldova",
+    "Czechia": "Czech Republic",
+    "Brunei Darussalam": "Brunei",
+    "Bolivia, Plurinational State of": "Bolivia",
+    "Venezuela, Bolivarian Republic of": "Venezuela",
+    "Tanzania, United Republic of": "Tanzania",
+    "Congo, The Democratic Republic of the": "DR Congo",
 }
 
 
@@ -78,10 +110,10 @@ def _country_name(code: str) -> str:
         elif len(code) == 3:
             country = pycountry.countries.get(alpha_3=code.upper())
         if country:
-            return country.name
+            return CANONICAL_NAMES.get(country.name, country.name)
     except Exception:
         pass
-    return code
+    return CANONICAL_NAMES.get(code, code)
 
 
 def write_history_json(expired_rows, renewal_rows, path: str | Path, meta: dict) -> Path:

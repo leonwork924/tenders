@@ -78,6 +78,59 @@ groups:
       - distruzione documenti riservati
       - deposito archivistico
 
+      # Asia / Middle East / Eurasia -- records management
+      - أرشفة
+      - خدمات الأرشفة
+      - إدارة الوثائق
+      - حفظ الوثائق
+      - إدارة السجلات
+      - حفظ المحفوظات
+      - ارشيف*
+      - arsivleme
+      - arsiv hizmet*
+      - dokuman yonetimi
+      - belge yonetimi
+      - evrak saklama
+      - arsiv yonetimi
+      - pengarsipan
+      - pengelolaan arsip
+      - penyimpanan arsip
+      - manajemen dokumen
+      - jasa kearsipan
+      - pengurusan rekod
+      - pengurusan dokumen
+      - perkhidmatan penyimpanan dokumen
+      - архив*
+      - архивное хранение
+      - хранение документов
+      - архивирование
+      - lưu trữ tài liệu
+      - lưu trữ hồ sơ
+      - quản lý tài liệu
+      - 档案管理
+      - 檔案管理
+      - 档案
+      - 檔案
+      - 文件管理
+      - 档案寄存
+      - 檔案寄存
+      - 文書保管
+      - 文書管理
+      - アーカイブ
+      - 文書保存
+      - 기록물
+      - 기록관리
+      - 문서보관
+      - 문서관리
+      - 아카이브
+      - จัดเก็บเอกสาร
+      - เก็บเอกสาร
+      - จดหมายเหตุ
+      - บริหารจัดการเอกสาร
+      - ארכיון
+      - אחסון מסמכים
+      - ניהול מסמכים
+
   digitisation:
     weight: 4.5
     terms:
@@ -129,6 +182,52 @@ groups:
       - scansione documenti
       - microfilmatura
       - acquisizione digitale
+
+      # Asia / Middle East / Eurasia -- digitisation (specific compounds only: bare 'digital' = IT noise)
+      - رقمنة
+      - رقمنة الوثائق
+      - رقمنة الارشيف
+      - مسح ضوئي للوثائق
+      - تحويل الوثائق الى رقمي
+      - dijitallestirme
+      - dokuman tarama
+      - evrak tarama
+      - arsiv dijitallestirme
+      - sayisallastirma
+      - digitalisasi arsip
+      - digitalisasi dokumen
+      - pemindaian dokumen
+      - alih media
+      - pendigitalan dokumen
+      - pendigitalan rekod
+      - оцифровк*
+      - сканирование документов
+      - сканирование архив*
+      - số hóa tài liệu
+      - số hóa hồ sơ
+      - số hóa tài liệu lưu trữ
+      - 档案数字化
+      - 檔案數位化
+      - 档案数位化
+      - 文档数字化
+      - 文件數位化
+      - 文件数字化
+      - 文书数字化
+      - 數位化掃描
+      - 扫描服务
+      - 文書の電子化
+      - 書類の電子化
+      - 資料のデジタル化
+      - スキャニング
+      - 문서 전산화
+      - 기록물 전산화
+      - 디지털화
+      - 스캐닝
+      - แปลงเอกสารเป็นดิจิทัล
+      - สแกนเอกสาร
+      - แปลงเอกสาร
+      - סריקת מסמכים
+      - דיגיטציה
 
   av_media:
     weight: 4.5
@@ -230,6 +329,47 @@ groups:
       - progettazione di mostre
       - conservazione preventiva
       - monumento storico
+
+      # Asia / Middle East / Eurasia -- heritage and museums
+      - متحف
+      - متاحف
+      - التراث الثقافي
+      - ترميم المخطوطات
+      - ترميم الاثار
+      - muze*
+      - kulturel miras
+      - restorasyon
+      - kulturel varlik*
+      - cagar budaya
+      - pemugaran
+      - konservasi koleksi
+      - pemuliharaan warisan
+      - музей
+      - музейн*
+      - реставрация
+      - объект* культурного наследия
+      - bảo tàng
+      - di sản văn hóa
+      - trùng tu di tích
+      - 博物馆
+      - 博物館
+      - 文物保护
+      - 文物保護
+      - 文化遗产
+      - 文化遺產
+      - 文物修复
+      - 博物館
+      - 美術館
+      - 文化財
+      - 文化財保存
+      - 박물관
+      - 문화재
+      - 미술관
+      - พิพิธภัณฑ์
+      - โบราณสถาน
+      - โบราณวัตถุ
+      - מוזיאון
+      - שימור מורשת
 
   mobility:
     weight: 5.0
@@ -747,6 +887,56 @@ groups:
       - logistiklosungen fur unternehmen
       - dienstleistungen fur unternehmenstransitionen
 
+      # Asia / Middle East / Eurasia -- relocation and removals
+      - نقل الاثاث
+      - نقل العفش
+      - خدمات نقل الاثاث
+      - نقل المكاتب
+      - خدمات الترحيل
+      - نقل وتخزين الاثاث
+      - ofis tasima
+      - esya tasima
+      - tasinma hizmet*
+      - tasima ve depolama
+      - jasa pindahan
+      - pindah kantor
+      - jasa pengangkutan barang pindahan
+      - perkhidmatan pindah
+      - pemindahan pejabat
+      - pengangkutan barang rumah
+      - услуги по переезду
+      - офисный переезд
+      - перевозка имущества
+      - переезд офис*
+      - перевозка мебели
+      - dịch vụ chuyển nhà
+      - chuyển văn phòng
+      - dịch vụ chuyển văn phòng
+      - chuyển nhà
+      - 搬家服务
+      - 搬家服務
+      - 搬迁服务
+      - 搬遷服務
+      - 办公室搬迁
+      - 辦公室搬遷
+      - 搬運服務
+      - 搬运服务
+      - 引越
+      - 引っ越し
+      - 事務所移転
+      - オフィス移転
+      - 移転作業
+      - 사무실 이전
+      - 이삿짐
+      - 이전 용역
+      - บริการขนย้าย
+      - ย้ายสำนักงาน
+      - ขนย้ายเฟอร์นิเจอร์
+      - บริการย้ายบ้าน
+      - העברת משרדים
+      - שירותי הובלה
+      - שירותי העברה
+
   fine_art:
     weight: 5.0
     terms:
@@ -796,6 +986,37 @@ groups:
       - trasporto di opere d'arte
       - imballaggio di opere d'arte
       - movimentazione opere d'arte
+
+      # Asia / Middle East / Eurasia -- fine art handling
+      - نقل الاعمال الفنية
+      - الاعمال الفنية
+      - اعمال فنية
+      - نقل التحف
+      - sanat eserleri
+      - sanat eseri tasima
+      - muze esyasi
+      - karya seni
+      - pengangkutan karya seni
+      - произведения искусства
+      - произведений искусства
+      - перевозка произведений искусства
+      - tác phẩm nghệ thuật
+      - vận chuyển tác phẩm nghệ thuật
+      - 艺术品运输
+      - 藝術品運輸
+      - 艺术品
+      - 藝術品
+      - 艺术品运输服务
+      - 藝術品運送
+      - 美術品輸送
+      - 美術品
+      - 美術品梱包
+      - 미술품
+      - 미술품 운송
+      - งานศิลปะ
+      - ขนย้ายงานศิลปะ
+      - יצירות אמנות
+      - הובלת יצירות אמנות
 
   hospitality:
     weight: 4.0
@@ -1045,3 +1266,33 @@ buyer_boost:
   "ministerio das relacoes exteriores": 10.0
   "ministerio dos negocios estrangeiros": 10.0
   "embaixada": 8.0
+  # Asia / Middle East / Eurasia (foreign ministries and embassies, local script)
+  "وزارة الخارجية": 10.0
+  "سفارة": 8.0
+  "القنصلية العامة": 7.0
+  "disisleri bakanligi": 10.0
+  "buyukelcilig": 8.0
+  "baskonsolosluk": 7.0
+  "kementerian luar negeri": 10.0
+  "kedutaan besar": 8.0
+  "kedutaan": 8.0
+  "министерство иностранных дел": 10.0
+  "посольство": 8.0
+  "генеральное консульство": 7.0
+  "bộ ngoại giao": 10.0
+  "đại sứ quán": 8.0
+  "lãnh sự quán": 7.0
+  "外交部": 10.0
+  "大使馆": 8.0
+  "大使館": 8.0
+  "领事馆": 7.0
+  "領事館": 7.0
+  "外務省": 10.0
+  "総領事館": 7.0
+  "외교부": 10.0
+  "대사관": 8.0
+  "총영사관": 7.0
+  "กระทรวงการต่างประเทศ": 10.0
+  "สถานเอกอัครราชทูต": 8.0
+  "משרד החוץ": 10.0
+  "שגרירות": 8.0

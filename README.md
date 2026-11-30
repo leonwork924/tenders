@@ -60,6 +60,33 @@ The official government portals are the opposite case: TED, Find a Tender and
 eTenders publish open data and explicitly want it reused. Those are safe to poll
 daily, and they're also the *primary* sources most of the aggregators resell.
 
+### Asia, Middle East and Oceania coverage
+
+| Source | Route | Notes |
+|---|---|---|
+| **ADB** (Asian Development Bank) | RSS (3 feeds) | Already enabled |
+| **AIIB** (Asian Infrastructure Investment Bank) | RSS: project + corporate procurement | Added Nov 2026, official feeds from aiib.org/en/rss |
+| **AusTender** (Australia) | OCP Data Registry id 19 (`australia_austender`) | Replaces the disabled direct adapter |
+| **Moldova mTender** | OCP Data Registry id 34 | Added Nov 2026 |
+| **Taiwan** (AAC), **Thailand** (BMA) | OCP Data Registry (ids 160, 158) | Already enabled; their titles are in Chinese / Thai, now scored (see below) |
+| **World Bank**, **UNDP**, **SAM.gov** (US embassies) | API / RSS | Already enabled; cover most of South/Central/South-East Asia and the Gulf |
+| **KONEPS** (Korea) | Official API, free `data.go.kr` key | Disabled until `KONEPS_SERVICE_KEY` is set as a secret |
+| EBRD, IsDB, Etimad (Saudi), GeBIZ, PhilGEPS, Japan, India CPPP... | No open feed or API found / terms unclear | Not scraped; use `inbox/` with an exported CSV if you subscribe |
+
+Indonesia (ICW, OCP id 101) and Georgia (OpenTender, id 52) are *not* enabled:
+their newest published snapshot is 2025, so everything would already be closed.
+Re-check at <https://data.open-contracting.org/> from time to time.
+
+**Scoring in local languages.** `tools/keywords_manual.yaml` now carries terms
+(archiving, digitisation, relocation, heritage, fine art, plus foreign
+ministry / embassy buyers) in Arabic, Turkish, Indonesian/Malay, Russian,
+Vietnamese, Chinese (simplified + traditional), Japanese, Korean, Thai and
+Hebrew. Chinese, Japanese, Korean and Thai have no spaces between words, so
+those terms are matched as substrings (`tender_radar/normalize.py`).
+Re-run `python tools/import_keywords.py` after editing the file, and
+`python tools/build_regions.py` after adding a source in a new part of the world.
+Tests: `python -m pytest tests`.
+
 ### Other sources worth adding
 
 Free and official, in rough order of relevance to your sectors:

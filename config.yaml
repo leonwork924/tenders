@@ -99,6 +99,15 @@ sources:
     - name: ADB advanced notices
       url: http://feeds.feedburner.com/adb-advanced-notices
       country: ''
+    # Asian Infrastructure Investment Bank -- official RSS feeds listed at
+    # aiib.org/en/rss (project procurement = bids for AIIB-financed projects
+    # across Asia, Middle East and Central Asia; corporate = AIIB's own buying).
+    - name: AIIB project procurement
+      url: https://www.aiib.org/en/rss/aiib-project-procurements-rss.xml
+      country: ''
+    - name: AIIB corporate procurement
+      url: https://www.aiib.org/en/rss/aiib-corporate-procurements-rss.xml
+      country: ''
   csv_inbox:
     enabled: true
     type: csv_inbox
@@ -450,6 +459,27 @@ sources:
     country: HR
     max_records: 20000
     default_currency: EUR
+
+  # Asia-Pacific / Eurasia additions. Registry ids and the presence of a
+  # current-year snapshot were checked on data.open-contracting.org
+  # (Nov 2026). Indonesia (ICW, id 101) and Georgia (OpenTender, id 52) were
+  # left out on purpose: their newest snapshot is 2025, so every record would
+  # be past its deadline.
+  australia_austender:
+    enabled: true
+    type: ocp_registry
+    registry_id: 19
+    country: AU
+    max_records: 20000
+    default_currency: AUD
+
+  moldova_mtender:
+    enabled: true
+    type: ocp_registry
+    registry_id: 34
+    country: MD
+    max_records: 20000
+    default_currency: MDL
 
   sam_gov:
     enabled: true

@@ -34,6 +34,10 @@ groups:
   - archivo
   - archivo diplomatico
   - archivos
+  - arsiv hizmet*
+  - arsiv yonetimi
+  - arsivleme
+  - belge yonetimi
   - chancellerie
   - chancery archive*
   - classement d'archives
@@ -57,6 +61,7 @@ groups:
   - document management
   - document preservation
   - document storage
+  - dokuman yonetimi
   - ecm
   - edms
   - electronic archiving
@@ -64,6 +69,7 @@ groups:
   - electronic records management
   - electronic records management system
   - enterprise content management
+  - evrak saklama
   - file management
   - file storage
   - filing system*
@@ -77,14 +83,25 @@ groups:
   - gestion electronique de document*
   - gestione documentale
   - information management
+  - jasa kearsipan
+  - luu tru ho so
+  - luu tru tai lieu
+  - manajemen dokumen
   - off-site archiving
   - off-site storage facility
   - off-site warehouse
   - offsite document storage
   - offsite storage
   - on-site storage
+  - pengarsipan
+  - pengelolaan arsip
+  - pengurusan dokumen
+  - pengurusan rekod
+  - penyimpanan arsip
+  - perkhidmatan penyimpanan dokumen
   - physical records management
   - physical records storage
+  - quan ly tai lieu
   - recolement
   - records center
   - records centre
@@ -101,11 +118,45 @@ groups:
   - traitement d'archives
   - versement* d'archives
   - warehouse storage for records
+  - архив*
+  - хранение документов
+  - אחסון מסמכים
+  - ארכיון
+  - ניהול מסמכים
+  - ادارة السجلات
+  - ادارة الوثايق
+  - ارشفة
+  - ارشيف*
+  - حفظ المحفوظات
+  - حفظ الوثايق
+  - خدمات الارشفة
+  - จดหมายเหต
+  - จัดเก็บเอกสาร
+  - บริหารจัดการเอกสาร
+  - เก็บเอกสาร
+  - 기록관리
+  - 기록물
+  - 문서관리
+  - 문서보관
+  - 아카이브
+  - アーカイフ
+  - 文件管理
+  - 文書保存
+  - 文書保管
+  - 文書管理
+  - 档案
+  - 档案寄存
+  - 档案管理
+  - 檔案
+  - 檔案寄存
+  - 檔案管理
 - name: digitisation
   weight: 4.5
   terms:
   - 3d digitization
   - acquisizione digitale
+  - alih media
+  - arsiv dijitallestirme
   - born-digital
   - bulk scanning
   - captura de imagenes
@@ -113,6 +164,8 @@ groups:
   - data migration
   - dematerialisation
   - digital conversion
+  - digitalisasi arsip
+  - digitalisasi dokumen
   - digitalisation
   - digitalisier*
   - digitalizacion
@@ -137,15 +190,18 @@ groups:
   - digitization of objects
   - digitization of picture
   - digitization service*
+  - dijitallestirme
   - document digitisation
   - document digitization
   - document imaging
   - document scanning
   - document scanning services
+  - dokuman tarama
   - erfassung von dokumenten
   - escaneo
   - escaneo de documentos
   - escaneo masivo
+  - evrak tarama
   - high resolution scanning
   - image capture
   - image capturing
@@ -158,14 +214,51 @@ groups:
   - numerisation de documents
   - numerisation de masse
   - paper to digital
+  - pemindaian dokumen
+  - pendigitalan dokumen
+  - pendigitalan rekod
   - reconnaissance de caracteres
   - records digitization
   - saisie de donnees
+  - sayisallastirma
   - scan-on-demand
   - scannen
   - scanning
   - scansione
   - scansione documenti
+  - so hoa ho so
+  - so hoa tai lieu
+  - so hoa tai lieu luu tru
+  - оцифровк*
+  - сканирование архив*
+  - сканирование документов
+  - דיגיטציה
+  - סריקת מסמכים
+  - تحويل الوثايق الى رقمي
+  - رقمنة
+  - رقمنة الارشيف
+  - رقمنة الوثايق
+  - مسح ضويي للوثايق
+  - สแกนเอกสาร
+  - แปลงเอกสาร
+  - แปลงเอกสารเป็นดิจิทัล
+  - 기록물 전산화
+  - 디지털화
+  - 문서 전산화
+  - 스캐닝
+  - スキャニンク
+  - 扫描服务
+  - 數位化掃描
+  - 文书数字化
+  - 文件数字化
+  - 文件數位化
+  - 文書の電子化
+  - 文档数字化
+  - 書類の電子化
+  - 档案数位化
+  - 档案数字化
+  - 檔案數位化
+  - 資料のテシタル化
 - name: av_media
   weight: 4.5
   terms:
@@ -230,6 +323,8 @@ groups:
   - allestimento museale
   - archival document*
   - archive collection*
+  - bao tang
+  - cagar budaya
   - coleccion museistica
   - colecciones museisticas
   - collection management
@@ -241,6 +336,7 @@ groups:
   - conservation-restauration
   - conservazione preventiva
   - cultural heritage
+  - di san van hoa
   - diseno de exposicion
   - display design
   - exhibition design
@@ -251,6 +347,9 @@ groups:
   - heritage collection*
   - heritage monument
   - historical document*
+  - konservasi koleksi
+  - kulturel miras
+  - kulturel varlik*
   - library collection*
   - manuscripts
   - monumento historico
@@ -261,11 +360,14 @@ groups:
   - museum collection*
   - museum exhibition*
   - museum service*
+  - muze*
   - numerisation 3d
   - patrimoine
   - patrimonio
   - patrimonio cultural
   - patrimonio culturale
+  - pemugaran
+  - pemuliharaan warisan
   - permanent exhibition
   - photogrammetrie
   - preservation of collections
@@ -276,9 +378,38 @@ groups:
   - restauration d'oeuvre*
   - restauration du patrimoine
   - restauro del patrimonio
+  - restorasyon
   - scan to bim
   - scanner laser
   - temporary exhibition
+  - trung tu di tich
+  - музеи
+  - музеин*
+  - объект* культурного наследия
+  - реставрация
+  - מוזיאון
+  - שימור מורשת
+  - التراث الثقافي
+  - ترميم الاثار
+  - ترميم المخطوطات
+  - متاحف
+  - متحف
+  - พิพิธภัณฑ์
+  - โบราณวัตถ
+  - โบราณสถาน
+  - 문화재
+  - 미술관
+  - 박물관
+  - 博物館
+  - 博物馆
+  - 文化財
+  - 文化財保存
+  - 文化遗产
+  - 文化遺產
+  - 文物保护
+  - 文物保護
+  - 文物修复
+  - 美術館
 - name: mobility
   weight: 5.0
   terms:
@@ -322,6 +453,8 @@ groups:
   - buroumzugsdienstleistungen
   - business moving
   - business transition services
+  - chuyen nha
+  - chuyen van phong
   - collection relocation
   - commercial relocation
   - commercial removal*
@@ -349,6 +482,8 @@ groups:
   - demenageur*
   - destination assistance
   - destination services
+  - dich vu chuyen nha
+  - dich vu chuyen van phong
   - diensten voor bedrijfstransitie
   - diensten voor het zoeken naar vastgoed
   - diensten voor internationale mobiliteit
@@ -377,6 +512,7 @@ groups:
   - employee relocation tender
   - empresa de mudanzas
   - enterprise logistics
+  - esya tasima
   - expat relocation services
   - expatriate management
   - expatriate relocation
@@ -446,6 +582,8 @@ groups:
   - internationaler umzug von haushaltsgutern
   - internationaler unternehmensumzug
   - it equipment relocation
+  - jasa pengangkutan barang pindahan
+  - jasa pindahan
   - kantoorverhuizing
   - kantoorverhuizingen
   - kantoorverhuizingsdiensten
@@ -500,6 +638,7 @@ groups:
   - office removal
   - office removals
   - offre de relocation
+  - ofis tasima
   - ondersteuning bij huurcontracten
   - ondersteuning bij immigratie
   - ondersteuning bij werknemersverhuizing
@@ -512,8 +651,12 @@ groups:
   - orientierung vor ort
   - orientierungsdienste
   - packing and unpacking services
+  - pemindahan pejabat
+  - pengangkutan barang rumah
+  - perkhidmatan pindah
   - personeelsmobiliteit
   - personeelsverhuizing
+  - pindah kantor
   - prestation* de demenagement
   - property search services
   - raamovereenkomst voor relocatie
@@ -604,6 +747,8 @@ groups:
   - stockage temporaire
   - storage services
   - talent mobility
+  - tasima ve depolama
+  - tasinma hizmet*
   - temporary accommodation
   - temporary housing
   - temporary storage
@@ -699,6 +844,10 @@ groups:
   - обществена поръчка за релокация
   - ориентация в раиона
   - оферта за релокация
+  - офисныи переезд
+  - перевозка имущества
+  - перевозка мебели
+  - переезд офис*
   - подкрепа при имиграция
   - превоз на домакински вещи
   - преместване и съхранение
@@ -754,8 +903,38 @@ groups:
   - услуги за търсене на училище
   - услуги за установяване
   - услуги по опаковане и разопаковане
+  - услуги по переезду
   - услуги по преместване на лаборатории
   - услуги по преместване на офиси
+  - העברת משרדים
+  - שירותי הובלה
+  - שירותי העברה
+  - خدمات الترحيل
+  - خدمات نقل الاثاث
+  - نقل الاثاث
+  - نقل العفش
+  - نقل المكاتب
+  - نقل وتخزين الاثاث
+  - ขนยายเฟอร์นิเจอร์
+  - บริการขนยาย
+  - บริการยายบาน
+  - ยายสํานักงาน
+  - 사무실 이전
+  - 이삿짐
+  - 이전 용역
+  - オフィス移転
+  - 事務所移転
+  - 办公室搬迁
+  - 引っ越し
+  - 引越
+  - 搬家服务
+  - 搬家服務
+  - 搬迁服务
+  - 搬运服务
+  - 搬運服務
+  - 搬遷服務
+  - 移転作業
+  - 辦公室搬遷
 - name: fine_art
   weight: 5.0
   terms:
@@ -778,24 +957,53 @@ groups:
   - fine art handling
   - fine art transport*
   - imballaggio di opere d'arte
+  - karya seni
   - manejo de obras de arte
   - manipulation d'oeuvre*
   - movimentazione opere d'arte
   - museum collection transport*
   - museum transport*
+  - muze esyasi
   - obra de arte
   - obras de arte
   - oeuvre* d'art
   - opera d'arte
   - opere d'arte
+  - pengangkutan karya seni
   - regie d'oeuvre*
+  - sanat eseri tasima
+  - sanat eserleri
   - soclage
   - specialist art transport*
+  - tac pham nghe thuat
   - transport d'oeuvre*
   - transporte de arte
   - transporte de obras de arte
   - trasporto di opere d'arte
+  - van chuyen tac pham nghe thuat
   - works of art
+  - перевозка произведении искусства
+  - произведении искусства
+  - произведения искусства
+  - הובלת יצירות אמנות
+  - יצירות אמנות
+  - اعمال فنية
+  - الاعمال الفنية
+  - نقل الاعمال الفنية
+  - نقل التحف
+  - ขนยายงานศิลปะ
+  - งานศิลปะ
+  - 미술품
+  - 미술품 운송
+  - 美術品
+  - 美術品梱包
+  - 美術品輸送
+  - 艺术品
+  - 艺术品运输
+  - 艺术品运输服务
+  - 藝術品
+  - 藝術品運輸
+  - 藝術品運送
 - name: hospitality
   weight: 4.0
   terms:
@@ -968,3 +1176,32 @@ buyer_boost:
   ministerio das relacoes exteriores: 10.0
   ministerio dos negocios estrangeiros: 10.0
   embaixada: 8.0
+  وزارة الخارجية: 10.0
+  سفارة: 8.0
+  القنصلية العامة: 7.0
+  disisleri bakanligi: 10.0
+  buyukelcilig: 8.0
+  baskonsolosluk: 7.0
+  kementerian luar negeri: 10.0
+  kedutaan besar: 8.0
+  kedutaan: 8.0
+  министерство иностранных дел: 10.0
+  посольство: 8.0
+  генеральное консульство: 7.0
+  bo ngoai giao: 10.0
+  đai su quan: 8.0
+  lanh su quan: 7.0
+  外交部: 10.0
+  大使馆: 8.0
+  大使館: 8.0
+  领事馆: 7.0
+  領事館: 7.0
+  外務省: 10.0
+  総領事館: 7.0
+  외교부: 10.0
+  대사관: 8.0
+  총영사관: 7.0
+  กระทรวงการตางประเทศ: 10.0
+  สถานเอกอัครราชทต: 8.0
+  משרד החוץ: 10.0
+  שגרירות: 8.0

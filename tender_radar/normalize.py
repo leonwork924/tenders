@@ -33,6 +33,15 @@ def normalise_text(text: Optional[str]) -> str:
     return _WS.sub(" ", text).strip()
 
 
+# Scripts written without spaces between words (Chinese, Japanese, Thai, Lao,
+# Khmer, Myanmar) or with attached particles (Korean). A "word boundary" is
+# meaningless there -- the neighbouring characters are also \w -- so terms
+# in these scripts are matched as plain substrings.
+_UNSPACED = re.compile(
+    "[\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff\u3040-\u30ff\u3400-\u4dbf"
+    "\u4e00-\u9fff\uf900-\ufaff\uac00-\ud7af\u1100-\u11ff]")
+
+
 def compile_term(term: str) -> re.Pattern:
     """Turn a config term into a word-boundary regex.
 
@@ -47,6 +56,8 @@ def compile_term(term: str) -> re.Pattern:
     parts = [re.escape(p) for p in term.split(" ") if p]
     if not parts:
         return re.compile(r"(?!x)x")  # never matches
+    if _UNSPACED.search(term):
+        return re.compile(r"\s*".join(parts) + (r"\w*" if wildcard else ""))
     body = r"\s+".join(parts)
     tail = r"\w*" if wildcard else ""
     return re.compile(rf"(?<!\w){body}{tail}(?!\w)")
