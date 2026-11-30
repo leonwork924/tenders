@@ -25,3 +25,21 @@ def test_poland_row():
                      "cpvCode": "48000000-8 (Pakiety)", "publicationDate": "2026-11-27T05:46:40Z",
                      "submittingOffersDate": "2026-12-07T10:00:00Z"})
     assert t.cpv == "48000000" and str(t.deadline) == "2026-12-07" and t.url.endswith("ocds-148610-1")
+
+
+def test_canada_row():
+    from tender_radar.sources.regional import CanadaBuysSource
+    s = CanadaBuysSource("canadabuys", {}, RUN)
+    t = s.parse_row({"title-titre-eng": "Records digitisation", "referenceNumber-numeroReference": "MX-1",
+                     "tenderStatus-appelOffresStatut-eng": "Open", "tenderClosingDate-appelOffresDateCloture": "2026-12-21T14:00:00",
+                     "noticeURL-URLavis-eng": "https://x/y", "amendmentNumber-numeroModification": "002"})
+    assert t.country == "CA" and str(t.deadline) == "2026-12-21" and "amend. 002" in t.raw_ref
+    assert s.parse_row({"title-titre-eng": "x", "referenceNumber-numeroReference": "2", "tenderStatus-appelOffresStatut-eng": "Cancelled"}) is None
+
+
+def test_pncp_row():
+    from tender_radar.sources.regional import PncpBrazilSource
+    s = PncpBrazilSource("pncp_brazil", {}, RUN)
+    t = s.parse_row({"numeroControlePNCP": "12345678000199-1-000042/2026", "objetoCompra": "Serviço de arquivo",
+                     "orgaoEntidade": {"razaoSocial": "Prefeitura"}, "dataEncerramentoProposta": "2026-12-10T10:00:00", "valorTotalEstimado": 1000.0})
+    assert t.url.endswith("/12345678000199/2026/42") and t.currency == "BRL"

@@ -158,3 +158,85 @@ class PolandBzpSource(Source):
             published=_d(r.get("publicationDate")), deadline=_d(r.get("submittingOffersDate")),
             currency="PLN", language="pl", raw_ref=str(r.get("bzpNumber") or ""),
         )
+
+
+class CanadaBuysSource(Source):
+    """CanadaBuys open tender notices (daily CSV, open notices only)."""
+
+    URL = "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv"
+
+    def fetch(self) -> list[Tender]:
+        import csv
+        import io
+        raw = self.get(self.settings.get("url", self.URL)).content.decode("utf-8-sig", "replace")
+        out = []
+        for row in csv.DictReader(io.StringIO(raw)):
+            t = self.parse_row(row)
+            if t:
+                out.append(t)
+        log.info("CanadaBuys: %s notices", len(out))
+        return out
+
+    def parse_row(self, r: dict):
+        if (r.get("tenderStatus-appelOffresStatut-eng") or "Open").strip().lower() != "open":
+            return None
+        title = (r.get("title-titre-eng") or r.get("title-titre-fra") or "").strip()
+        ref = (r.get("referenceNumber-numeroReference") or "").strip()
+        if not title or not ref:
+            return None
+        amend = (r.get("amendmentNumber-numeroModification") or "0").strip()
+        desc = (r.get("tenderDescription-descriptionAppelOffres-eng") or "")[:8000]
+        return Tender(
+            source=self.name, source_id=ref, title=title,
+            url=r.get("noticeURL-URLavis-eng") or "https://canadabuys.canada.ca/en/tender-opportunities",
+            buyer=(r.get("contractingEntityName-nomEntitContractante-eng") or "").strip(),
+            country="CA", description=desc,
+            cpv=(r.get("unspsc") or "").strip(),
+            published=_d(r.get("publicationDate-datePublication")),
+            deadline=_d(r.get("tenderClosingDate-appelOffresDateCloture")),
+            currency="CAD", language="en", raw_ref=(r.get("solicitationNumber-numeroSollicitation") or ref) + (f" (amend. {amend})" if amend not in ("", "0", "000") else ""),
+        )
+
+
+class PncpBrazilSource(Source):
+    """Brazil PNCP: contracting processes still open for proposals."""
+
+    URL = "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta"
+
+    def fetch(self) -> list[Tender]:
+        max_pages = int(self.settings.get("max_pages", 20))
+        size = int(self.settings.get("page_size", 50))
+        horizon = (date.today() + timedelta(days=int(self.settings.get("horizon_days", 90)))).strftime("%Y%m%d")
+        out = []
+        for page in range(1, max_pages + 1):
+            resp = self.get(self.URL, params={"dataFinal": horizon, "pagina": page, "tamanhoPagina": size})
+            if resp.status_code == 204 or not resp.content:
+                break
+            data = resp.json()
+            rows = data.get("data") or []
+            for r in rows:
+                t = self.parse_row(r)
+                if t:
+                    out.append(t)
+            if not rows or page >= int(data.get("totalPaginas") or 1):
+                break
+        log.info("PNCP Brazil: %s notices", len(out))
+        return out
+
+    def parse_row(self, r: dict):
+        ctrl = r.get("numeroControlePNCP")
+        title = (r.get("objetoCompra") or "").strip()
+        if not ctrl or not title:
+            return None
+        url = r.get("linkSistemaOrigem") or ""
+        m = ctrl.split("-")
+        if len(m) == 3 and "/" in m[2]:  # CNPJ-1-SEQ/ANO
+            seq, ano = m[2].split("/")
+            url = f"https://pncp.gov.br/app/editais/{m[0]}/{ano}/{int(seq)}"
+        org = (r.get("orgaoEntidade") or {}).get("razaoSocial") or ""
+        return Tender(
+            source=self.name, source_id=ctrl, title=title, url=url or "https://pncp.gov.br/app/editais",
+            buyer=org.strip(), country="BR", description=(r.get("informacaoComplementar") or "")[:4000],
+            published=_d(r.get("dataPublicacaoPncp")), deadline=_d(r.get("dataEncerramentoProposta")),
+            value=r.get("valorTotalEstimado"), currency="BRL", language="pt", raw_ref=str(r.get("numeroCompra") or ""),
+        )

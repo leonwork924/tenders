@@ -533,3 +533,222 @@ sources:
     country: GR
     max_records: 20000
     default_currency: EUR
+  ukraine_prozorro_ocp:
+    enabled: true
+    type: ocp_registry
+    registry_id: 154
+    country: UA
+    max_records: 30000
+    default_currency: UAH
+  slovenia_mju:
+    enabled: true
+    type: ocp_registry
+    registry_id: 82
+    country: SI
+    max_records: 20000
+    default_currency: EUR
+  albania_ppc:
+    enabled: true
+    type: ocp_registry
+    registry_id: 134
+    country: AL
+    max_records: 20000
+    default_currency: ALL
+  georgia_spa:
+    enabled: true
+    type: ocp_registry
+    registry_id: 24
+    country: GE
+    max_records: 20000
+    default_currency: GEL
+  kyrgyzstan_mf:
+    enabled: true
+    type: ocp_registry
+    registry_id: 29
+    country: KG
+    max_records: 20000
+    default_currency: KGS
+  nepal_ppmo:
+    enabled: true
+    type: ocp_registry
+    registry_id: 36
+    country: NP
+    max_records: 20000
+    default_currency: NPR
+  panama_dgcp:
+    enabled: true
+    type: ocp_registry
+    registry_id: 120
+    country: PA
+    max_records: 30000
+    default_currency: PAB
+  colombia_cce:
+    enabled: true
+    type: ocp_registry
+    registry_id: 61
+    country: CO
+    max_records: 30000
+    default_currency: COP
+  canada_quebec:
+    enabled: true
+    type: ocp_registry
+    registry_id: 79
+    country: CA
+    max_records: 20000
+    default_currency: CAD
+  canada_montreal:
+    enabled: true
+    type: ocp_registry
+    registry_id: 21
+    country: CA
+    max_records: 20000
+    default_currency: CAD
+  portugal_impic:
+    enabled: true
+    type: ocp_registry
+    registry_id: 38
+    country: PT
+    max_records: 20000
+    default_currency: EUR
+  tanzania_pprra:
+    enabled: true
+    type: ocp_registry
+    registry_id: 152
+    country: TZ
+    max_records: 20000
+    default_currency: TZS
+  uk_find_a_tender:
+    enabled: true
+    type: ocp_registry
+    registry_id: 41
+    country: GB
+    max_records: 20000
+    default_currency: GBP
+  australia_nsw:
+    enabled: true
+    type: ocp_registry
+    registry_id: 11
+    country: AU
+    max_records: 20000
+    default_currency: AUD
+  south_africa_nt:
+    enabled: true
+    type: ocp_registry
+    registry_id: 143
+    country: ZA
+    max_records: 20000
+    default_currency: ZAR
+  peru_perucompras:
+    enabled: true
+    type: ocp_registry
+    registry_id: 78
+    country: PE
+    max_records: 20000
+    default_currency: PEN
+  ecuador_sercop:
+    enabled: true
+    type: ocp_registry
+    registry_id: 110
+    country: EC
+    max_records: 30000
+    default_currency: USD
+  mexico_cdmx:
+    enabled: true
+    type: ocp_registry
+    registry_id: 111
+    country: MX
+    max_records: 20000
+    default_currency: MXN
+  mexico_guadalajara:
+    enabled: true
+    type: ocp_registry
+    registry_id: 148
+    country: MX
+    max_records: 20000
+    default_currency: MXN
+  mexico_nuevoleon:
+    enabled: true
+    type: ocp_registry
+    registry_id: 149
+    country: MX
+    max_records: 20000
+    default_currency: MXN
+  spain_zaragoza:
+    enabled: true
+    type: ocp_registry
+    registry_id: 1
+    country: ES
+    max_records: 20000
+    default_currency: EUR
+  indonesia_icw:
+    enabled: true
+    type: ocp_registry
+    registry_id: 101
+    country: ID
+    max_records: 20000
+    default_currency: IDR
+  india_himachal:
+    enabled: true
+    type: ocp_registry
+    registry_id: 77
+    country: IN
+    max_records: 20000
+    default_currency: INR
+  india_assam:
+    enabled: true
+    type: ocp_registry
+    registry_id: 131
+    country: IN
+    max_records: 20000
+    default_currency: INR
+  honduras_sefin:
+    enabled: true
+    type: ocp_registry
+    registry_id: 123
+    country: HN
+    max_records: 20000
+    default_currency: HNL
+  kenya_makueni:
+    enabled: true
+    type: ocp_registry
+    registry_id: 13
+    country: KE
+    max_records: 20000
+    default_currency: KES
+  italy_anac:
+    enabled: true
+    type: ocp_registry
+    registry_id: 117
+    country: IT
+    max_records: 30000
+    default_currency: EUR
+  us_portland:
+    enabled: true
+    type: ocp_registry
+    registry_id: 155
+    country: US
+    max_records: 20000
+    default_currency: USD
+  nigeria_oyo:
+    enabled: true
+    type: ocp_registry
+    registry_id: 106
+    country: NG
+    max_records: 20000
+    default_currency: NGN
+  nigeria_edo:
+    enabled: true
+    type: ocp_registry
+    registry_id: 102
+    country: NG
+    max_records: 20000
+    default_currency: NGN
+  canadabuys:
+    enabled: true
+    type: canadabuys
+  pncp_brazil:
+    enabled: true
+    type: pncp_brazil
+    max_pages: 20
+    page_size: 50
+    horizon_days: 90

@@ -14,7 +14,7 @@ from .international import AusTenderSource, SecopColombiaSource, AnacItalySource
 from .open_sources import OcpRegistrySource, MtenderSource, TanzaniaNestLiveSource
 from .sam_gov import SamGovSource
 from .simap import SimapSource
-from .regional import EtimadSource, TenderNedSource, PolandBzpSource
+from .regional import EtimadSource, TenderNedSource, PolandBzpSource, CanadaBuysSource, PncpBrazilSource
 
 SOURCE_ALIASES = {
     "paraguay_dncp": "paraguay_dncp",
@@ -53,6 +53,8 @@ REGISTRY = {
     "etimad": EtimadSource,
     "tenderned": TenderNedSource,
     "poland_bzp": PolandBzpSource,
+    "canadabuys": CanadaBuysSource,
+    "pncp_brazil": PncpBrazilSource,
 }
 
 
