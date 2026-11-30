@@ -279,7 +279,12 @@ groups:
   heritage:
     weight: 4.5
     terms:
-      - patrimoine
+      - patrimoine culturel
+      - patrimoine mobilier
+      - patrimoine historique
+      - patrimoine museal
+      - patrimoine archivistique
+      - patrimoine ecrit
       - conservation preventive
       - conservation-restauration
       - restauration du patrimoine
@@ -1159,6 +1164,22 @@ rewrite:
 negative:
   weight: -7.0
   terms:
+    # added 2026-11-30 after reviewing the shortlist (noise)
+    - patrimoine bati
+    - patrimoine immobilier
+    - patrimoine communal
+    - patrimoine de l'office
+    - audio-visual equipment
+    - audiovisual equipment
+    - audio visual equipment
+    - equipements audiovisuels
+    - audiovisual systems
+    - audio visual systems
+    - conference room*
+    - av-utrustning
+    - cell phone*
+    - interactive whiteboard*
+    - fuel
     # "removal" is the worst offender in this sector
     - asbestos removal
     - removal of asbestos
@@ -1212,8 +1233,8 @@ cpv_boost:
   "98392000": 12.0   # Relocation services
   "79995100": 12.0   # Archiving services
   "79999100": 10.0   # Scanning services
-  "92522": 8.0       # Preservation of exhibits / historical sites
-  "92521": 8.0       # Museum services
+  "92522": 6.0       # Preservation of exhibits / historical sites
+  "92521": 6.0       # Museum services
   "79995000": 6.0    # Library management
   "45454100": 6.0    # Restoration work
   "63120000": 5.0    # Storage and warehousing
@@ -1242,63 +1263,63 @@ cpv_boost:
 # ---------------------------------------------------------------------------
 buyer_boost:
   # English
-  "ministry of foreign affairs": 10.0
-  "foreign commonwealth": 10.0
-  "foreign office": 8.0
-  "department of state": 8.0
-  "diplomatic service": 8.0
-  "embassy of": 8.0
-  "consulate general": 7.0
-  "high commission": 7.0
+  "ministry of foreign affairs": 5.0
+  "foreign commonwealth": 5.0
+  "foreign office": 5.0
+  "department of state": 5.0
+  "diplomatic service": 5.0
+  "embassy of": 5.0
+  "consulate general": 5.0
+  "high commission": 5.0
   # French
-  "ministere des affaires etrangeres": 10.0
-  "ministere de l'europe et des affaires etrangeres": 10.0
-  "ambassade de": 8.0
-  "ambassade du": 8.0
-  "consulat general": 7.0
+  "ministere des affaires etrangeres": 5.0
+  "ministere de l'europe et des affaires etrangeres": 5.0
+  "ambassade de": 5.0
+  "ambassade du": 5.0
+  "consulat general": 5.0
   # German
-  "auswartiges amt": 10.0
-  "aussenministerium": 10.0
-  "botschaft": 8.0
+  "auswartiges amt": 5.0
+  "aussenministerium": 5.0
+  "botschaft": 5.0
   # Spanish
-  "ministerio de asuntos exteriores": 10.0
-  "ministerio de relaciones exteriores": 10.0
-  "embajada de": 8.0
+  "ministerio de asuntos exteriores": 5.0
+  "ministerio de relaciones exteriores": 5.0
+  "embajada de": 5.0
   # Italian
-  "ministero degli affari esteri": 10.0
-  "ambasciata d'italia": 8.0
-  "ambasciata italiana": 8.0
+  "ministero degli affari esteri": 5.0
+  "ambasciata d'italia": 5.0
+  "ambasciata italiana": 5.0
   # Portuguese
-  "ministerio das relacoes exteriores": 10.0
-  "ministerio dos negocios estrangeiros": 10.0
-  "embaixada": 8.0
+  "ministerio das relacoes exteriores": 5.0
+  "ministerio dos negocios estrangeiros": 5.0
+  "embaixada": 5.0
   # Asia / Middle East / Eurasia (foreign ministries and embassies, local script)
-  "وزارة الخارجية": 10.0
-  "سفارة": 8.0
-  "القنصلية العامة": 7.0
-  "disisleri bakanligi": 10.0
-  "buyukelcilig": 8.0
-  "baskonsolosluk": 7.0
-  "kementerian luar negeri": 10.0
-  "kedutaan besar": 8.0
-  "kedutaan": 8.0
-  "министерство иностранных дел": 10.0
-  "посольство": 8.0
-  "генеральное консульство": 7.0
-  "bộ ngoại giao": 10.0
-  "đại sứ quán": 8.0
-  "lãnh sự quán": 7.0
-  "外交部": 10.0
-  "大使馆": 8.0
-  "大使館": 8.0
-  "领事馆": 7.0
-  "領事館": 7.0
-  "外務省": 10.0
-  "総領事館": 7.0
-  "외교부": 10.0
-  "대사관": 8.0
-  "총영사관": 7.0
-  "กระทรวงการต่างประเทศ": 10.0
-  "สถานเอกอัครราชทูต": 8.0
-  "משרד החוץ": 10.0
-  "שגרירות": 8.0
+  "وزارة الخارجية": 5.0
+  "سفارة": 5.0
+  "القنصلية العامة": 5.0
+  "disisleri bakanligi": 5.0
+  "buyukelcilig": 5.0
+  "baskonsolosluk": 5.0
+  "kementerian luar negeri": 5.0
+  "kedutaan besar": 5.0
+  "kedutaan": 5.0
+  "министерство иностранных дел": 5.0
+  "посольство": 5.0
+  "генеральное консульство": 5.0
+  "bộ ngoại giao": 5.0
+  "đại sứ quán": 5.0
+  "lãnh sự quán": 5.0
+  "外交部": 5.0
+  "大使馆": 5.0
+  "大使館": 5.0
+  "领事馆": 5.0
+  "領事館": 5.0
+  "外務省": 5.0
+  "総領事館": 5.0
+  "외교부": 5.0
+  "대사관": 5.0
+  "총영사관": 5.0
+  "กระทรวงการต่างประเทศ": 5.0
+  "สถานเอกอัครราชทูต": 5.0
+  "משרד החוץ": 5.0
+  "שגרירות": 5.0
