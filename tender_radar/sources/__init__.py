@@ -14,6 +14,7 @@ from .international import AusTenderSource, SecopColombiaSource, AnacItalySource
 from .open_sources import OcpRegistrySource, MtenderSource, TanzaniaNestLiveSource
 from .sam_gov import SamGovSource
 from .simap import SimapSource
+from .regional import EtimadSource, TenderNedSource, PolandBzpSource
 
 SOURCE_ALIASES = {
     "paraguay_dncp": "paraguay_dncp",
@@ -49,6 +50,9 @@ REGISTRY = {
     "vendor_api": VendorApiSource,
     "sam_gov": SamGovSource,
     "simap": SimapSource,
+    "etimad": EtimadSource,
+    "tenderned": TenderNedSource,
+    "poland_bzp": PolandBzpSource,
 }
 
 

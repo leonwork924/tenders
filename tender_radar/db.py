@@ -243,11 +243,33 @@ class Database:
         sql.append("GROUP BY source")
         counts = {r["source"]: r["n"] for r in c.execute(" ".join(sql), args).fetchall()}
 
+        # Freshness: a run can succeed ("OK") while the source silently stops
+        # returning anything (changed endpoint, empty filter...). Track when
+        # each source last contributed a NEW tender and how many in 14 days.
+        fresh = {r["source"]: dict(r) for r in c.execute(
+            """SELECT source, MAX(first_seen) last_new, COUNT(*) total,
+                      SUM(first_seen >= datetime('now', '-14 day')) new_14d
+               FROM tenders GROUP BY source""").fetchall()}
+
         out = []
         for r in c.execute("SELECT * FROM source_state ORDER BY source").fetchall():
             d = dict(r)
+            f = fresh.get(d["source"], {})
             d["active_count"] = counts.get(d["source"], 0)
             d["ok"] = bool(d["last_run"]) and d["last_ok"] == d["last_run"]
+            d["last_new"] = (f.get("last_new") or "")[:10]
+            d["new_14d"] = int(f.get("new_14d") or 0)
+            d["total"] = int(f.get("total") or 0)
+            if not d["last_run"]:
+                d["state"] = "never"
+            elif not d["ok"]:
+                d["state"] = "error"
+            elif d["total"] == 0:
+                d["state"] = "empty"        # runs fine but has never returned a tender
+            elif d["new_14d"] == 0:
+                d["state"] = "stale"        # runs fine but nothing new for 14 days
+            else:
+                d["state"] = "ok"
             out.append(d)
         return out
 

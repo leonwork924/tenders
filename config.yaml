@@ -236,7 +236,7 @@ sources:
     base_url: https://api.colombiacompra.gov.co
     path: /releases/
   anac_italy:
-    enabled: true
+    enabled: false  # 2026-11: endpoint failing (see source health)
     type: anac_italy
     months_back: 2
   prozorro:
@@ -247,7 +247,7 @@ sources:
     max_pages: 3
   ecuador_ocds:
     request_timeout: 90
-    enabled: true
+    enabled: false  # 2026-11: timeouts
     type: ecuador_ocds
     year: ''
     search_terms:
@@ -493,7 +493,7 @@ sources:
     max_pages: 5
 
   simap:
-    enabled: true
+    enabled: false  # 2026-11: endpoint failing (see source health)
     type: simap
     # Public read API, no key needed. See tender_radar/sources/simap.py for
     # the confidence caveat on publication-type filtering - verify the first
@@ -501,3 +501,35 @@ sources:
     lang: en
     page_size: 50
     max_pages: 20
+
+  # --- Local / national portals (Middle East + Europe), added 2026-11 ---
+  etimad_ksa:
+    enabled: true
+    type: etimad
+    pages: 25           # 24 rows per page, newest first
+    publish_date_id: 5
+  tenderned_nl:
+    enabled: true
+    type: tenderned
+    pages: 10
+    page_size: 100
+    types: [AAO]
+  poland_bzp:
+    enabled: true
+    type: poland_bzp
+    page_size: 500
+    max_pages: 6
+  bulgaria_ppa:
+    enabled: true
+    type: ocp_registry
+    registry_id: 162
+    country: BG
+    max_records: 20000
+    default_currency: BGN
+  greece_diavgis:
+    enabled: true
+    type: ocp_registry
+    registry_id: 161
+    country: GR
+    max_records: 20000
+    default_currency: EUR

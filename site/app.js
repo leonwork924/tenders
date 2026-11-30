@@ -165,13 +165,30 @@ async function main() {
   const healthPanel = document.getElementById('health-panel');
   const healthTbody = document.getElementById('health-tbody');
   const health = (data.source_health || []).slice().sort((a, b) => a.source.localeCompare(b.source));
-  healthTbody.innerHTML = health.map(s => `
+  const STATE = {
+    ok:    ['OK', 'ok'],
+    error: ['failed', 'soon'],
+    stale: ['no new tender for 14 d', 'soon'],
+    empty: ['never returned anything', 'soon'],
+    never: ['never run', 'soon'],
+  };
+  const order = {error: 0, stale: 1, empty: 2, never: 3, ok: 4};
+  health.sort((a, b) => (order[a.state] ?? 5) - (order[b.state] ?? 5) || a.source.localeCompare(b.source));
+  healthTbody.innerHTML = health.map(s => {
+    const [label, cls] = STATE[s.state] || (s.ok ? STATE.ok : STATE.error);
+    const tip = s.last_error ? ` title="${esc(s.last_error)}"` : '';
+    return `
     <tr>
       <td>${esc(s.source)}</td>
       <td>${esc((s.last_run || '').replace('T', ' ').slice(0, 16))}</td>
-      <td class="${s.ok ? 'ok' : 'soon'}">${s.ok ? 'OK' : (s.last_run ? 'failed' : 'never run')}</td>
+      <td class="${cls}"${tip}>${label}</td>
+      <td>${esc(s.last_new || '—')}</td>
+      <td class="num">${s.new_14d ?? 0}</td>
       <td class="num">${s.active_count}</td>
-    </tr>`).join('') || '<tr><td colspan="4">No data yet.</td></tr>';
+    </tr>`;
+  }).join('') || '<tr><td colspan="6">No data yet.</td></tr>';
+  const nBad = health.filter(s => s.state && s.state !== 'ok').length;
+  if (nBad) document.getElementById('health-toggle').textContent = `Source status ⚠ ${nBad}`;
   document.getElementById('health-toggle').addEventListener('click', () => {
     healthPanel.style.display = healthPanel.style.display === 'none' ? 'block' : 'none';
   });

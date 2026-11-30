@@ -43,14 +43,32 @@ class Source:
     def get(self, url: str, **kwargs):
         self._wait()
         log.debug("GET %s %s", url, kwargs.get("params", ""))
-        r = self.session.get(url, timeout=self.timeout, verify=self.ssl_verify, **kwargs)
+        r = self._send("get", url, **kwargs)
         r.raise_for_status()
         return r
+
+    def _send(self, method: str, url: str, **kwargs):
+        """One request with up to 2 retries on connection errors and 5xx/429
+        (World Bank, South Africa... return transient 503/500 that used to fail
+        the whole source for the day)."""
+        last_exc = None
+        for attempt in range(3):
+            try:
+                r = getattr(self.session, method)(url, timeout=self.timeout, verify=self.ssl_verify, **kwargs)
+                if r.status_code in (429, 500, 502, 503, 504) and attempt < 2:
+                    time.sleep(3 * (attempt + 1))
+                    continue
+                return r
+            except (requests.ConnectionError, requests.Timeout) as exc:
+                last_exc = exc
+                if attempt < 2:
+                    time.sleep(3 * (attempt + 1))
+        raise last_exc
 
     def post(self, url: str, **kwargs):
         self._wait()
         log.debug("POST %s", url)
-        r = self.session.post(url, timeout=self.timeout, verify=self.ssl_verify, **kwargs)
+        r = self._send("post", url, **kwargs)
         if r.status_code >= 400:
             raise SourceError(f"{self.name}: HTTP {r.status_code} - {r.text[:300]}")
         return r

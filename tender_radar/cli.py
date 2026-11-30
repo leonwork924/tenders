@@ -85,7 +85,9 @@ def cmd_export(args, config):
         # Drop stale rows left over from sources that used to be in
         # config.yaml but were removed or renamed since -- the health panel
         # should reflect what's actually configured today, not history.
-        configured = set(config["sources"].keys())
+        # Disabled sources (no key, replaced by another one...) are not "failures":
+        # only show what is actually switched on.
+        configured = {k for k, v in config["sources"].items() if (v or {}).get("enabled")}
         source_health = [s for s in source_health if s["source"] in configured]
         json_path = write_json(site_rows, config["output"]["json_path"], json_meta, source_health)
 
