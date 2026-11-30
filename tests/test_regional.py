@@ -43,3 +43,21 @@ def test_pncp_row():
     t = s.parse_row({"numeroControlePNCP": "12345678000199-1-000042/2026", "objetoCompra": "Serviço de arquivo",
                      "orgaoEntidade": {"razaoSocial": "Prefeitura"}, "dataEncerramentoProposta": "2026-12-10T10:00:00", "valorTotalEstimado": 1000.0})
     assert t.url.endswith("/12345678000199/2026/42") and t.currency == "BRL"
+
+
+def test_malformed_ocds_release_does_not_fail_publisher():
+    from tender_radar.sources.open_sources import OcpRegistrySource
+    import gzip, io, json
+    good = {"ocid": "ocds-1", "date": "2099-01-01", "tender": {"title": "Records digitisation", "tenderPeriod": {"endDate": "2099-02-01"}}}
+    bad = {"ocid": "ocds-2", "date": "2099-01-01", "buyer": "Some Ministry", "tender": {"title": "Archiving", "tenderPeriod": {"endDate": "2099-02-01"}}}
+    payload = gzip.compress(("\n".join(json.dumps(x) for x in (good, bad)) + "\n").encode())
+
+    class Resp:
+        raw = io.BytesIO(payload)
+        def raise_for_status(self): pass
+        def close(self): pass
+
+    s = OcpRegistrySource("x", {"registry_id": 1, "country": "AU"}, {"lookback_days": 3, "request_timeout": 5})
+    s.session.get = lambda *a, **k: Resp()
+    out = s.fetch()
+    assert [t.source_id for t in out] == ["ocds-1"]

@@ -576,7 +576,7 @@ sources:
     max_records: 20000
     default_currency: EUR
   ukraine_prozorro_ocp:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 154
     country: UA
@@ -597,21 +597,21 @@ sources:
     max_records: 20000
     default_currency: ALL
   georgia_spa:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 24
     country: GE
     max_records: 20000
     default_currency: GEL
   kyrgyzstan_mf:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 29
     country: KG
     max_records: 20000
     default_currency: KGS
   nepal_ppmo:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 36
     country: NP
@@ -625,7 +625,7 @@ sources:
     max_records: 30000
     default_currency: PAB
   colombia_cce:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 61
     country: CO
@@ -646,7 +646,7 @@ sources:
     max_records: 20000
     default_currency: CAD
   portugal_impic:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 38
     country: PT
@@ -681,7 +681,7 @@ sources:
     max_records: 20000
     default_currency: ZAR
   peru_perucompras:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 78
     country: PE
@@ -730,14 +730,14 @@ sources:
     max_records: 20000
     default_currency: IDR
   india_himachal:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 77
     country: IN
     max_records: 20000
     default_currency: INR
   india_assam:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 131
     country: IN
@@ -751,7 +751,7 @@ sources:
     max_records: 20000
     default_currency: HNL
   kenya_makueni:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 13
     country: KE
@@ -772,14 +772,14 @@ sources:
     max_records: 20000
     default_currency: USD
   nigeria_oyo:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 106
     country: NG
     max_records: 20000
     default_currency: NGN
   nigeria_edo:
-    enabled: true
+    enabled: false  # 2026-11-30: registry has no 2024-2026 snapshot (404) - archive only
     type: ocp_registry
     registry_id: 102
     country: NG
@@ -791,6 +791,7 @@ sources:
   pncp_brazil:
     enabled: true
     type: pncp_brazil
+    request_timeout: 120
     max_pages: 20
     page_size: 50
     horizon_days: 90

@@ -234,10 +234,17 @@ class OcpRegistrySource(Source):
 
                     stats["in_lookback"] += 1
 
-                    t = release_to_tender(
-                        release, self.name, default_country=country,
-                        default_currency=self.settings.get("default_currency", ""),
-                    )
+                    try:
+                        t = release_to_tender(
+                            release, self.name, default_country=country,
+                            default_currency=self.settings.get("default_currency", ""),
+                        )
+                    except (AttributeError, TypeError, ValueError) as exc:
+                        # one malformed release (e.g. a string where OCDS expects an
+                        # object) must not fail the whole publisher
+                        stats["bad_release"] = stats.get("bad_release", 0) + 1
+                        log.debug("%s: skipped malformed release: %s", self.name, exc)
+                        continue
                     if t and t.uid() not in seen:
                         seen.add(t.uid())
                         tenders.append(t)
@@ -247,7 +254,7 @@ class OcpRegistrySource(Source):
 
         log.info(
             "%s OCDS diagnostics: lines=%s parsed=%s releases=%s tender=%s "
-            "dated=%s in_lookback=%s converted=%s",
+            "dated=%s in_lookback=%s converted=%s bad=%s",
             self.name,
             stats["lines"],
             stats["parsed"],
@@ -256,6 +263,7 @@ class OcpRegistrySource(Source):
             stats["dated"],
             stats["in_lookback"],
             stats["converted"],
+            stats.get("bad_release", 0),
         )
         return tenders
 

@@ -32,11 +32,26 @@ class EtimadSource(Source):
         publish_id = self.settings.get("publish_date_id", 5)
         out: list[Tender] = []
         seen: set[str] = set()
-        self.session.headers["X-Requested-With"] = "XMLHttpRequest"
+        self.session.headers.update({
+            "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, text/javascript, */*; q=0.01",
+            "Referer": "https://tenders.etimad.sa/Tender/AllTendersForVisitor",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9,ar;q=0.8"})
+        try:  # prime session cookies like a browser visit
+            self.get("https://tenders.etimad.sa/Tender/AllTendersForVisitor")
+        except Exception as exc:  # noqa: BLE001
+            log.info("Etimad: cookie priming failed (%s), continuing", exc)
         for page in range(1, pages + 1):
-            data = self.get(self.URL, params={
+            resp = self.get(self.URL, params={
                 "PageNumber": page, "PageSize": 24, "IsSearch": "false",
-                "PublishDateId": publish_id}).json()
+                "PublishDateId": publish_id})
+            try:
+                data = resp.json()
+            except ValueError:
+                from .base import SourceError
+                raise SourceError(
+                    f"etimad: non-JSON answer (HTTP {resp.status_code}, {resp.headers.get('content-type')}): "
+                    f"{resp.text[:80]!r} - the portal may block datacenter IPs") from None
             rows = data.get("data") or []
             if not rows:
                 break
