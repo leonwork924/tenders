@@ -523,5 +523,169 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/829916-2026",
    "score": 29.6
   }
+ },
+ {
+  "id": "TENDER:ted:770774-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Computer archiving services – Servicio de digitalización, destrucción legal, traslado y cu (deadline 2026-12-03)",
+  "body": "New tender above the alert threshold (score 46.0).\n\nTitle:     Spain – Computer archiving services – Servicio de digitalización, destrucción legal, traslado y custodia, de historias clinicas, otra documentación clinica y documentacion administrativa, del departamento de salud alicante-hospital general\nBuyer:     Departamento de Salud Alicante. Dirección Económica-Gerencia\nCountry:   Spain\nDeadline:  2026-12-03\nPublished: 2026-11-05\nValue:     4,539,919 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/770774-2026\n\nWhy it scored:\n  records_management(12.0): archiving*T, archiving services*T | digitisation(12.0): digitalizacion*T | mobility(12.0): traslado*T | cpv(+10.0): cpv:92512000\n\nDescription (start of the notice):\n  El objeto del presente contrato responde a la necesidad de garantizar la adecuada gestión integral de la documentación clínica y administrativa del Departamento de Salud Alicante-Hospital General, mediante su digitalización, custodia, destrucción certificada y traslado, en el marco del proceso de transformación digital del sistema sanitario El objeto del presente contrato responde a la necesidad de garantizar la adecuada gestión integral de la documentación clínica y administrativa del Departamento de Salud Alicante-Hospital General, mediante su digitalización, custodia, destrucción certificad...\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:770774-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/770774-2026",
+   "score": 46.0
+  }
+ },
+ {
+  "id": "TENDER:ted:793655-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] Italy: Archive services – SERVIZI DI CENSIMENTO, RIORDINO, INVENTARIAZIONE, DIGITALIZZAZIONE E VA (deadline 2026-12-02)",
+  "body": "New tender above the alert threshold (score 34.0).\n\nTitle:     Italy – Archive services – SERVIZI DI CENSIMENTO, RIORDINO, INVENTARIAZIONE, DIGITALIZZAZIONE E VALORIZZAZIONE DELL’ARCHIVIO DI DEPOSITO E STORICO DELL’ARPAS NELL’AMBITO DEL PROGETTO “MEMORIA E INNOVAZIONE: ARCHIVIO DIGITALE E\nBuyer:     AGENZIA REGIONALE PROTEZIONE AMBIENTE DELLA SARDEGNA\nCountry:   Italy\nDeadline:  2026-12-02\nPublished: 2026-11-16\nValue:     822,175 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/793655-2026\n\nWhy it scored:\n  records_management(12.0): archive*T, archivio*T | digitisation(12.0): digitalizzazione*T | cpv(+10.0): cpv:92512000\n\nDescription (start of the notice):\n  Servizi di censimento, riordino, inventariazione, digitalizzazione e valorizzazione dell’Archivio di deposito e storico dell’ARPAS nell’ambito del progetto “Memoria e innovazione: Archivio digitale e spazi virtuali per l’ambiente e il territorio PROCEDURA APERTA INFORMATIZZATA MEDIANTE UTILIZZO DELLA PAD SARDEGNACAT PER L’AFFIDAMENTO DEI SERVIZI DI CENSIMENTO, RIORDINO, INVENTARIAZIONE, DIGITALIZZAZIONE E VALORIZZAZIONE DELL’ARCHIVIO DI DEPOSITO E STORICO DELL’ARPAS NELL’AMBITO DEL PROGETTO “MEMORIA E INNOVAZIONE: ARCHIVIO DIGITALE E SPAZI VIRTUALI PER L’AMBIENTE E IL TERRITORIO”, FINANZIATO A...\n\nNo branch listed in Italy: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:793655-2026",
+   "event": "tender",
+   "location": "Italy",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/793655-2026",
+   "score": 34.0
+  }
+ },
+ {
+  "id": "TENDER:ted:781660-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] France: Works of art – Accord-cadre à bons de commande de prestations de récolement à distance d’œ (deadline 2026-12-11)",
+  "body": "New tender above the alert threshold (score 30.0).\n\nTitle:     France – Works of art – Accord-cadre à bons de commande de prestations de récolement à distance d’œuvres d’art pour le compte du Centre National des Arts Plastiques (Cnap).\nBuyer:     Centre national des arts plastiques\nCountry:   France\nDeadline:  2026-12-11\nPublished: 2026-11-10\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/781660-2026\n\nWhy it scored:\n  records_management(12.0): recolement*T | fine_art(12.0): works of art*T | cpv(+6.0): cpv:92311000\n\nDescription (start of the notice):\n  Accord-cadre à bons de commande ayant pour objet le récolement à distance et son suivi administratif, la saisie des données, l’intégration de clichés et le post-récolement des collections du Centre national des arts plastiques (Cnap) en dépôt. A titre exceptionnel, certains récolements pourront être réalisés in situ. Accord-cadre à bons de commande ayant pour objet le récolement à distance et son suivi administratif, la saisie des données, l’intégration de clichés et le post-récolement des collections du Centre national des arts plastiques (Cnap) en dépôt. A titre exceptionnel, certains récole...\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:781660-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/781660-2026",
+   "score": 30.0
+  }
+ },
+ {
+  "id": "TENDER:ted:774870-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] Italy: Library, archives, museums and other cultural services – S0426 Montelupo Fiorentino - Proc (deadline 2026-12-01)",
+  "body": "New tender above the alert threshold (score 29.0).\n\nTitle:     Italy – Library, archives, museums and other cultural services – S0426 Montelupo Fiorentino - Procedura aperta per l’affidamento della gestione integrata dei servizi museali, bibliotecari e di informazione turistica del MMAB (Montelupo museo archivio e biblioteca) annualità 2027-2029\nBuyer:     UNIONE DEI COMUNI CIRCONDARIO DELL'EMPOLESE VALDELSA - Gare e contratti/CUC\nCountry:   Italy\nDeadline:  2026-12-01\nPublished: 2026-11-06\nValue:     811,350 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/774870-2026\n\nWhy it scored:\n  records_management(12.0): archives*T, archivio*T | heritage(12.0): museo*T | cpv(+5.0): cpv:92500000\n\nDescription (start of the notice):\n  S0426 Montelupo Fiorentino - Procedura aperta ai sensi dell’art. 71 del decreto legislativo 36/2023 per l’affidamento della gestione integrata dei servizi museali, bibliotecari e di informazione turistica del MMAB (Montelupo museo archivio e biblioteca) annualità 2027-2029 S0426 Montelupo Fiorentino - Procedura aperta ai sensi dell’art. 71 del decreto legislativo 36/2023 per l’affidamento della gestione integrata dei servizi museali, bibliotecari e di informazione turistica del MMAB (Montelupo museo archivio e biblioteca) annualità 2027-2029\n\nNo branch listed in Italy: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:774870-2026",
+   "event": "tender",
+   "location": "Italy",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/774870-2026",
+   "score": 29.0
+  }
+ },
+ {
+  "id": "TENDER:ted:759715-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Archive services – Contrato de servicio de custodia de documentos y servicios vinculados d (deadline 2026-11-30)",
+  "body": "New tender above the alert threshold (score 27.0).\n\nTitle:     Spain – Archive services – Contrato de servicio de custodia de documentos y servicios vinculados de la Agencia de Residuos de Cataluña, así como el servicio de destrucción confidencial certificada de documentación en sus dependencias.\nBuyer:     Agència de Residus de Catalunya\nCountry:   Spain\nDeadline:  2026-11-30\nPublished: 2026-11-02\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/759715-2026\n\nWhy it scored:\n  records_management(12.0): archive*T | mobility(5.0): traslado | cpv(+10.0): cpv:92512000\n\nDescription (start of the notice):\n  Servicio de recogida, traslado, custodia, tratamiento, consulta, restitución, y destrucción de documentación en custodia Servicio regular y puntual de destrucción confidencial certificada de documentación ubicada en las dependencias de la ARC, así como la destrucción puntual de material informático Contrato de servicio de custodia de documentos y servicios vinculados de la Agencia de Residuos de Cataluña, así como el servicio de destrucción confidencial certificada de documentación en sus dependencias.\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:759715-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/759715-2026",
+   "score": 27.0
+  }
+ },
+ {
+  "id": "TENDER:ted:796693-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Filing services – Servicio de gestión y digitalización del archivo externo de historias cl (deadline 2026-12-16)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Spain – Filing services – Servicio de gestión y digitalización del archivo externo de historias clínicas y custodia de documentación del Hospital Medina del Campo\nBuyer:     Gerencia de Atención Especializada de Medina del Campo\nCountry:   Spain\nDeadline:  2026-12-16\nPublished: 2026-11-17\nValue:     264,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/796693-2026\n\nWhy it scored:\n  records_management(12.0): archivo*T | digitisation(12.0): digitalizacion*T\n\nDescription (start of the notice):\n  Servicio de gestión y digitalización del archivo externo de historias clínicas y custodia de documentación del Hospital Medina del Campo Servicio de gestión y digitalización del archivo externo de historias clínicas y custodia de documentación del Hospital Medina del Campo\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:796693-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/796693-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:807646-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Document management services – servicio de registro, digitalización, grabación de datos y  (deadline 2026-12-21)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Spain – Document management services – servicio de registro, digitalización, grabación de datos y tratamiento de la documentación física y electrónica de la Comisión Nacional del Mercado de Valores\nBuyer:     Comisión Nacional del Mercado de Valores\nCountry:   Spain\nDeadline:  2026-12-21\nPublished: 2026-11-20\nValue:     468,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/807646-2026\n\nWhy it scored:\n  records_management(12.0): document management*T | digitisation(12.0): digitalizacion*T\n\nDescription (start of the notice):\n  Servicio de registro, digitalización, grabación de datos y tratamiento de la documentación física y electrónica de la Comisión Nacional del Mercado de Valores Servicio de registro, digitalización, grabación de datos y tratamiento de la documentación física y electrónica de la Comisión Nacional del Mercado de Valores\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:807646-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/807646-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:boamp:26-112937",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] France: Prestations de numérisation et d'océrisation de documents d'archives 2027-2031 (deadline 2026-12-21)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Prestations de numérisation et d'océrisation de documents d'archives 2027-2031\nBuyer:     DEPARTEMENT DES DEUX-SEVRES\nCountry:   France\nDeadline:  2026-12-21\nPublished: 2026-11-22\nValue:     not stated\nSource:    boamp\nLink:      https://www.boamp.fr/pages/avis/?q=idweb:26-112937\n\nWhy it scored:\n  records_management(12.0): archives*T | digitisation(12.0): numerisation*T\n\nDescription (start of the notice):\n  Prestations de numérisation et d'océrisation de documents d'archives 2027-2031\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender boamp:26-112937",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://www.boamp.fr/pages/avis/?q=idweb:26-112937",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:761518-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] France: Motion picture and video tape production and related services – Restauration, numérisation (deadline 2027-01-08)",
+  "body": "New tender above the alert threshold (score 23.2).\n\nTitle:     France – Motion picture and video tape production and related services – Restauration, numérisation et sauvegarde de films cinématographiques et prestations associées\nBuyer:     Centre national du cinéma et de l'image animée\nCountry:   France\nDeadline:  2027-01-08\nPublished: 2026-11-03\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/761518-2026\n\nWhy it scored:\n  digitisation(12.0): numerisation*T | av_media(11.2): video tape*T\n\nDescription (start of the notice):\n  Traitement chimique et physique de supports photochimiques très endommagés ; films nitrate en décomposition ou de support acétate (bandes magnétique ou image) souffrant du syndrome de vinaigre avancé et support polyester Sauvegarde photochimique ou numérique de films muet ou sonore sur support « nitrate » et « safety » noir & blanc et couleur (notamment teintés ou pochoirs) Restauration et travaux numériques image et son Numérisation HD, 2K ou 4K de copies ou négatives sur support safety Numérisation et restauration numérique du son Restauration et travaux numériques image et son dans le cadre...\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:761518-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/761518-2026",
+   "score": 23.2
+  }
+ },
+ {
+  "id": "TENDER:ted:805075-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] France: Technical analysis or consultancy services – REALISATION DE DIAGNOSTICS TECHNIQUES AVANT R (deadline 2026-12-02)",
+  "body": "New tender above the alert threshold (score 23.2).\n\nTitle:     France – Technical analysis or consultancy services – REALISATION DE DIAGNOSTICS TECHNIQUES AVANT RELOCATION ET DANS LE CADRE DES TRAVAUX SUR LE PATRIMOINE DE GENNEVILLIERS HABITAT\nBuyer:     GENNEVILLIERS HABITAT\nCountry:   France\nDeadline:  2026-12-02\nPublished: 2026-11-19\nValue:     2,200,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/805075-2026\n\nWhy it scored:\n  heritage(11.2): patrimoine*T | mobility(12.0): relocation*T\n\nDescription (start of the notice):\n  Secteurs 1 (Luth/Village) - 2 (Chevrins/Fossé) - 3 (Eco quartier / Sévines / Village) Secteurs 4 (Agnettes 1) - 5 (Agnettes 2) - 6 (Grésillons / 78 Péri / Barbusse) REALISATION DE DIAGNOSTICS TECHNIQUES : amiante, plomb, diagnostic de performance énergétique, nuisances sonores aériennes, termites, mérule\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:805075-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/805075-2026",
+   "score": 23.2
+  }
+ },
+ {
+  "id": "TENDER-DIGEST:2026-11-30:4641115f",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] 34 more new tenders (2026-11-30)",
+  "body": "34 more new tenders above the alert threshold:\n\n- [23] France: France – Cargo handling and storage services – Prestations de manutention des SKIDS et évacuation des chaudièr | deadline 2026-12-04\n    https://ted.europa.eu/en/notice/-/detail/788357-2026\n- [22] Norway: Norway – Computer archiving services – System for case handling, archiving, eByggesak, ePlansak and political  | deadline 2026-12-11\n    https://ted.europa.eu/en/notice/-/detail/788658-2026\n- [22] France: France – Archive services – GESTION EXTERNALISEE ET CONSERVATION DES ARCHIVES DE LA SHLMR | deadline 2026-12-17\n    https://ted.europa.eu/en/notice/-/detail/790286-2026\n- [22] Netherlands: Netherlands – Library, archives, museums and other cultural services – EA Archiefbewerking | deadline 2027-01-18\n    https://ted.europa.eu/en/notice/-/detail/799056-2026\n- [22] Italy: Italy – Library, archives, museums and other cultural services – procedura aperta per l’affidamento dei serviz | deadline 2026-11-30\n    https://ted.europa.eu/en/notice/-/detail/776458-2026\n- [21] France: France – Cargo handling and storage services – TRANSPORT MANUTENTION ET GRUTAGE DE MATERIELS | deadline 2026-12-14\n    https://ted.europa.eu/en/notice/-/detail/778163-2026\n- [19] France: France – Cargo handling and storage services – Prestations de déménagement | deadline 2026-12-16\n    https://ted.europa.eu/en/notice/-/detail/795124-2026\n- [19] France: France – Refurbishment work – Travaux tous corps d'état de réfection des logements vacants avant relocation et | deadline 2026-12-21\n    https://ted.europa.eu/en/notice/-/detail/807326-2026\n- [18] France: France – Cleaning and treatment of soil – PRESTATION DE NETTOYAGE ET ENTRETIEN DES LOCAUX DU CENTRE HOSPITALIE | deadline 2026-12-04\n    https://ted.europa.eu/en/notice/-/detail/760714-2026\n- [18] Norway: Norway – Paper collecting services – Framework agreement - Collection and shredding of documents except public | deadline 2026-12-04\n    https://ted.europa.eu/en/notice/-/detail/799845-2026\n- [18] Luxembourg: Luxembourg – Works of art – Appel à candidatures pour la conception et la réalisation d’œuvres d’art pour le C | deadline 2026-12-14\n    https://ted.europa.eu/en/notice/-/detail/777475-2026\n- [18] Sweden: Sweden – Works of art – Transport, flytt och hantering av konst för Regeringskansliet | deadline 2026-12-14\n    https://ted.europa.eu/en/notice/-/detail/794471-2026\n- [18] France: France – Audio-visual equipment – Création et installation d'une salle immersive dans le pavillon « Lac de Lim | deadline 2026-12-08\n    https://ted.europa.eu/en/notice/-/detail/782486-2026\n- [18] Poland: Poland – Cargo handling and storage services – Usługi przeładunku i składowania towarów w Zakładach JSW S.A.: \n    https://ted.europa.eu/en/notice/-/detail/775741-2026\n- [18] Greece: Greece – Cargo handling and storage services – ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΔΙΑΛΟΓΗΣ ΚΑΙ ΑΝΑΣΥΣΚΕΥΑΣΙΑΣ ΣΧΟΛΙΚΩΝ ΒΙΒΛΙΩΝ | deadline 2026-12-10\n    https://ted.europa.eu/en/notice/-/detail/785263-2026\n- [18] Finland: Finland – Cargo handling and storage services – Varasto- ja varastokuljetuspalvelujen hankinta | deadline 2026-12-16\n    https://ted.europa.eu/en/notice/-/detail/787420-2026\n- [18] Italy: Italy – Cargo handling and storage services – PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS. N. 36/2023 CON | deadline 2026-12-12\n    https://ted.europa.eu/en/notice/-/detail/792743-2026\n- [18] Spain: Spain – Cargo handling and storage services – Contratación Del Servicio Prestación De Servicios Logísticos Par | deadline 2026-12-14\n    https://ted.europa.eu/en/notice/-/detail/792766-2026\n- [18] Poland: Poland – Cargo handling and storage services – Świadczenie usług zwałowania i/lub zbierania węgla na składowis | deadline 2026-12-18\n    https://ted.europa.eu/en/notice/-/detail/796404-2026\n- [18] Germany: Germany – Cargo handling and storage services – Vergabe Grundstück C-58 Cuxhaven Teilfläche Polder Lübbertkai | deadline 2026-12-17\n    https://ted.europa.eu/en/notice/-/detail/802135-2026\n- [18] Portugal: Portugal – Cargo handling and storage services – Aquisição de serviços de movimentações de bens e gestão de de | deadline 2026-12-21\n    https://ted.europa.eu/en/notice/-/detail/802664-2026\n- [18] Spain: Spain – Cargo handling and storage services – Contrato mixto de suministros y servicios consistente en suminis | deadline 2026-12-18\n    https://ted.europa.eu/en/notice/-/detail/807207-2026\n- [17] France: France – Accommodation, building and window cleaning services – Accord-cadre : Vidage et nettoyage de logement | deadline 2026-12-07\n    https://ted.europa.eu/en/notice/-/detail/775702-2026\n- [17] France: France – Supporting and auxiliary transport services; travel agencies services – Déménagement des salariés et  | deadline 2026-12-10\n    https://ted.europa.eu/en/notice/-/detail/786505-2026\n- [17] Norway: Norway – Software-related services – Geographical information systems - VOIS | deadline 2026-12-17\n    https://ted.europa.eu/en/notice/-/detail/788426-2026\n- [17] Czechia: Czechia – Repair and maintenance services of audio-visual and optical equipment – PROVÁDĚNÍ ÚDRŽBY SERVISU A O | deadline 2026-12-21\n    https://ted.europa.eu/en/notice/-/detail/805272-2026\n- [16] Ireland: Ireland – Other community, social and personal services – RFQ 2026 45 - Multiquote Ref CA18656 - PEACEPLUS Liv\n    https://ted.europa.eu/en/notice/-/detail/783607-2026\n- [16] Spain: Spain – Building-cleaning services – Limpieza en varios centros dependientes del Departamento Territorial de O | deadline 2026-12-14\n    https://ted.europa.eu/en/notice/-/detail/787070-2026\n- [16] Netherlands: Netherlands – Repair, maintenance and associated services related to personal computers, office equipment, tel | deadline 2027-01-25\n    https://ted.europa.eu/en/notice/-/detail/807574-2026\n- [16] France: Logistique d’œuvres d’art et prestations associées dans le cadre de leur déménagement depuis les réserves exte | deadline 2026-12-28\n    https://www.boamp.fr/pages/avis/?q=idweb:26-113819\n- [16] France: Inventaire et diagnostic du patrimoine arboré | deadline 2026-12-02\n    https://www.boamp.fr/pages/avis/?q=idweb:26-109621\n- [16] Finland: Finland – Content management software package – Media Preservation and Processing Solution | deadline 2026-12-02\n    https://ted.europa.eu/en/notice/-/detail/759796-2026\n- [16] France: France – Furniture – Marché de conception (signalétique et peinture) et conception-fabrication et installation | deadline 2026-12-02\n    https://ted.europa.eu/en/notice/-/detail/757574-2026\n- [15] Belgium: Belgium – Filing equipment – Aménagement des espaces de stockage du futur Heritage Center de la SNCB à Schaerb | deadline 2026-12-10\n    https://ted.europa.eu/en/notice/-/detail/778378-2026\n\nAutomatic alert from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Tender digest 2026-11-30",
+   "event": "tender-digest",
+   "location": "",
+   "branch": "",
+   "link": ""
+  }
  }
 ]
