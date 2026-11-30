@@ -193,9 +193,28 @@ def _link(record) -> str:
     return f"https://ted.europa.eu/en/notice/-/detail/{pubnum}" if pubnum else ""
 
 
+def build_expert_query(settings: dict) -> str:
+    """Build the TED expert query from ``ft_terms`` and ``cpv_codes``.
+
+    IMPORTANT: in TED expert search, ``FT~("a" OR "b")`` behaves like AND, not
+    OR (verified 2026-11-30: "relocation" OR "demenagement" returned 5 notices
+    while "demenagement" alone returned 27). Each term therefore gets its own
+    ``FT~(...)`` clause, joined by OR. A raw ``expert_query`` is still accepted
+    as a fallback when ``ft_terms``/``cpv_codes`` are not configured.
+    """
+    terms = [str(t).strip() for t in (settings.get("ft_terms") or []) if str(t).strip()]
+    cpvs = [str(c).strip() for c in (settings.get("cpv_codes") or []) if str(c).strip()]
+    if not terms and not cpvs:
+        return (settings.get("expert_query") or "").strip()
+    clauses = ['FT~("%s")' % t.replace('"', "") for t in terms]
+    if cpvs:
+        clauses.append("classification-cpv IN (%s)" % " ".join(cpvs))
+    return "(" + " OR ".join(clauses) + ")"
+
+
 class TedSource(Source):
     def fetch(self) -> list[Tender]:
-        expert = (self.settings.get("expert_query") or "").strip()
+        expert = build_expert_query(self.settings)
         since = self.since().isoformat().replace("-", "")
         query = f"publication-date>={since}"
         if expert:

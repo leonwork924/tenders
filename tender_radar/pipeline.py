@@ -60,6 +60,24 @@ def _passes_filters(tender: Tender, config: dict) -> bool:
     return True
 
 
+def _check_not_silently_empty(db, source, tenders) -> None:
+    """Make "ok but nothing for days" visible.
+
+    A source can set ``fail_if_empty_days: N`` in config.yaml. When a run
+    returns nothing and the source has not produced a new tender for N days
+    (or ever), the run is recorded as an error instead of a misleading "ok".
+    """
+    n = source.settings.get("fail_if_empty_days")
+    if not n or tenders:
+        return
+    row = db.conn.execute("SELECT MAX(first_seen) m FROM tenders WHERE source = ?", (source.name,)).fetchone()
+    last = (row["m"] or "")[:10] if row else ""
+    from datetime import date as _d
+    if not last or (_d.today() - _d.fromisoformat(last)).days >= int(n):
+        raise RuntimeError(
+            f"{source.name}: 0 rows and no new tender for {n}+ days (last: {last or 'never'})")
+
+
 def run(config: dict, only_source: str | None = None, dry_run: bool = False) -> RunReport:
     db = Database(config["database"]["path"])
     scorer = Scorer(config)
@@ -73,6 +91,7 @@ def run(config: dict, only_source: str | None = None, dry_run: bool = False) -> 
             log.info("--- %s ---", source.name)
             try:
                 tenders = source.fetch()
+                _check_not_silently_empty(db, source, tenders)
                 db.record_source(source.name, ok=True)
             except Exception as exc:
                 msg = f"{source.name}: {type(exc).__name__}: {exc}"

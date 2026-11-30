@@ -35,14 +35,52 @@ sources:
   ted:
     enabled: true
     type: ted
-    expert_query: (FT~("records management" OR "document management" OR "archiving"
-      OR "archives" OR "digitisation" OR "digitization" OR "scanning" OR "document
-      storage" OR "relocation" OR "removals" OR "removal services" OR "moving services"
-      OR "fine art" OR "works of art" OR "heritage" OR "conservation" OR "audiovisual"
-      OR "furniture" OR "archivage" OR "numerisation" OR "demenagement" OR "oeuvres
-      d'art" OR "patrimoine" OR "archives audiovisuelles" OR "archivierung" OR "digitalisierung"
-      OR "umzug") OR classification-cpv IN (98392000 79995100 79999100 92522000 92521000
-      79995000 45454100 63120000))
+    lookback_days: 30   # TEMPORARY catch-up (2026-11-30); remove after the next run
+    # NB: one FT~() per term - FT~("a" OR "b") behaves like AND on TED.
+    # Built by tender_radar.sources.ted.build_expert_query.
+    ft_terms:
+    - "records management"
+    - "document management"
+    - "archiving"
+    - "archives"
+    - "digitisation"
+    - "digitization"
+    - "scanning"
+    - "document storage"
+    - "relocation"
+    - "removals"
+    - "removal services"
+    - "moving services"
+    - "fine art"
+    - "works of art"
+    - "heritage"
+    - "conservation"
+    - "audiovisual"
+    - "furniture"
+    - "archivage"
+    - "numerisation"
+    - "demenagement"
+    - "déménagement"
+    - "déménagements"
+    - "déménagement des salariés"
+    - "mobilité géographique"
+    - "relocation des salariés"
+    - "oeuvres d'art"
+    - "patrimoine"
+    - "archives audiovisuelles"
+    - "archivierung"
+    - "digitalisierung"
+    - "umzug"
+    cpv_codes:
+    - '98392000'
+    - '79995100'
+    - '79999100'
+    - '92522000'
+    - '92521000'
+    - '79995000'
+    - '45454100'
+    - '63120000'
+    - '63000000'
     notice_types:
     - cn-standard
     - cn-social
@@ -50,7 +88,7 @@ sources:
     - pin-only
     - pin-buyer
     page_size: 100
-    max_pages: 20
+    max_pages: 40
   uk_find_a_tender:
     enabled: true
     type: ocds_fts
@@ -194,8 +232,12 @@ sources:
   boamp:
     enabled: true
     type: boamp
+    lookback_days: 30   # TEMPORARY catch-up (2026-11-30); remove after the next run
     page_size: 100
     max_pages: 10
+    fail_if_empty_days: 4   # BOAMP publishes hundreds of notices a day: 0 for 4 days = broken
+    natures:
+    - Avis de marché
     # Server-side search instead of pulling every French notice and relying
     # only on local scoring (the code already supported this `query` field,
     # it just wasn't set). NOT live-tested against the real API from here --

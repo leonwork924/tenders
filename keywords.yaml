@@ -615,6 +615,7 @@ groups:
   - mobilitatsmanagement
   - mobilite de la main-d'œuvre
   - mobilite des salaries
+  - mobilite geographique
   - mobilite internationale des salaries
   - mobilite mondiale de la main-d'œuvre
   - mobiliteitsmanagement
@@ -676,6 +677,7 @@ groups:
   - relocation and storage
   - relocation bid
   - relocation contract
+  - relocation des salaries
   - relocation et stockage
   - relocation management
   - relocation of diplomatic staff
@@ -1141,6 +1143,7 @@ cpv_boost:
   '79995000': 6.0
   '45454100': 6.0
   '63120000': 5.0
+  '63000000': 5.0
   '39000000': 4.0
   '63100000': 4.0
   '72312000': 4.0

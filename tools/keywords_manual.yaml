@@ -375,6 +375,11 @@ groups:
     weight: 5.0
     terms:
       - demenagement*
+      - déménagement*
+      - déménagements
+      - déménagement des salariés
+      - mobilité géographique
+      - relocation des salariés
       - demenageur*
       - transfert de site
       - transfert des services
@@ -1212,6 +1217,7 @@ cpv_boost:
   "79995000": 6.0    # Library management
   "45454100": 6.0    # Restoration work
   "63120000": 5.0    # Storage and warehousing
+  "63000000": 5.0    # Supporting/auxiliary transport, travel agencies (broad: modest weight on purpose, min_score filters the noise)
   "39000000": 4.0    # Furniture, furnishings
   "63100000": 4.0    # Cargo handling and storage
   "72312000": 4.0    # Data entry services

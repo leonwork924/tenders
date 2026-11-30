@@ -74,7 +74,10 @@ class Source:
         return r
 
     def since(self) -> date:
-        return date.today() - timedelta(days=int(self.run.get("lookback_days", 3)))
+        # A per-source `lookback_days` in config.yaml overrides the global one
+        # (used for one-shot catch-up runs of a single source).
+        days = self.settings.get("lookback_days", self.run.get("lookback_days", 3))
+        return date.today() - timedelta(days=int(days))
 
     # -- interface ---------------------------------------------------------
     def fetch(self) -> list:
