@@ -508,5 +508,20 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/822073-2026",
    "score": 30.0
   }
+ },
+ {
+  "id": "TENDER:ted:829916-2026",
+  "created": "2026-11-30",
+  "to": [],
+  "subject": "[Tender Radar] France: Archiving services – Prestations d'archivage pour les besoins de Sia Habitat, Escaut Habit (deadline 2027-01-11)",
+  "body": "New tender above the alert threshold (score 29.6).\n\nTitle:     France – Archiving services – Prestations d'archivage pour les besoins de Sia Habitat, Escaut Habitat, SIGH et la SA de l'Oise\nBuyer:     Sia Habitat\nCountry:   France\nDeadline:  2027-01-11\nPublished: 2026-11-30\nValue:     600,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/829916-2026\n\nWhy it scored:\n  records_management(12.0): archivage*T, archives, archiving*T, archiving services*T | digitisation(5.6): numerisation | cpv(+12.0): cpv:79995100\n\nDescription (start of the notice):\n  L'accord-cadre sera exécuté par l'émission de bons de commande. Les prestations sont réglées par des prix unitaires et forfaitaires. Accord-cadre mono-attributaire à bons de commande portant sur des prestations d'archivage externalisé comprenant la reprise des archives existantes, le stockage sécurisé, la gestion des flux, la restitution, la numérisation, la destruction et la réversibilité pour les besoins de Sia Habitat, Escaut Habitat, SIGH et la SA de l'Oise Volumétrie indicative : Total : 10 676 conteneurs et 202 boîtes, soit environ 5 382,5 ml L'accord-cadre sera exécuté par l'émission de...\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:829916-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/829916-2026",
+   "score": 29.6
+  }
  }
 ]
