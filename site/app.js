@@ -238,7 +238,7 @@ async function main() {
           <a class="title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
           ${it.is_new ? '<span class="new-badge">New</span>' : ''}
           <span class="why">${esc((it.matched || '').slice(0, 180))}</span>
-          ${briefHtml(it)}
+          ${briefHtml(it, hasBranch(it))}
           ${it.description ? `<details class="summary"><summary>summary</summary>${esc(it.description)}</details>` : ''}
         </td>
         <td class="hide-sm">${esc(it.buyer)}</td>
@@ -256,14 +256,14 @@ async function main() {
   loadHistory();
 }
 
-function briefHtml(it) {
+function briefHtml(it, branch) {
   const b = it.brief;
   if (!b || (!b.headline && !(b.requirements || []).length)) return '';
   const reqs = (b.requirements || []).map(r => `<li>${esc(r)}</li>`).join('');
   return `<details class="summary brief"><summary>brief for branches</summary>
     ${b.headline ? `<p>${esc(b.headline)}</p>` : ''}
     ${reqs ? `<p><b>Flagged in the notice text:</b></p><ul>${reqs}</ul>` : '<p><i>No specific requirement stated in the text we hold; open the notice.</i></p>'}
-    ${hasBranch(it) ? '<p>🏢 Mobilitas has a branch in this country.</p>' : '<p>No Mobilitas branch in this country: partner or remote bid.</p>'}
+    ${branch ? '<p>🏢 Mobilitas has a branch in this country.</p>' : '<p>No Mobilitas branch in this country: partner or remote bid.</p>'}
   </details>`;
 }
 
