@@ -36,11 +36,15 @@ jobs:
         continue-on-error: true
         run: python alerts/notify.py
 
+      - name: Rebuild events list (drops past events)
+        continue-on-error: true
+        run: python tools/build_events.py
+
       - name: Commit updated data
         run: |
           git config user.name "tender-radar-bot"
           git config user.email "tender-radar-bot@users.noreply.github.com"
-          git add data/tenders.sqlite3 site/data.json site/history.json alerts/data
+          git add data/tenders.sqlite3 site/data.json site/history.json site/events.json alerts/data
           if git diff --staged --quiet; then
             echo "Nothing new to commit."
             exit 0

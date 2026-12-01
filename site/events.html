@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events — Tender Radar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+ .ev-main{max-width:1100px;margin:0 auto;padding:12px 24px 40px}
+ .ev-month{margin:22px 0 8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#6b7c8f}
+ .ev{border:1px solid #d9e1ea;border-radius:8px;padding:12px 14px;margin-bottom:10px;background:#fff;display:grid;grid-template-columns:96px 1fr;gap:14px}
+ .ev-date{font-weight:700;color:#1b3a5c;font-size:14px;line-height:1.3}
+ .ev-date small{display:block;font-weight:400;color:#6b7c8f;font-size:12px}
+ .ev h3{margin:0 0 4px;font-size:16px}
+ .ev h3 a{color:#1b3a5c;text-decoration:none}
+ .ev h3 a:hover{text-decoration:underline}
+ .ev-meta{font-size:13px;color:#51606f}
+ .ev-note{font-size:13px;margin-top:6px;color:#3b4b5c}
+ .chip{display:inline-block;font-size:11px;border-radius:10px;padding:2px 8px;margin:4px 4px 0 0;background:#eef3f8;color:#1b3a5c}
+ .chip.official{background:#dff3e4;color:#1d6b34}
+ .chip.check{background:#fff1d6;color:#8a5a00}
+ .chip.tbc{background:#f1e3e3;color:#8a2a2a}
+ .ev-br{font-size:12px;color:#51606f;margin-top:6px}
+ @media (max-width:640px){.ev{grid-template-columns:1fr}.ev-main{padding:12px 14px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Events &amp; Exhibitions</h1>
+  <span class="meta">Updated <span id="generated"></span> &nbsp;·&nbsp; <span id="count"></span> upcoming</span>
+</header>
+<nav class="site-tabs">
+  <a href="index.html">📋 Tenders</a>
+  <a href="newsletter.html">📰 Business Newsletter</a>
+  <a href="events.html" class="active">📅 Events</a>
+</nav>
+<div class="toolbar" style="flex-wrap:wrap;gap:8px">
+  <label for="q">Filter</label>
+  <input id="q" type="search" placeholder="name, city, organizer…" autocomplete="off">
+  <label for="theme">Theme</label>
+  <select id="theme"><option value="">all</option><option value="moving">Moving</option><option value="relocation">Relocation &amp; mobility</option><option value="archiving">Archiving &amp; records</option><option value="digitisation">Digitisation</option></select>
+  <label for="role">Why go</label>
+  <select id="role"><option value="">all</option><option value="exhibit">Exhibit</option><option value="attend">Visit</option><option value="network">Network</option></select>
+  <label for="status">Dates</label>
+  <select id="status"><option value="">all</option><option value="official">Confirmed</option><option value="check">To confirm</option><option value="tbc">Not announced</option></select>
+</div>
+<main class="ev-main" id="list"></main>
+<script src="events.js"></script>
+</body>
+</html>

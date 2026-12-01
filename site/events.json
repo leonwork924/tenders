@@ -1,0 +1,472 @@
+{
+ "generated": "2026-12-01",
+ "count": 14,
+ "events": [
+  {
+   "name": "Fragomen EMEA HR & Mobility Conference 2027",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "city": "London",
+   "country": "GB",
+   "themes": [
+    "relocation"
+   ],
+   "role": [
+    "attend"
+   ],
+   "organizer": "Fragomen",
+   "url": "https://www.fragomen.com/insights/fragomens-emea-hr-and-mobility-conference-2027.html",
+   "status": "official",
+   "note": "Corporate HR / global mobility buyers (client-side audience).",
+   "checked": "2026-12-01",
+   "branches": [
+    "AGS London",
+    "Contact 365 - World Bank",
+    "Executive Relocations Europe",
+    "Executive Relocations Asia",
+    "Contact 365 Limited t/a Executive Relocations Africa",
+    "Contact 365"
+   ],
+   "days_to": 58
+  },
+  {
+   "name": "LACMA 2027 Convention",
+   "start": "2027-02-14",
+   "end": "2027-02-17",
+   "city": "",
+   "country": "",
+   "themes": [
+    "moving"
+   ],
+   "role": [
+    "network"
+   ],
+   "organizer": "LACMA",
+   "url": "https://iamovers.org/event/lacma-2027-convention/",
+   "status": "check",
+   "note": "Dates from the IAM events list; city not confirmed.",
+   "checked": "2026-12-01",
+   "branches": [],
+   "days_to": 75
+  },
+  {
+   "name": "ASA 2027 Conference (Australian Society of Archivists)",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "city": "Hobart, Tasmania",
+   "country": "AU",
+   "themes": [
+    "archiving"
+   ],
+   "role": [
+    "attend"
+   ],
+   "organizer": "Australian Society of Archivists",
+   "url": "https://www.rimpa.com.au/resource/asa-announce-2027-conference-dates.html",
+   "status": "official",
+   "note": "Venue not yet confirmed.",
+   "checked": "2026-12-01",
+   "branches": [],
+   "days_to": 90
+  },
+  {
+   "name": "FIDI Conference 2027",
+   "start": "2027-04-11",
+   "end": "2027-04-14",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "themes": [
+    "moving",
+    "relocation"
+   ],
+   "role": [
+    "network"
+   ],
+   "organizer": "FIDI",
+   "url": "https://www.fidi.org/about-fidi/fidi-services/fidi-conference",
+   "status": "official",
+   "note": "Main annual gathering of international movers. Registration opened 16 Nov 2026, early-bird until 25 Jan 2027.",
+   "checked": "2026-12-01",
+   "branches": [],
+   "days_to": 131
+  },
+  {
+   "name": "EuRA Conference Lyon 2027",
+   "start": "2027-04-26",
+   "end": "2027-04-29",
+   "city": "Lyon",
+   "country": "FR",
+   "themes": [
+    "relocation"
+   ],
+   "role": [
+    "network",
+    "attend"
+   ],
+   "organizer": "EuRA",
+   "url": "https://www.eura-relocation.com/events",
+   "status": "official",
+   "note": "European relocation professionals; in France, easy for the French branches.",
+   "checked": "2026-12-01",
+   "branches": [
+    "Mobilitas",
+    "AGS Marseille",
+    "AGS Paris",
+    "AGS Bordeaux",
+    "SCI ROCHEGAL",
+    "AGS Alsace",
+    "AGS Poitou-Charentes - Poitiers",
+    "AGS Troyes",
+    "AGS Brest",
+    "AGS Nantes",
+    "AGS Le Mans",
+    "AGS Tarbes",
+    "AGS Rhône-Alpes-Auvergne",
+    "AGS Lorraine - Luxembourg",
+    "AGS Lille",
+    "AGS Nice",
+    "AGS Montpellier",
+    "Compagnie Mondiale de Transport (CMT)",
+    "AGS Toulouse",
+    "Executive Relocations France",
+    "DEMENAGEURS BRETONS INTERNATIONAL",
+    "MVD",
+    "Memorist France",
+    "Arkhenum Switzerland",
+    "HOPHUNIEUX",
+    "Arkhenum ONU",
+    "Arkhenum International",
+    "Arkhenum BNF",
+    "AGP",
+    "Charles 5",
+    "AGS Records Management France",
+    "Office Conseil",
+    "Tribvn Imaging",
+    "Mobi test branch",
+    "La reliure du Limousin",
+    "Arkhenum BNF Partenariats",
+    "SARL ATELIER BENOIST",
+    "SARL ATELIER GUIONIE",
+    "La reliure du Limousin (CFA)",
+    "CASENAVE INVEST",
+    "Pallas Athena",
+    "Coordination French military",
+    "VIGINTI BORGO",
+    "LES VINGT ROSES",
+    "GAY LUSSAC",
+    "THOMAS EDISON",
+    "GALLIENI",
+    "EDEN GARDEN",
+    "QUINDECIM",
+    "DU BON NOEL",
+    "CHAMPION",
+    "SAYOLA",
+    "Phocea",
+    "Architea",
+    "SOFDI MAE Canada",
+    "Vectracom",
+    "Echolive",
+    "SA de la Bongarde",
+    "SOCADEM",
+    "Demepool",
+    "ELIF",
+    "Move In",
+    "Stocker Seul",
+    "SAI RICORD",
+    "SNGCA",
+    "SCI Du Stadium",
+    "Cygest",
+    "AGS Records Management Corse",
+    "Pelidem",
+    "Pelichet Paris",
+    "AGS Toulon"
+   ],
+   "days_to": 146
+  },
+  {
+   "name": "Documation Paris 2027",
+   "start": "2027-06-09",
+   "end": "2027-06-10",
+   "city": "Paris (Porte de Versailles)",
+   "country": "FR",
+   "themes": [
+    "digitisation",
+    "archiving"
+   ],
+   "role": [
+    "exhibit",
+    "attend"
+   ],
+   "organizer": "Documation",
+   "url": "https://www.documation.fr/",
+   "status": "check",
+   "note": "2026 edition was 8-9 April 2026 (official). The June 2027 dates come from a third-party listing; confirm on documation.fr.",
+   "checked": "2026-12-01",
+   "branches": [
+    "Mobilitas",
+    "AGS Marseille",
+    "AGS Paris",
+    "AGS Bordeaux",
+    "SCI ROCHEGAL",
+    "AGS Alsace",
+    "AGS Poitou-Charentes - Poitiers",
+    "AGS Troyes",
+    "AGS Brest",
+    "AGS Nantes",
+    "AGS Le Mans",
+    "AGS Tarbes",
+    "AGS Rhône-Alpes-Auvergne",
+    "AGS Lorraine - Luxembourg",
+    "AGS Lille",
+    "AGS Nice",
+    "AGS Montpellier",
+    "Compagnie Mondiale de Transport (CMT)",
+    "AGS Toulouse",
+    "Executive Relocations France",
+    "DEMENAGEURS BRETONS INTERNATIONAL",
+    "MVD",
+    "Memorist France",
+    "Arkhenum Switzerland",
+    "HOPHUNIEUX",
+    "Arkhenum ONU",
+    "Arkhenum International",
+    "Arkhenum BNF",
+    "AGP",
+    "Charles 5",
+    "AGS Records Management France",
+    "Office Conseil",
+    "Tribvn Imaging",
+    "Mobi test branch",
+    "La reliure du Limousin",
+    "Arkhenum BNF Partenariats",
+    "SARL ATELIER BENOIST",
+    "SARL ATELIER GUIONIE",
+    "La reliure du Limousin (CFA)",
+    "CASENAVE INVEST",
+    "Pallas Athena",
+    "Coordination French military",
+    "VIGINTI BORGO",
+    "LES VINGT ROSES",
+    "GAY LUSSAC",
+    "THOMAS EDISON",
+    "GALLIENI",
+    "EDEN GARDEN",
+    "QUINDECIM",
+    "DU BON NOEL",
+    "CHAMPION",
+    "SAYOLA",
+    "Phocea",
+    "Architea",
+    "SOFDI MAE Canada",
+    "Vectracom",
+    "Echolive",
+    "SA de la Bongarde",
+    "SOCADEM",
+    "Demepool",
+    "ELIF",
+    "Move In",
+    "Stocker Seul",
+    "SAI RICORD",
+    "SNGCA",
+    "SCI Du Stadium",
+    "Cygest",
+    "AGS Records Management Corse",
+    "Pelidem",
+    "Pelichet Paris",
+    "AGS Toulon"
+   ],
+   "days_to": 190
+  },
+  {
+   "name": "ARCHIVES*RECORDS 2027 (SAA Annual Meeting)",
+   "start": "2027-08-25",
+   "end": "2027-08-28",
+   "city": "Chicago",
+   "country": "US",
+   "themes": [
+    "archiving"
+   ],
+   "role": [
+    "exhibit",
+    "attend"
+   ],
+   "organizer": "Society of American Archivists",
+   "url": "https://www2.archivists.org/am2027/expo/advance-prospectus",
+   "status": "official",
+   "note": "Exhibitor prospectus published.",
+   "checked": "2026-12-01",
+   "branches": [
+    "Memorist USA"
+   ],
+   "days_to": 267
+  },
+  {
+   "name": "ARA Conference 2027",
+   "start": "2027-09-01",
+   "end": "2027-09-03",
+   "city": "Stratford-upon-Avon",
+   "country": "GB",
+   "themes": [
+    "archiving"
+   ],
+   "role": [
+    "attend",
+    "network"
+   ],
+   "organizer": "Archives and Records Association (UK & Ireland)",
+   "url": "https://conference.archives.org.uk/",
+   "status": "official",
+   "note": "Crowne Plaza.",
+   "checked": "2026-12-01",
+   "branches": [
+    "AGS London",
+    "Contact 365 - World Bank",
+    "Executive Relocations Europe",
+    "Executive Relocations Asia",
+    "Contact 365 Limited t/a Executive Relocations Africa",
+    "Contact 365"
+   ],
+   "days_to": 274
+  },
+  {
+   "name": "PAIMA 43rd Convention",
+   "start": "2027-10-01",
+   "end": "2027-10-03",
+   "city": "",
+   "country": "",
+   "themes": [
+    "moving"
+   ],
+   "role": [
+    "network"
+   ],
+   "organizer": "PAIMA",
+   "url": "https://iamovers.org/events/",
+   "status": "check",
+   "note": "Dates from the IAM events list; city not announced there. Check with Asia-Pacific branches.",
+   "checked": "2026-12-01",
+   "branches": [],
+   "days_to": 304
+  },
+  {
+   "name": "IAM 65th Annual Meeting & Expo",
+   "start": "2027-10-04",
+   "end": "2027-10-07",
+   "city": "National Harbor, Maryland",
+   "country": "US",
+   "themes": [
+    "moving",
+    "relocation"
+   ],
+   "role": [
+    "network",
+    "exhibit"
+   ],
+   "organizer": "International Association of Movers",
+   "url": "https://iammeetings.com/",
+   "status": "official",
+   "note": "Gaylord National Resort & Convention Center.",
+   "checked": "2026-12-01",
+   "branches": [
+    "Memorist USA"
+   ],
+   "days_to": 307
+  },
+  {
+   "name": "ICA Biennial Conference 2027",
+   "start": "2027-10-16",
+   "end": "2027-10-21",
+   "city": "Kuching, Sarawak",
+   "country": "MY",
+   "themes": [
+    "archiving"
+   ],
+   "role": [
+    "network"
+   ],
+   "organizer": "International Council on Archives",
+   "url": "https://www.ica.org/",
+   "status": "official",
+   "note": "Hosted by Sarawak State Library and the National Archives of Malaysia.",
+   "checked": "2026-12-01",
+   "branches": [
+    "AGS Malaysia"
+   ],
+   "days_to": 319
+  },
+  {
+   "name": "ARMA InfoCon 2027",
+   "start": "",
+   "end": "",
+   "city": "",
+   "country": "US",
+   "themes": [
+    "archiving",
+    "digitisation"
+   ],
+   "role": [
+    "attend",
+    "exhibit"
+   ],
+   "organizer": "ARMA International",
+   "url": "https://infocon.arma.org",
+   "status": "tbc",
+   "note": "2026 edition was 25-28 October in Savannah; 2027 not yet announced.",
+   "checked": "2026-12-01",
+   "branches": [
+    "Memorist USA"
+   ],
+   "days_to": null
+  },
+  {
+   "name": "IRMS Conference 2027",
+   "start": "",
+   "end": "",
+   "city": "",
+   "country": "GB",
+   "themes": [
+    "archiving"
+   ],
+   "role": [
+    "attend"
+   ],
+   "organizer": "Information and Records Management Society",
+   "url": "https://www.irms.org.uk",
+   "status": "tbc",
+   "note": "Call for papers open; dates and venue not announced.",
+   "checked": "2026-12-01",
+   "branches": [
+    "AGS London",
+    "Contact 365 - World Bank",
+    "Executive Relocations Europe",
+    "Executive Relocations Asia",
+    "Contact 365 Limited t/a Executive Relocations Africa",
+    "Contact 365"
+   ],
+   "days_to": null
+  },
+  {
+   "name": "Worldwide ERC Global 2027",
+   "start": "",
+   "end": "",
+   "city": "",
+   "country": "US",
+   "themes": [
+    "relocation"
+   ],
+   "role": [
+    "network",
+    "exhibit"
+   ],
+   "organizer": "Worldwide ERC",
+   "url": "https://www.worldwideerc.org/",
+   "status": "tbc",
+   "note": "2026 edition was 27-30 October in Chicago; 2027 not yet announced.",
+   "checked": "2026-12-01",
+   "branches": [
+    "Memorist USA"
+   ],
+   "days_to": null
+  }
+ ]
+}
