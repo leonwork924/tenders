@@ -792,5 +792,50 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/832220-2026",
    "score": 15.8
   }
+ },
+ {
+  "id": "TENDER:sam_gov:f5f8756a65f14305902dcc9e669bd04b",
+  "created": "2026-12-01",
+  "to": [],
+  "subject": "[Tender Radar] United States: Packing and Crating Services - Area 5 (BPA) (deadline 2026-12-18)",
+  "body": "New tender above the alert threshold (score 15.2).\n\nTitle:     Packing and Crating Services - Area 5 (BPA)\nBuyer:     DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\nCountry:   United States\nDeadline:  2026-12-18\nPublished: 2026-11-17\nValue:     not stated\nSource:    sam_gov\nLink:      https://sam.gov/workspace/contract/opp/f5f8756a65f14305902dcc9e669bd04b/view\n\nWhy it scored:\n  mobility(12.0): packing and crating*T | fine_art(2.5): crating*T~weak | support(0.8): packing*T~weak\n\nDescription (start of the notice):\n  NAICS 488991 · Place of performance: MA\n\nBranches in United States (1):\n  - Memorist USA\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender sam_gov:f5f8756a65f14305902dcc9e669bd04b",
+   "event": "tender",
+   "location": "United States",
+   "branch": "Memorist USA",
+   "link": "https://sam.gov/workspace/contract/opp/f5f8756a65f14305902dcc9e669bd04b/view",
+   "score": 15.2
+  }
+ },
+ {
+  "id": "TENDER:sam_gov:6c84404a8aa44b1abb8f726d5e9e46ec",
+  "created": "2026-12-01",
+  "to": [],
+  "subject": "[Tender Radar] United States: Packing and Crating Services - Area 2 (BPA) (deadline 2026-12-18)",
+  "body": "New tender above the alert threshold (score 15.2).\n\nTitle:     Packing and Crating Services - Area 2 (BPA)\nBuyer:     DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\nCountry:   United States\nDeadline:  2026-12-18\nPublished: 2026-11-17\nValue:     not stated\nSource:    sam_gov\nLink:      https://sam.gov/workspace/contract/opp/6c84404a8aa44b1abb8f726d5e9e46ec/view\n\nWhy it scored:\n  mobility(12.0): packing and crating*T | fine_art(2.5): crating*T~weak | support(0.8): packing*T~weak\n\nDescription (start of the notice):\n  NAICS 488991 · Place of performance: MA\n\nBranches in United States (1):\n  - Memorist USA\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender sam_gov:6c84404a8aa44b1abb8f726d5e9e46ec",
+   "event": "tender",
+   "location": "United States",
+   "branch": "Memorist USA",
+   "link": "https://sam.gov/workspace/contract/opp/6c84404a8aa44b1abb8f726d5e9e46ec/view",
+   "score": 15.2
+  }
+ },
+ {
+  "id": "TENDER:sam_gov:40ef9f251c604cbc87fb355ebda91957",
+  "created": "2026-12-01",
+  "to": [],
+  "subject": "[Tender Radar] Germany: Packing and Crating (deadline 2026-12-18)",
+  "body": "New tender above the alert threshold (score 15.2).\n\nTitle:     Packing and Crating\nBuyer:     DEPT OF DEFENSE.DEPT OF THE AIR FORCE.U.S. AIR FORCES IN EUROPE.FA5641  764 ESS PK\nCountry:   Germany\nDeadline:  2026-12-18\nPublished: 2026-11-25\nValue:     not stated\nSource:    sam_gov\nLink:      https://sam.gov/workspace/contract/opp/40ef9f251c604cbc87fb355ebda91957/view\n\nWhy it scored:\n  mobility(12.0): packing and crating*T | fine_art(2.5): crating*T~weak | support(0.8): packing*T~weak\n\nDescription (start of the notice):\n  NAICS 488991 · Place of performance: DE-RP\n\nBranches in Germany (9):\n  - AGS Berlin\n  - AGS Berlin - Fine Art\n  - AGS Erlangen\n  - AGS Koblenz\n  - AGS Munich\n  - AGS Pietsch Berlin\n  - AGS Pietsch Koblenz\n  - Memorist Germany\n  - Winco\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender sam_gov:40ef9f251c604cbc87fb355ebda91957",
+   "event": "tender",
+   "location": "Germany",
+   "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
+   "link": "https://sam.gov/workspace/contract/opp/40ef9f251c604cbc87fb355ebda91957/view",
+   "score": 15.2
+  }
  }
 ]
