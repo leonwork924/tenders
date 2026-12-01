@@ -717,5 +717,80 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/827222-2026",
    "score": 17.0
   }
+ },
+ {
+  "id": "TENDER:ted:832960-2026",
+  "created": "2026-12-01",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Library, archives, museums and other cultural services – Atención al público y control de  (deadline 2026-12-30)",
+  "body": "New tender above the alert threshold (score 26.0).\n\nTitle:     Spain – Library, archives, museums and other cultural services – Atención al público y control de accesos a diferentes departamentos del Ayuntamiento y de la sociedad municipal, Lloret Futur, SA\nBuyer:     Ajuntament de Lloret de Mar\nCountry:   Spain\nDeadline:  2026-12-30\nPublished: 2026-12-01\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/832960-2026\n\nWhy it scored:\n  records_management(12.0): archives*T | heritage(9.0): patrimonio, patrimonio cultural | cpv(+5.0): cpv:92500000\n\nDescription (start of the notice):\n  Cultural, fiestas, participación ciudadana, igualdad, juventud, biblioteca, teatro y educación. Patrimonio cultural Atención público Lloret Futur, SA Atención al público y control de accesos a diferentes departamentos del Ayuntamiento y de la sociedad municipal, Lloret Futur, SA, dividido en 3 lotes\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:832960-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/832960-2026",
+   "score": 26.0
+  }
+ },
+ {
+  "id": "TENDER:ted:833276-2026",
+  "created": "2026-12-01",
+  "to": [],
+  "subject": "[Tender Radar] Germany: Relocation services – Az. 25666 Umzüge, Transporte und Entrümpelungen städtischer Einricht (deadline 2027-01-06)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Germany – Relocation services – Az. 25666 Umzüge, Transporte und Entrümpelungen städtischer Einrichtungen\nBuyer:     Amt für Recht, Vergabe und Versicherungen\nCountry:   Germany\nDeadline:  2027-01-06\nPublished: 2026-12-01\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/833276-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Dieser Leistungsbereich umfasst den Transport und die Verbringung von Transport- und Umzugsgut inklusive Be- und Entladen sowie Ein- und Ausbringen. Gegebenenfalls sind auch Demontage- und Montagearbeiten eingeschlossen. Dieser Leistungsbereich umfasst die vollständige oder teilweise Räumung von Räumlichkeiten, Gebäuden und Außenflächen sowie die fach- und ordnungsgemäße Entsorgung beziehungsweise Verwertung der anfallenden Materialien und Abfälle. Gegebenenfalls sind auch Demontagearbeiten eingeschlossen. Az. 25666 Umzüge, Transporte und Entrümpelungen städtischer Einrichtungen für Geflüchtet...\n\nBranches in Germany (9):\n  - AGS Berlin\n  - AGS Berlin - Fine Art\n  - AGS Erlangen\n  - AGS Koblenz\n  - AGS Munich\n  - AGS Pietsch Berlin\n  - AGS Pietsch Koblenz\n  - Memorist Germany\n  - Winco\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:833276-2026",
+   "event": "tender",
+   "location": "Germany",
+   "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
+   "link": "https://ted.europa.eu/en/notice/-/detail/833276-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:832257-2026",
+  "created": "2026-12-01",
+  "to": [],
+  "subject": "[Tender Radar] France: Cargo handling and storage services – Accord cadre - Prestations de logistique SOWEE (deadline 2026-12-18)",
+  "body": "New tender above the alert threshold (score 23.9).\n\nTitle:     France – Cargo handling and storage services – Accord cadre - Prestations de logistique SOWEE\nBuyer:     EDF SA\nCountry:   France\nDeadline:  2026-12-18\nPublished: 2026-12-01\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/832257-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(7.9): cargo handling*T~weak, conditionnement, logistique*T, storage*T~weak | cpv(+4.0): cpv:63100000\n\nDescription (start of the notice):\n  Le périmètre s’organise des prestations suivantes : - La logistique amont, comprenant la réception, le contrôle et la mise en stock - La logistique aval, couvrant la préparation des kits, le conditionnement et l’expédition - La rénovation, incluant le tri, le contrôle et le reconditionnement des matériels retournés - Le stockage - Le transport des produits L'objet du marché porte sur des prestations de logistique amont et aval, de rénovation, de stockage et de transport d’appareils électroniques, de leurs pièces et de leurs accessoires. Accord cadre d'une durée de 5 ans, renouvelable 3 fois po...\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:832257-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/832257-2026",
+   "score": 23.9
+  }
+ },
+ {
+  "id": "TENDER:ted:833858-2026",
+  "created": "2026-12-01",
+  "to": [],
+  "subject": "[Tender Radar] Czechia: Cargo handling and storage services – 25-010.2 Živé stádo – rezervace 240 tun (deadline 2027-01-04)",
+  "body": "New tender above the alert threshold (score 17.5).\n\nTitle:     Czechia – Cargo handling and storage services – 25-010.2 Živé stádo – rezervace 240 tun\nBuyer:     Správa státních hmotných rezerv\nCountry:   Czechia\nDeadline:  2027-01-04\nPublished: 2026-12-01\nValue:     22,789,920 CZK\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/833858-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(1.5): cargo handling*T~weak, storage*T~weak | cpv(+4.0): cpv:63100000\n\nDescription (start of the notice):\n  Rezervace a ochraňování jateční krávy (dále také „HR živé stádo“ nebo „HR“) ve stáří nad 24 měsíců, 100 tun ± 3 % (koeficient 1,94, běžná jateční výtěžnost jatečných krav 52 % až 56 % z živé váhy) - ustájení na území těchto krajů: Hlavní město Praha, Středočeský kraj, Plzeňský kraj, Karlovarský kraj, Ústecký kraj, Liberecký kraj, Královéhradecký kraj, Pardubický kraj, Jihočeský kraj. Rezervace a ochraňování jatečního býka (dále také „HR živé stádo“ nebo „HR“) ve stáří do 24 měsíců, 40 tun ± 3 % - jateční býk výkrm ve stáří do 24 měsíců, 40 tun ± 3 % (koeficient 1,815, běžná jateční výtěžnost j...\n\nBranches in Czechia (1):\n  - AGS Prague\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:833858-2026",
+   "event": "tender",
+   "location": "Czechia",
+   "branch": "AGS Prague",
+   "link": "https://ted.europa.eu/en/notice/-/detail/833858-2026",
+   "score": 17.5
+  }
+ },
+ {
+  "id": "TENDER:ted:832220-2026",
+  "created": "2026-12-01",
+  "to": [],
+  "subject": "[Tender Radar] France: Miscellaneous furniture and equipment – Accord cadre pour la fourniture et l'installation  (deadline 2026-12-23)",
+  "body": "New tender above the alert threshold (score 15.8).\n\nTitle:     France – Miscellaneous furniture and equipment – Accord cadre pour la fourniture et l'installation de mobilier et d'équipements adaptés aux salariés en situation de handicap\nBuyer:     EDF SA\nCountry:   France\nDeadline:  2026-12-23\nPublished: 2026-12-01\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/832220-2026\n\nWhy it scored:\n  hospitality(10.0): installation de mobilier*T | support(0.8): installation*T~weak | cpv(+5.0): cpv:39150000\n\nDescription (start of the notice):\n  La prestation demandée consiste à fournir -au domicile ou sur le lieu de travail- des solutions de mobilier et ou d'équipement informatique adapté aux salariés en situation de handicap (avec ou sans diagnostic ergonomique préalable) sur demande du médecin du travail ou de l’entité responsable de la mission Handicap de EDF SA ou du Pôle Diversité ENEDIS ou des entités compétentes des autres filiales du Groupe EDF. La prestation demandée consiste à fournir -au domicile ou sur le lieu de travail- des solutions de mobilier et ou d'équipement informatique adapté aux salariés en situation de handica...\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:832220-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/832220-2026",
+   "score": 15.8
+  }
  }
 ]
