@@ -394,6 +394,9 @@ groups:
       - decant
       - decanting
       - relocation
+      - packing and crating
+      - furniture moving
+      - household goods
       - relocation service*
       - commercial relocation
       - commercial removal*
@@ -413,7 +416,6 @@ groups:
       - mudanza de oficina
       - empresa de mudanzas
       - servicio de mudanza
-      - traslado
       - traslado de oficina
       - reubicacion
       - transporte de mobiliario
@@ -1111,6 +1113,8 @@ routing:
 # threshold by themselves.
 # ---------------------------------------------------------------------------
 demote:
+  - storage services
+  - temporary accommodation
   - installation
   - logistics
   - storage
@@ -1164,6 +1168,53 @@ rewrite:
 negative:
   weight: -7.0
   terms:
+    # added 2026-12-01: scope = demenagement/relocation, archivage, digitalisation
+    - scanning electron microscope*
+    - electron microscope*
+    - microscope*
+    - scanning probe
+    - baggage-scanning
+    - baggage scanning
+    - bar code scanning
+    - vulnerability scanning
+    - penetration testing
+    - x-ray scanning
+    - terrestrial laser scanner*
+    - laser scanning
+    - lidar
+    - echocardiography
+    - laboratory, optical and precision
+    - document management software
+    - document management system
+    - content management software
+    - software package
+    - picture archiving
+    - e-depot
+    - bridge relocation
+    - relocation lease
+    - relocation and install
+    - gas storage
+    - temporary accommodation
+    - nightly purchased
+    - library books
+    - printed matter
+    - building-cleaning services
+    - accommodation cleaning services
+    - green areas
+    - toner cartridges
+    - photocopiers
+    - railway construction
+    - geotechnical
+    - fitted kitchens
+    - playground
+    - medical furniture
+    - medical equipment*
+    - archivos metalicos
+    - archivo metalico
+    - archivo alto
+    - archivo rectangular*
+    - gavetas
+    - escritorio
     # added 2026-11-30 after reviewing the shortlist (noise)
     - patrimoine bati
     - patrimoine immobilier
@@ -1233,13 +1284,8 @@ cpv_boost:
   "98392000": 12.0   # Relocation services
   "79995100": 12.0   # Archiving services
   "79999100": 10.0   # Scanning services
-  "92522": 6.0       # Preservation of exhibits / historical sites
-  "92521": 6.0       # Museum services
-  "79995000": 6.0    # Library management
-  "45454100": 6.0    # Restoration work
   "63120000": 5.0    # Storage and warehousing
   "63000000": 5.0    # Supporting/auxiliary transport, travel agencies (broad: modest weight on purpose, min_score filters the noise)
-  "39000000": 4.0    # Furniture, furnishings
   "63100000": 4.0    # Cargo handling and storage
   "72312000": 4.0    # Data entry services
   "60000000": 2.0    # Transport services (weak on its own)
@@ -1248,10 +1294,6 @@ cpv_boost:
   # taxonomy covers yet (e.g. Dutch, Croatian) but that still tag CPV
   # correctly, since CPV codes are the same in every language.
   "92512000": 10.0   # Archive services (distinct EU CPV code from 79995100 above)
-  "92500000": 5.0    # Library, archive, museum and other cultural services (broad parent)
-  "39150000": 5.0    # Miscellaneous furniture and equipment (hotel/office fit-out tenders)
-  "39100000": 3.0    # Furniture (general -- weak on its own like 39000000)
-  "92311000": 6.0    # Works of art and antiques
 
 # ---------------------------------------------------------------------------
 # Buyer-name boost. Foreign ministries and embassies buy exactly the kind of

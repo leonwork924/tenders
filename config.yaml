@@ -16,6 +16,7 @@ scoring:
   title_multiplier: 2.5
   repeat_factor: 0.25
   group_cap: 12.0
+  corroborating_groups: [av_media, heritage, fine_art, hospitality]
 keywords_file: keywords.yaml
 keywords_extra:
   groups: []
@@ -546,7 +547,8 @@ sources:
   etimad_ksa:
     enabled: true
     type: etimad
-    pages: 25           # 24 rows per page, newest first
+    pages: 10           # 24 rows per page, newest first (kept low: Etimad answers 429 when hammered)
+    page_delay: 4
     publish_date_id: 5
   tenderned_nl:
     enabled: true
@@ -557,8 +559,9 @@ sources:
   poland_bzp:
     enabled: true
     type: poland_bzp
-    page_size: 500
-    max_pages: 6
+    page_size: 100
+    max_pages: 20
+    request_timeout: 90
   bulgaria_ppa:
     enabled: true
     type: ocp_registry
@@ -665,7 +668,7 @@ sources:
     max_records: 20000
     default_currency: GBP
   australia_nsw:
-    enabled: true
+    enabled: false   # parser error, nothing relevant yielded
     type: ocp_registry
     registry_id: 11
     country: AU

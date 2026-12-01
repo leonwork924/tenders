@@ -553,6 +553,7 @@ groups:
   - hebergement d'entreprise
   - hebergement temporaire
   - home finding services
+  - household goods
   - household goods moving
   - household goods relocation
   - household removals
@@ -656,6 +657,7 @@ groups:
   - orientation services
   - orientierung vor ort
   - orientierungsdienste
+  - packing and crating
   - packing and unpacking services
   - pemindahan pejabat
   - pengangkutan barang rumah
@@ -772,7 +774,6 @@ groups:
   - transfert des services
   - transporte de mobiliario
   - trasferimento sede
-  - traslado
   - traslado de oficina
   - traslochi
   - trasloco
@@ -1098,7 +1099,12 @@ negative:
   terms:
   - abandoned vehicle*
   - abattage d'arbre*
+  - accommodation cleaning services
   - ambulance
+  - archivo alto
+  - archivo metalico
+  - archivo rectangular*
+  - archivos metalicos
   - asbestos removal
   - audio visual equipment
   - audio visual systems
@@ -1106,41 +1112,76 @@ negative:
   - audiovisual equipment
   - audiovisual systems
   - av-utrustning
+  - baggage scanning
+  - baggage-scanning
+  - bar code scanning
   - battery storage
+  - bridge relocation
+  - building-cleaning services
   - catering service*
   - cell phone*
   - clinical waste
   - cloud hosting
   - collecte des dechets
   - conference room*
+  - content management software
   - curage
   - deneigement
   - desamiantage
+  - document management software
+  - document management system
+  - e-depot
+  - echocardiography
   - electric mobility
+  - electron microscope*
   - energy storage
   - enlevement d'epave*
   - enlevement des dechets
   - equipements audiovisuels
+  - escritorio
+  - fitted kitchens
   - fuel
   - fuel storage
+  - gas storage
+  - gavetas
+  - geotechnical
   - graffiti removal
+  - green areas
   - interactive whiteboard*
+  - laboratory, optical and precision
+  - laser scanning
+  - library books
   - licences logiciel*
+  - lidar
+  - medical equipment*
+  - medical furniture
+  - microscope*
   - mobilite urbaine
   - mobility scooter*
+  - nightly purchased
   - patient transport
   - patrimoine bati
   - patrimoine communal
   - patrimoine de l'office
   - patrimoine immobilier
+  - penetration testing
+  - photocopiers
+  - picture archiving
   - plan de mobilite
+  - playground
+  - printed matter
+  - railway construction
   - refuse collection
+  - relocation and install
+  - relocation lease
   - removal of asbestos
   - removal of graffiti
   - removal of vehicle*
   - removal of waste
   - restauration collective
   - restauration scolaire
+  - scanning electron microscope*
+  - scanning probe
   - school transport
   - scrap metal
   - service* de restauration
@@ -1148,31 +1189,28 @@ negative:
   - snow removal
   - software licence*
   - software license*
+  - software package
   - stockage d'energie
+  - temporary accommodation
+  - terrestrial laser scanner*
+  - toner cartridges
   - transport scolaire
   - tree removal
   - urban mobility
   - vehicle removal
+  - vulnerability scanning
   - waste removal
+  - x-ray scanning
 cpv_boost:
   '98392000': 12.0
   '79995100': 12.0
   '79999100': 10.0
-  '92522': 6.0
-  '92521': 6.0
-  '79995000': 6.0
-  '45454100': 6.0
   '63120000': 5.0
   '63000000': 5.0
-  '39000000': 4.0
   '63100000': 4.0
   '72312000': 4.0
   '60000000': 2.0
   '92512000': 10.0
-  '92500000': 5.0
-  '39150000': 5.0
-  '39100000': 3.0
-  '92311000': 6.0
 buyer_boost:
   ministry of foreign affairs: 5.0
   foreign commonwealth: 5.0

@@ -40,6 +40,9 @@ class Scorer:
             "transportation", "goods transport", "data migration",
             "delivery", "furniture",
         }
+        # Groups outside the core scope (relocation, archiving, digitisation)
+        # only corroborate: they can never create a shortlist entry alone.
+        self.corroborating = set(sc.get("corroborating_groups", []) or [])
         self.weak_multiplier = float(sc.get("weak_term_multiplier", 0.20))
         self.weak_standalone_cap = float(sc.get("weak_standalone_cap", 4.0))
 
@@ -77,7 +80,8 @@ class Scorer:
             # Broad terms are useful evidence, but should not independently
             # promote a notice into the shortlist.
             term_norm = normalise_text(term.rstrip("*"))
-            is_weak = term_norm in {normalise_text(x) for x in self.weak_terms}
+            is_weak = (group.name in self.corroborating
+                       or term_norm in {normalise_text(x) for x in self.weak_terms})
             occurrences.sort(reverse=True)
             effective = occurrences[0] + self.repeat_factor * sum(occurrences[1:])
             contribution = group.weight * effective

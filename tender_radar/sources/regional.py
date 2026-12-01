@@ -6,6 +6,8 @@
 """
 from __future__ import annotations
 
+import time
+
 import logging
 from datetime import date, datetime, timedelta
 
@@ -42,6 +44,8 @@ class EtimadSource(Source):
         except Exception as exc:  # noqa: BLE001
             log.info("Etimad: cookie priming failed (%s), continuing", exc)
         for page in range(1, pages + 1):
+            if page > 1:
+                time.sleep(float(self.settings.get("page_delay", 3)))
             resp = self.get(self.URL, params={
                 "PageNumber": page, "PageSize": 24, "IsSearch": "false",
                 "PublishDateId": publish_id})
