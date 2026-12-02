@@ -282,3 +282,42 @@ events:
     status: official
     note: 6th edition, Swissotel The Bosphorus. Movers, service providers, tech and corporates; speed dating and booths (new in 2027). Ticket EUR 1,099 until 13 Jan 2027, EUR 1,399 after.
     checked: 2026-12-02
+
+  - name: Zukunft Personal Europe 2027 (HR expo)
+    start: 2027-09-14
+    end: 2027-09-16
+    city: Cologne
+    country: DE
+    themes: [relocation]
+    role: [attend, exhibit]
+    organizer: CloserStill Media
+    url: https://www.zukunft-personal.com/en/zp-europe/visit/
+    status: official
+    note: Europe's biggest HR expo, where corporate HR / mobility buyers are. Organiser site says 14-16 Sept; a third-party listing says 15-17, so re-check before booking.
+    checked: 2026-12-02
+
+  - name: Museum Connections Paris 2027
+    start: 2027-01-12
+    end: 2027-01-14
+    city: Paris
+    country: FR
+    themes: [archiving]
+    role: [attend, network]
+    organizer: Museum Connections
+    url: https://www.museumconnections.com/en
+    status: official
+    note: Museums and heritage venues (400 exhibitors, mostly shop/tech). Useful for heritage, collection storage and digitisation contacts. 12-13 Jan show, 14 Jan site visits.
+    checked: 2026-12-02
+
+  - name: Museums + Heritage Show 2027
+    start: 2027-05-12
+    end: 2027-05-13
+    city: London
+    country: GB
+    themes: [archiving, digitisation]
+    role: [attend, exhibit]
+    organizer: Museums + Heritage Advisor
+    url: https://show.museumsandheritage.com/
+    status: official
+    note: UK museums, archives and heritage buyers (collections care, storage, digitisation). Olympia London.
+    checked: 2026-12-02

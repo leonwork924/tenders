@@ -1,7 +1,101 @@
 {
  "generated": "2026-12-02",
- "count": 21,
+ "count": 24,
  "events": [
+  {
+   "name": "Museum Connections Paris 2027",
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "city": "Paris",
+   "country": "FR",
+   "country_name": "France",
+   "themes": [
+    "archiving"
+   ],
+   "role": [
+    "attend",
+    "network"
+   ],
+   "organizer": "Museum Connections",
+   "url": "https://www.museumconnections.com/en",
+   "status": "official",
+   "note": "Museums and heritage venues (400 exhibitors, mostly shop/tech). Useful for heritage, collection storage and digitisation contacts. 12-13 Jan show, 14 Jan site visits.",
+   "checked": "2026-12-02",
+   "branches": [
+    "Mobilitas",
+    "AGS Marseille",
+    "AGS Paris",
+    "AGS Bordeaux",
+    "SCI ROCHEGAL",
+    "AGS Alsace",
+    "AGS Poitou-Charentes - Poitiers",
+    "AGS Troyes",
+    "AGS Brest",
+    "AGS Nantes",
+    "AGS Le Mans",
+    "AGS Tarbes",
+    "AGS Rhône-Alpes-Auvergne",
+    "AGS Lorraine - Luxembourg",
+    "AGS Lille",
+    "AGS Nice",
+    "AGS Montpellier",
+    "Compagnie Mondiale de Transport (CMT)",
+    "AGS Toulouse",
+    "Executive Relocations France",
+    "DEMENAGEURS BRETONS INTERNATIONAL",
+    "MVD",
+    "Memorist France",
+    "Arkhenum Switzerland",
+    "HOPHUNIEUX",
+    "Arkhenum ONU",
+    "Arkhenum International",
+    "Arkhenum BNF",
+    "AGP",
+    "Charles 5",
+    "AGS Records Management France",
+    "Office Conseil",
+    "Tribvn Imaging",
+    "Mobi test branch",
+    "La reliure du Limousin",
+    "Arkhenum BNF Partenariats",
+    "SARL ATELIER BENOIST",
+    "SARL ATELIER GUIONIE",
+    "La reliure du Limousin (CFA)",
+    "CASENAVE INVEST",
+    "Pallas Athena",
+    "Coordination French military",
+    "VIGINTI BORGO",
+    "LES VINGT ROSES",
+    "GAY LUSSAC",
+    "THOMAS EDISON",
+    "GALLIENI",
+    "EDEN GARDEN",
+    "QUINDECIM",
+    "DU BON NOEL",
+    "CHAMPION",
+    "SAYOLA",
+    "Phocea",
+    "Architea",
+    "SOFDI MAE Canada",
+    "Vectracom",
+    "Echolive",
+    "SA de la Bongarde",
+    "SOCADEM",
+    "Demepool",
+    "ELIF",
+    "Move In",
+    "Stocker Seul",
+    "SAI RICORD",
+    "SNGCA",
+    "SCI Du Stadium",
+    "Cygest",
+    "AGS Records Management Corse",
+    "Pelidem",
+    "Pelichet Paris",
+    "AGS Toulon"
+   ],
+   "days_to": 41
+  },
   {
    "name": "Shaping Knowledge Beyond Digital Archiving (Abu Dhabi)",
    "start": "2027-01-18",
@@ -239,6 +333,36 @@
     "AGS Toulon"
    ],
    "days_to": 145
+  },
+  {
+   "name": "Museums + Heritage Show 2027",
+   "start": "2027-05-12",
+   "end": "2027-05-13",
+   "city": "London",
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "themes": [
+    "archiving",
+    "digitisation"
+   ],
+   "role": [
+    "attend",
+    "exhibit"
+   ],
+   "organizer": "Museums + Heritage Advisor",
+   "url": "https://show.museumsandheritage.com/",
+   "status": "official",
+   "note": "UK museums, archives and heritage buyers (collections care, storage, digitisation). Olympia London.",
+   "checked": "2026-12-02",
+   "branches": [
+    "AGS London",
+    "Contact 365 - World Bank",
+    "Executive Relocations Europe",
+    "Executive Relocations Asia",
+    "Contact 365 Limited t/a Executive Relocations Africa",
+    "Contact 365"
+   ],
+   "days_to": 161
   },
   {
    "name": "IRMS Conference 2027",
@@ -535,6 +659,38 @@
     "Contact 365"
    ],
    "days_to": 273
+  },
+  {
+   "name": "Zukunft Personal Europe 2027 (HR expo)",
+   "start": "2027-09-14",
+   "end": "2027-09-16",
+   "city": "Cologne",
+   "country": "DE",
+   "country_name": "Germany",
+   "themes": [
+    "relocation"
+   ],
+   "role": [
+    "attend",
+    "exhibit"
+   ],
+   "organizer": "CloserStill Media",
+   "url": "https://www.zukunft-personal.com/en/zp-europe/visit/",
+   "status": "official",
+   "note": "Europe's biggest HR expo, where corporate HR / mobility buyers are. Organiser site says 14-16 Sept; a third-party listing says 15-17, so re-check before booking.",
+   "checked": "2026-12-02",
+   "branches": [
+    "AGS Pietsch Koblenz",
+    "AGS Berlin - Fine Art",
+    "Memorist Germany",
+    "AGS Erlangen",
+    "AGS Munich",
+    "Winco",
+    "AGS Koblenz",
+    "AGS Berlin",
+    "AGS Pietsch Berlin"
+   ],
+   "days_to": 286
   },
   {
    "name": "IMT Hanover (International Mobility & Talent Management Conference)",
