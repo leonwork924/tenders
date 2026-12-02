@@ -22,6 +22,10 @@
     if (ev.end && ev.end !== ev.start) return [fmt(ev.start) + " – " + fmt(ev.end), y];
     return [fmt(ev.start), y];
   }
+  function flag(cc) {
+    if (!cc || cc.length !== 2) return "";
+    return String.fromCodePoint.apply(null, cc.toUpperCase().split("").map(function (c) { return 127397 + c.charCodeAt(0); })) + " ";
+  }
   function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }
 
   function render() {
@@ -29,13 +33,15 @@
     var th = document.getElementById("theme").value;
     var ro = document.getElementById("role").value;
     var st = document.getElementById("status").value;
+    var co = document.getElementById("country").value;
     var list = document.getElementById("list");
     list.textContent = "";
     var shown = data.filter(function (e) {
       if (th && e.themes.indexOf(th) < 0) return false;
       if (ro && e.role.indexOf(ro) < 0) return false;
       if (st && e.status !== st) return false;
-      if (q && (e.name + " " + e.city + " " + e.organizer + " " + e.country).toLowerCase().indexOf(q) < 0) return false;
+      if (co && e.country !== co) return false;
+      if (q && (e.name + " " + e.city + " " + e.organizer + " " + e.country_name).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
     if (!shown.length) { list.appendChild(el("p", "ev-meta", "No event matches these filters.")); return; }
@@ -52,8 +58,12 @@
       if (url) { var a = el("a", "", e.name); a.href = url; a.target = "_blank"; a.rel = "noopener"; h.appendChild(a); }
       else h.textContent = e.name;
       body.appendChild(h);
-      var where = [e.city, e.country].filter(Boolean).join(", ");
-      body.appendChild(el("div", "ev-meta", [where || "Location to be confirmed", e.organizer].join(" · ")));
+      var loc = el("div", "ev-loc");
+      if (e.city || e.country) {
+        loc.textContent = "📍 " + flag(e.country) + [e.city, e.country_name].filter(Boolean).join(", ");
+      } else { loc.textContent = "📍 Location to be announced"; loc.className += " tbc"; }
+      body.appendChild(loc);
+      body.appendChild(el("div", "ev-meta", e.organizer));
       var chips = el("div");
       chips.appendChild(el("span", "chip " + e.status, STATUS[e.status]));
       e.themes.forEach(function (t) { chips.appendChild(el("span", "chip", LABEL[t] || t)); });
@@ -71,13 +81,18 @@
 
   fetch("events.json?" + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
     data = d.events || [];
+    var sel = document.getElementById("country"), seen = {};
+    data.forEach(function (e) { if (e.country && !seen[e.country]) seen[e.country] = e.country_name; });
+    Object.keys(seen).sort(function (a, b) { return seen[a] < seen[b] ? -1 : 1; }).forEach(function (cc) {
+      var o = document.createElement("option"); o.value = cc; o.textContent = flag(cc) + seen[cc]; sel.appendChild(o);
+    });
     document.getElementById("generated").textContent = d.generated;
     document.getElementById("count").textContent = d.count;
     render();
   }).catch(function (err) {
     document.getElementById("list").textContent = "Could not load events.json (" + err + ")";
   });
-  ["q", "theme", "role", "status"].forEach(function (id) {
+  ["q", "theme", "role", "status", "country"].forEach(function (id) {
     document.getElementById(id).addEventListener("input", render);
   });
 })();

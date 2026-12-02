@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-02",
- "count": 14,
+ "count": 15,
  "events": [
   {
    "name": "Fragomen EMEA HR & Mobility Conference 2027",
@@ -8,6 +8,7 @@
    "end": "2027-01-28",
    "city": "London",
    "country": "GB",
+   "country_name": "United Kingdom",
    "themes": [
     "relocation"
    ],
@@ -33,20 +34,23 @@
    "name": "LACMA 2027 Convention",
    "start": "2027-02-14",
    "end": "2027-02-17",
-   "city": "",
-   "country": "",
+   "city": "Mérida",
+   "country": "MX",
+   "country_name": "Mexico",
    "themes": [
     "moving"
    ],
    "role": [
     "network"
    ],
-   "organizer": "LACMA",
+   "organizer": "Latin American and Caribbean International Movers Association",
    "url": "https://iamovers.org/event/lacma-2027-convention/",
-   "status": "check",
-   "note": "Dates from the IAM events list; city not confirmed.",
+   "status": "official",
+   "note": "Latin America and Caribbean movers; venue not named on the IAM page.",
    "checked": "2026-12-01",
-   "branches": [],
+   "branches": [
+    "Phocea Mexico"
+   ],
    "days_to": 74
   },
   {
@@ -55,6 +59,7 @@
    "end": "2027-03-04",
    "city": "Hobart, Tasmania",
    "country": "AU",
+   "country_name": "Australia",
    "themes": [
     "archiving"
    ],
@@ -75,6 +80,7 @@
    "end": "2027-04-14",
    "city": "Buenos Aires",
    "country": "AR",
+   "country_name": "Argentina",
    "themes": [
     "moving",
     "relocation"
@@ -96,6 +102,7 @@
    "end": "2027-04-29",
    "city": "Lyon",
    "country": "FR",
+   "country_name": "France",
    "themes": [
     "relocation"
    ],
@@ -184,11 +191,37 @@
    "days_to": 145
   },
   {
+   "name": "DES - Digital Enterprise Show 2027",
+   "start": "2027-06-08",
+   "end": "2027-06-10",
+   "city": "Málaga (FYCMA)",
+   "country": "ES",
+   "country_name": "Spain",
+   "themes": [
+    "digitisation"
+   ],
+   "role": [
+    "attend",
+    "exhibit"
+   ],
+   "organizer": "DES",
+   "url": "https://des-show.com/",
+   "status": "official",
+   "note": "Large Spanish digital-transformation fair (document digitisation, automation); relevant for AGS Spain.",
+   "checked": "2026-12-02",
+   "branches": [
+    "AGS Barcelona",
+    "AGS Madrid"
+   ],
+   "days_to": 188
+  },
+  {
    "name": "Documation Paris 2027",
    "start": "2027-06-09",
    "end": "2027-06-10",
    "city": "Paris (Porte de Versailles)",
    "country": "FR",
+   "country_name": "France",
    "themes": [
     "digitisation",
     "archiving"
@@ -283,6 +316,7 @@
    "end": "2027-08-28",
    "city": "Chicago",
    "country": "US",
+   "country_name": "United States",
    "themes": [
     "archiving"
    ],
@@ -306,6 +340,7 @@
    "end": "2027-09-03",
    "city": "Stratford-upon-Avon",
    "country": "GB",
+   "country_name": "United Kingdom",
    "themes": [
     "archiving"
    ],
@@ -332,8 +367,9 @@
    "name": "PAIMA 43rd Convention",
    "start": "2027-10-01",
    "end": "2027-10-03",
-   "city": "",
-   "country": "",
+   "city": "Washington, D.C.",
+   "country": "US",
+   "country_name": "United States",
    "themes": [
     "moving"
    ],
@@ -343,9 +379,11 @@
    "organizer": "PAIMA",
    "url": "https://iamovers.org/events/",
    "status": "check",
-   "note": "Dates from the IAM events list; city not announced there. Check with Asia-Pacific branches.",
+   "note": "Dates on the IAM events list; the city comes from a third-party listing (the IAM page gives none). Held the week before the IAM Annual Meeting. Check with Asia-Pacific branches.",
    "checked": "2026-12-01",
-   "branches": [],
+   "branches": [
+    "Memorist USA"
+   ],
    "days_to": 303
   },
   {
@@ -354,6 +392,7 @@
    "end": "2027-10-07",
    "city": "National Harbor, Maryland",
    "country": "US",
+   "country_name": "United States",
    "themes": [
     "moving",
     "relocation"
@@ -378,6 +417,7 @@
    "end": "2027-10-21",
    "city": "Kuching, Sarawak",
    "country": "MY",
+   "country_name": "Malaysia",
    "themes": [
     "archiving"
    ],
@@ -400,6 +440,7 @@
    "end": "",
    "city": "",
    "country": "US",
+   "country_name": "United States",
    "themes": [
     "archiving",
     "digitisation"
@@ -424,6 +465,7 @@
    "end": "",
    "city": "",
    "country": "GB",
+   "country_name": "United Kingdom",
    "themes": [
     "archiving"
    ],
@@ -451,6 +493,7 @@
    "end": "",
    "city": "",
    "country": "US",
+   "country_name": "United States",
    "themes": [
     "relocation"
    ],

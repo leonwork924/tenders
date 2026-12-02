@@ -15,6 +15,11 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 THEMES = {"relocation", "moving", "archiving", "digitisation"}
 STATUS = {"official", "check", "tbc"}
+COUNTRY = {"AR": "Argentina", "AU": "Australia", "FR": "France", "GB": "United Kingdom", "MX": "Mexico",
+           "MY": "Malaysia", "US": "United States", "ES": "Spain", "DE": "Germany", "IT": "Italy",
+           "NL": "Netherlands", "BE": "Belgium", "CH": "Switzerland", "AE": "United Arab Emirates",
+           "SG": "Singapore", "HK": "Hong Kong", "CN": "China", "JP": "Japan", "ZA": "South Africa",
+           "CA": "Canada", "BR": "Brazil", "IN": "India", "SA": "Saudi Arabia", "QA": "Qatar"}
 
 
 def parse(v):
@@ -40,7 +45,7 @@ def main() -> None:
         out.append({
             "name": e["name"], "start": start.isoformat() if start else "",
             "end": end.isoformat() if end else "", "city": e.get("city") or "",
-            "country": cc, "themes": e.get("themes", []), "role": e.get("role", []),
+            "country": cc, "country_name": COUNTRY.get(cc, cc), "themes": e.get("themes", []), "role": e.get("role", []),
             "organizer": e.get("organizer", ""), "url": e.get("url", ""),
             "status": e["status"], "note": e.get("note", ""), "checked": str(e.get("checked", "")),
             "branches": [b["branch"] for b in branches.get(cc, [])] if cc else [],

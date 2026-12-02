@@ -65,27 +65,27 @@ events:
   - name: PAIMA 43rd Convention
     start: 2027-10-01
     end: 2027-10-03
-    city: ""
-    country: ""
+    city: Washington, D.C.
+    country: US
     themes: [moving]
     role: [network]
     organizer: PAIMA
     url: https://iamovers.org/events/
     status: check
-    note: Dates from the IAM events list; city not announced there. Check with Asia-Pacific branches.
+    note: Dates on the IAM events list; the city comes from a third-party listing (the IAM page gives none). Held the week before the IAM Annual Meeting. Check with Asia-Pacific branches.
     checked: 2026-12-01
 
   - name: LACMA 2027 Convention
     start: 2027-02-14
     end: 2027-02-17
-    city: ""
-    country: ""
+    city: Mérida
+    country: MX
     themes: [moving]
     role: [network]
-    organizer: LACMA
+    organizer: Latin American and Caribbean International Movers Association
     url: https://iamovers.org/event/lacma-2027-convention/
-    status: check
-    note: Dates from the IAM events list; city not confirmed.
+    status: official
+    note: Latin America and Caribbean movers; venue not named on the IAM page.
     checked: 2026-12-01
 
   - name: ARCHIVES*RECORDS 2027 (SAA Annual Meeting)
@@ -191,3 +191,16 @@ events:
     status: tbc
     note: 2026 edition was 27-30 October in Chicago; 2027 not yet announced.
     checked: 2026-12-01
+
+  - name: DES - Digital Enterprise Show 2027
+    start: 2027-06-08
+    end: 2027-06-10
+    city: Málaga (FYCMA)
+    country: ES
+    themes: [digitisation]
+    role: [attend, exhibit]
+    organizer: DES
+    url: https://des-show.com/
+    status: official
+    note: Large Spanish digital-transformation fair (document digitisation, automation); relevant for AGS Spain.
+    checked: 2026-12-02

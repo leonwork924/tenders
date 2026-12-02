@@ -14,6 +14,8 @@
  .ev h3{margin:0 0 4px;font-size:16px}
  .ev h3 a{color:#1b3a5c;text-decoration:none}
  .ev h3 a:hover{text-decoration:underline}
+ .ev-loc{font-size:14px;font-weight:600;color:#1b3a5c;margin:2px 0}
+ .ev-loc.tbc{color:#8a2a2a;font-weight:400}
  .ev-meta{font-size:13px;color:#51606f}
  .ev-note{font-size:13px;margin-top:6px;color:#3b4b5c}
  .chip{display:inline-block;font-size:11px;border-radius:10px;padding:2px 8px;margin:4px 4px 0 0;background:#eef3f8;color:#1b3a5c}
@@ -37,6 +39,8 @@
 <div class="toolbar" style="flex-wrap:wrap;gap:8px">
   <label for="q">Filter</label>
   <input id="q" type="search" placeholder="name, city, organizer…" autocomplete="off">
+  <label for="country">Country</label>
+  <select id="country"><option value="">all</option></select>
   <label for="theme">Theme</label>
   <select id="theme"><option value="">all</option><option value="moving">Moving</option><option value="relocation">Relocation &amp; mobility</option><option value="archiving">Archiving &amp; records</option><option value="digitisation">Digitisation</option></select>
   <label for="role">Why go</label>
