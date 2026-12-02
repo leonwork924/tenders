@@ -1,7 +1,34 @@
 {
  "generated": "2026-12-02",
- "count": 15,
+ "count": 20,
  "events": [
+  {
+   "name": "Shaping Knowledge Beyond Digital Archiving (Abu Dhabi)",
+   "start": "2027-01-18",
+   "end": "2027-01-21",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "country_name": "United Arab Emirates",
+   "themes": [
+    "archiving",
+    "digitisation"
+   ],
+   "role": [
+    "attend",
+    "network"
+   ],
+   "organizer": "National Library and Archives of the UAE",
+   "url": "https://shapingknowledge.com/",
+   "status": "official",
+   "note": "3rd international digital-archives conference, hosted by the UAE National Library and Archives. Mostly academic, but the buyers of national archive digitisation are in the room.",
+   "checked": "2026-12-02",
+   "branches": [
+    "Executive Relocations Dubai",
+    "AGS UAE - Abu Dhabi",
+    "AGS UAE - Dubai"
+   ],
+   "days_to": 47
+  },
   {
    "name": "Fragomen EMEA HR & Mobility Conference 2027",
    "start": "2027-01-28",
@@ -191,6 +218,57 @@
    "days_to": 145
   },
   {
+   "name": "IRMS Conference 2027",
+   "start": "2027-05-16",
+   "end": "2027-05-18",
+   "city": "Manchester",
+   "country": "GB",
+   "country_name": "United Kingdom",
+   "themes": [
+    "archiving"
+   ],
+   "role": [
+    "attend",
+    "exhibit"
+   ],
+   "organizer": "Information and Records Management Society",
+   "url": "https://irmsconference.org.uk/",
+   "status": "official",
+   "note": "UK's main records-management conference, ~400 practitioners plus a vendor exhibition (Kimpton Clocktower Hotel).",
+   "checked": "2026-12-02",
+   "branches": [
+    "AGS London",
+    "Contact 365 - World Bank",
+    "Executive Relocations Europe",
+    "Executive Relocations Asia",
+    "Contact 365 Limited t/a Executive Relocations Africa",
+    "Contact 365"
+   ],
+   "days_to": 165
+  },
+  {
+   "name": "Merath Expo (Middle East Museums & Heritage)",
+   "start": "2027-06-01",
+   "end": "2027-06-03",
+   "city": "Riyadh",
+   "country": "SA",
+   "country_name": "Saudi Arabia",
+   "themes": [
+    "archiving"
+   ],
+   "role": [
+    "attend",
+    "exhibit"
+   ],
+   "organizer": "dmg events",
+   "url": "https://www.merathexpo.com/",
+   "status": "official",
+   "note": "Rescheduled to June 2027. Visitors include libraries, archives and government bodies; exhibitor sectors include archival conservation and museum logistics.",
+   "checked": "2026-12-02",
+   "branches": [],
+   "days_to": 181
+  },
+  {
    "name": "DES - Digital Enterprise Show 2027",
    "start": "2027-06-08",
    "end": "2027-06-10",
@@ -311,6 +389,78 @@
    "days_to": 189
   },
   {
+   "name": "SASA Annual Conference 2027 (South African Society of Archivists)",
+   "start": "2027-07-06",
+   "end": "2027-07-09",
+   "city": "",
+   "country": "ZA",
+   "country_name": "South Africa",
+   "themes": [
+    "archiving",
+    "digitisation"
+   ],
+   "role": [
+    "attend",
+    "network"
+   ],
+   "organizer": "South African Society of Archivists",
+   "url": "https://saarchivist.co.za/events",
+   "status": "check",
+   "note": "Dates from the SASA events page; city and venue not announced yet.",
+   "checked": "2026-12-02",
+   "branches": [
+    "LASER Head Office",
+    "AGS JV SNGCA Dirco Business Unit",
+    "Laser shuttle",
+    "AGS Dirco Business Unit",
+    "The Memorist South Africa",
+    "Laser Clearing and Forwarding",
+    "Laser Test Branch",
+    "AGS Cape Town",
+    "AGS Durban",
+    "AGS Port Elizabeth",
+    "AGS Johannesburg",
+    "PICKFORDS BLOEMFONTEIN",
+    "PICKFORDS CAPE TOWN",
+    "PICKFORDS DURBAN",
+    "PICKFORDS PORT ELIZABETH",
+    "PICKFORDS JOHANNESBURG",
+    "PICKFORDS PRETORIA",
+    "STUTTAFORD VAN LINES BLOEMFONTEIN",
+    "STUTTAFORD VAN LINES CAPE TOWN",
+    "STUTTAFORD VAN LINES DURBAN",
+    "STUTTAFORD VAN LINES PORT ELIZABETH",
+    "STUTTAFORD VAN LINES GEORGE",
+    "STUTTAFORD VAN LINES JOHANNESBURG",
+    "STUTTAFORD VAN LINES EAST LONDON",
+    "STUTTAFORD VAN LINES PRETORIA",
+    "SANDTON OFFICE REMOVALS",
+    "MAGNA-THOMSON CAPE TOWN",
+    "MAGNA-THOMSON DURBAN",
+    "MAGNA-THOMSON JOHANNESBURG",
+    "EXECUTIVE RELOCATIONS SOUTH AFRICA",
+    "OMM - AGS Worldwide",
+    "OMM RMC Division",
+    "Laser Pricing Division",
+    "Executive Relocations Africa Head Office",
+    "SNGCA South Africa (PTY) t/a AGS Records Management South Africa",
+    "SNGCA Properties",
+    "SNGCA Cape Town",
+    "SNGCA Johannesburg",
+    "SNGCA Durban",
+    "SNGCA Port Elizabeth",
+    "SNGCA Digital",
+    "SNGCA Digital Johannesburg",
+    "Memorist Siège",
+    "BPOS SA",
+    "Meyer Caribbean 17",
+    "Overseas AM",
+    "PICKFORDS GEORGE",
+    "PICKFORDS EAST LONDON"
+   ],
+   "days_to": 216
+  },
+  {
    "name": "ARCHIVES*RECORDS 2027 (SAA Annual Meeting)",
    "start": "2027-08-25",
    "end": "2027-08-28",
@@ -364,6 +514,38 @@
    "days_to": 273
   },
   {
+   "name": "IMT Hanover (International Mobility & Talent Management Conference)",
+   "start": "2027-09-15",
+   "end": "2027-09-15",
+   "city": "Hanover",
+   "country": "DE",
+   "country_name": "Germany",
+   "themes": [
+    "relocation"
+   ],
+   "role": [
+    "attend",
+    "network"
+   ],
+   "organizer": "NetExpat, Allianz Care, Deloitte",
+   "url": "https://www.netexpat.com/netexpat-events",
+   "status": "official",
+   "note": "Corporate global-mobility decision makers (client side), one of Europe's main mobility conferences.",
+   "checked": "2026-12-02",
+   "branches": [
+    "AGS Pietsch Koblenz",
+    "AGS Berlin - Fine Art",
+    "Memorist Germany",
+    "AGS Erlangen",
+    "AGS Munich",
+    "Winco",
+    "AGS Koblenz",
+    "AGS Berlin",
+    "AGS Pietsch Berlin"
+   ],
+   "days_to": 287
+  },
+  {
    "name": "PAIMA 43rd Convention",
    "start": "2027-10-01",
    "end": "2027-10-03",
@@ -413,7 +595,7 @@
   },
   {
    "name": "ICA Biennial Conference 2027",
-   "start": "2027-10-16",
+   "start": "2027-10-19",
    "end": "2027-10-21",
    "city": "Kuching, Sarawak",
    "country": "MY",
@@ -425,14 +607,14 @@
     "network"
    ],
    "organizer": "International Council on Archives",
-   "url": "https://www.ica.org/",
+   "url": "https://www.ica.org/event/save-the-date-ica-kuching-2027/",
    "status": "official",
-   "note": "Hosted by Sarawak State Library and the National Archives of Malaysia.",
+   "note": "Hosted by Sarawak State Library and the National Archives of Malaysia. Theme and call for papers not yet announced.",
    "checked": "2026-12-01",
    "branches": [
     "AGS Malaysia"
    ],
-   "days_to": 318
+   "days_to": 321
   },
   {
    "name": "ARMA InfoCon 2027",
@@ -460,31 +642,26 @@
    "days_to": null
   },
   {
-   "name": "IRMS Conference 2027",
+   "name": "RIMPA Live Convention 2027 (42nd)",
    "start": "",
    "end": "",
-   "city": "",
-   "country": "GB",
-   "country_name": "United Kingdom",
+   "city": "Brisbane",
+   "country": "AU",
+   "country_name": "Australia",
    "themes": [
-    "archiving"
+    "archiving",
+    "digitisation"
    ],
    "role": [
-    "attend"
+    "attend",
+    "exhibit"
    ],
-   "organizer": "Information and Records Management Society",
-   "url": "https://www.irms.org.uk",
+   "organizer": "RIMPA Global",
+   "url": "https://www.rimpa.com.au/events/rimpa-live-2027.html",
    "status": "tbc",
-   "note": "Call for papers open; dates and venue not announced.",
-   "checked": "2026-12-01",
-   "branches": [
-    "AGS London",
-    "Contact 365 - World Bank",
-    "Executive Relocations Europe",
-    "Executive Relocations Asia",
-    "Contact 365 Limited t/a Executive Relocations Africa",
-    "Contact 365"
-   ],
+   "note": "Brisbane confirmed on the organiser's page; dates not shown yet. 2026 edition was 20-22 October.",
+   "checked": "2026-12-02",
+   "branches": [],
    "days_to": null
   },
   {

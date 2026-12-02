@@ -164,6 +164,23 @@
     } else {
       bar.appendChild(el("span", "bb-hint", "Type your branch or country: your choice is remembered on every tab."));
     }
+    var sug = el("button", "bb-btn ghost", "➕ Suggest a tender or event"); sug.type = "button"; sug.style.marginLeft = "auto";
+    var form = el("div", "bb-suggest"); form.hidden = true;
+    var ta = el("textarea"); ta.rows = 2; ta.maxLength = 500; ta.placeholder = "Paste a link or describe the tender / event we should follow (platform, country, what you saw)…";
+    var send = el("button", "bb-btn", "Send to HQ"); send.type = "button";
+    var note = el("span", "bb-hint");
+    form.appendChild(ta); form.appendChild(send); form.appendChild(note);
+    sug.addEventListener("click", function () { form.hidden = !form.hidden; if (!form.hidden) ta.focus(); });
+    send.addEventListener("click", function () {
+      if (!ctx.branch) { note.textContent = "Choose your branch first (search box on the left)."; return; }
+      if (!ta.value.trim()) return;
+      note.textContent = "Sending…";
+      fetch("/api/feedback", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({kind: "suggestion", id: "sug-" + Date.now(), title: "Suggestion", branch: ctx.branch, country: ctx.countryName || "", status: "comment", comment: ta.value.trim()})})
+        .then(function (r) { note.textContent = r.ok ? "Thanks, sent ✓" : r.status === 503 ? "Shared inbox not switched on yet: please email the suggestion to HQ instead." : "Could not send (" + r.status + ")."; if (r.ok) ta.value = ""; })
+        .catch(function () { note.textContent = "Offline: try again later."; });
+    });
+    bar.appendChild(sug);
+    bar.parentNode.insertBefore(form, bar.nextSibling);
   }
 
   window.BranchCtx = ctx;

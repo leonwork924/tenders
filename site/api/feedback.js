@@ -13,7 +13,7 @@
 const crypto = require("crypto");
 
 const HASH = "tr:feedback";
-const KINDS = new Set(["tender", "event"]);
+const KINDS = new Set(["tender", "event", "suggestion"]);
 const STATUSES = new Set(["interested", "not_relevant", "known", "comment"]);
 let directory = null;
 
@@ -71,6 +71,7 @@ module.exports = async function handler(req, res) {
       }
       const sum = {};
       rows.forEach((r) => {
+        if (r.kind === "suggestion") return;
         const k = r.kind + "|" + r.id;
         const s = sum[k] || (sum[k] = {interested: [], not_relevant: 0, known: []});
         if (r.status === "interested") s.interested.push(r.branch);

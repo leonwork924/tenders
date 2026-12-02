@@ -115,16 +115,16 @@ events:
     checked: 2026-12-01
 
   - name: ICA Biennial Conference 2027
-    start: 2027-10-16
+    start: 2027-10-19
     end: 2027-10-21
     city: Kuching, Sarawak
     country: MY
     themes: [archiving]
     role: [network]
     organizer: International Council on Archives
-    url: https://www.ica.org/
+    url: https://www.ica.org/event/save-the-date-ica-kuching-2027/
     status: official
-    note: Hosted by Sarawak State Library and the National Archives of Malaysia.
+    note: Hosted by Sarawak State Library and the National Archives of Malaysia. Theme and call for papers not yet announced.
     checked: 2026-12-01
 
   - name: ASA 2027 Conference (Australian Society of Archivists)
@@ -154,17 +154,17 @@ events:
     checked: 2026-12-01
 
   - name: IRMS Conference 2027
-    start: ""
-    end: ""
-    city: ""
+    start: 2027-05-16
+    end: 2027-05-18
+    city: Manchester
     country: GB
     themes: [archiving]
-    role: [attend]
+    role: [attend, exhibit]
     organizer: Information and Records Management Society
-    url: https://www.irms.org.uk
-    status: tbc
-    note: Call for papers open; dates and venue not announced.
-    checked: 2026-12-01
+    url: https://irmsconference.org.uk/
+    status: official
+    note: UK's main records-management conference, ~400 practitioners plus a vendor exhibition (Kimpton Clocktower Hotel).
+    checked: 2026-12-02
 
   - name: ARMA InfoCon 2027
     start: ""
@@ -203,4 +203,69 @@ events:
     url: https://des-show.com/
     status: official
     note: Large Spanish digital-transformation fair (document digitisation, automation); relevant for AGS Spain.
+    checked: 2026-12-02
+
+  - name: Merath Expo (Middle East Museums & Heritage)
+    start: 2027-06-01
+    end: 2027-06-03
+    city: Riyadh
+    country: SA
+    themes: [archiving]
+    role: [attend, exhibit]
+    organizer: dmg events
+    url: https://www.merathexpo.com/
+    status: official
+    note: Rescheduled to June 2027. Visitors include libraries, archives and government bodies; exhibitor sectors include archival conservation and museum logistics.
+    checked: 2026-12-02
+
+  - name: Shaping Knowledge Beyond Digital Archiving (Abu Dhabi)
+    start: 2027-01-18
+    end: 2027-01-21
+    city: Abu Dhabi
+    country: AE
+    themes: [archiving, digitisation]
+    role: [attend, network]
+    organizer: National Library and Archives of the UAE
+    url: https://shapingknowledge.com/
+    status: official
+    note: 3rd international digital-archives conference, hosted by the UAE National Library and Archives. Mostly academic, but the buyers of national archive digitisation are in the room.
+    checked: 2026-12-02
+
+  - name: SASA Annual Conference 2027 (South African Society of Archivists)
+    start: 2027-07-06
+    end: 2027-07-09
+    city: ""
+    country: ZA
+    themes: [archiving, digitisation]
+    role: [attend, network]
+    organizer: South African Society of Archivists
+    url: https://saarchivist.co.za/events
+    status: check
+    note: Dates from the SASA events page; city and venue not announced yet.
+    checked: 2026-12-02
+
+  - name: RIMPA Live Convention 2027 (42nd)
+    start: ""
+    end: ""
+    city: Brisbane
+    country: AU
+    themes: [archiving, digitisation]
+    role: [attend, exhibit]
+    organizer: RIMPA Global
+    url: https://www.rimpa.com.au/events/rimpa-live-2027.html
+    status: tbc
+    note: Brisbane confirmed on the organiser's page; dates not shown yet. 2026 edition was 20-22 October.
+    checked: 2026-12-02
+
+  - name: IMT Hanover (International Mobility & Talent Management Conference)
+    start: 2027-09-15
+    end: 2027-09-15
+    city: Hanover
+    country: DE
+    themes: [relocation]
+    role: [attend, network]
+    organizer: NetExpat, Allianz Care, Deloitte
+    url: https://www.netexpat.com/netexpat-events
+    status: official
+    note: Corporate global-mobility decision makers (client side), one of Europe's main mobility conferences.
     checked: 2026-12-02

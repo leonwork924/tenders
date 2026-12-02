@@ -28,6 +28,22 @@
   }
   function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }
 
+  function downloadIcs(e) {
+    function d(iso) { return iso.replace(/-/g, ""); }
+    function plus1(iso) { var x = new Date(iso + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + 1); return x.toISOString().slice(0, 10); }
+    function esc(t) { return String(t || "").replace(/([,;\\])/g, "\\$1").replace(/\n/g, "\\n"); }
+    var lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Tender Radar//EN", "BEGIN:VEVENT",
+      "UID:" + d(e.start) + "-" + encodeURIComponent(e.name).slice(0, 40) + "@tender-radar",
+      "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z",
+      "DTSTART;VALUE=DATE:" + d(e.start), "DTEND;VALUE=DATE:" + d(plus1(e.end || e.start)),
+      "SUMMARY:" + esc(e.name), "LOCATION:" + esc([e.city, e.country_name].filter(Boolean).join(", ")),
+      "DESCRIPTION:" + esc((e.note || "") + (e.url ? " " + e.url : "")), "END:VEVENT", "END:VCALENDAR"];
+    var blob = new Blob([lines.join("\r\n")], {type: "text/calendar"});
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+    a.download = e.name.replace(/[^a-z0-9]+/gi, "-").slice(0, 40) + ".ics"; document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+
   function render() {
     var q = document.getElementById("q").value.trim().toLowerCase();
     var th = document.getElementById("theme").value;
@@ -67,6 +83,11 @@
       } else { loc.textContent = "📍 Location to be announced"; loc.className += " tbc"; }
       body.appendChild(loc);
       body.appendChild(el("div", "ev-meta", e.organizer));
+      if (e.start && e.status !== "tbc") {
+        var cal = el("a", "ev-cal", "📆 Add to calendar"); cal.href = "#";
+        cal.addEventListener("click", function (ev) { ev.preventDefault(); downloadIcs(e); });
+        body.appendChild(cal);
+      }
       var chips = el("div");
       chips.appendChild(el("span", "chip " + e.status, STATUS[e.status]));
       e.themes.forEach(function (t) { chips.appendChild(el("span", "chip", LABEL[t] || t)); });
