@@ -141,3 +141,10 @@ footer { padding: 20px 24px 40px; color: var(--ink-soft); font-size: 12px; }
 .fb .fb-msg{color:#8a5a00}
 .fb input{padding:3px 8px;border:1px solid #c5d1de;border-radius:6px;min-width:220px;font-size:12px}
 @media (max-width:640px){.branch-bar{padding:8px 14px}}
+
+.bb-search{position:relative;min-width:260px;flex:0 1 340px}
+.bb-search input{width:100%;box-sizing:border-box;padding:5px 10px;border:1px solid #b9c8d8;border-radius:6px;font-size:13px}
+.bb-list{position:absolute;z-index:50;top:100%;left:0;right:0;margin-top:2px;background:#fff;border:1px solid #b9c8d8;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.15);max-height:320px;overflow:auto}
+.bb-opt{display:flex;flex-direction:column;padding:6px 10px;cursor:pointer}
+.bb-opt span{font-size:11px;color:#51606f}.bb-opt.on,.bb-opt:hover{background:#eaf1f8}.bb-opt.fz b{font-weight:500}
+.bb-sep{padding:5px 10px;font-size:11px;color:#51606f;background:#f6f8fa}

@@ -9,8 +9,53 @@
   var KEY = "tr_branch";
   var ctx = {branch: "", cc: "", countryName: "", region: "", dir: {}};
 
-  function store(v) { try { if (v) localStorage.setItem(KEY, v); else localStorage.removeItem(KEY); } catch (e) {} }
+  var CKEY = "tr_country";
+  function store(v, c) { try { if (v) localStorage.setItem(KEY, v); else localStorage.removeItem(KEY); if (c) localStorage.setItem(CKEY, c); else localStorage.removeItem(CKEY); } catch (e) {} }
   function stored() { try { return localStorage.getItem(KEY) || ""; } catch (e) { return ""; } }
+  function storedCountry() { try { return localStorage.getItem(CKEY) || ""; } catch (e) { return ""; } }
+  function norm(t) { return String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); }
+  function lev(a, b) {
+    var m = a.length, n = b.length, d = [], i, j;
+    if (Math.abs(m - n) > 3) return 9;
+    for (i = 0; i <= m; i++) d[i] = [i];
+    for (j = 1; j <= n; j++) d[0][j] = j;
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++)
+      d[i][j] = Math.min(d[i-1][j] + 1, d[i][j-1] + 1, d[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+    return d[m][n];
+  }
+  /* Search: substring/all-token matches first; when fewer than 3, add fuzzy "did you mean" suggestions. */
+  function search(dir, q) {
+    var nq = norm(q), toks = nq.split(" ").filter(Boolean), items = [];
+    Object.keys(dir).forEach(function (cc) {
+      var c = dir[cc];
+      items.push({type: "country", cc: cc, label: c.name, sub: "all branches · " + (c.region || ""), hay: norm(c.name + " " + cc + " " + (c.region || ""))});
+      (c.branches || []).forEach(function (b) {
+        items.push({type: "branch", cc: cc, branch: b, label: b, sub: c.name + (c.region ? " · " + c.region : ""), hay: norm(b + " " + c.name + " " + cc + " " + (c.region || ""))});
+      });
+    });
+    if (!toks.length) return {hits: [], fuzzy: []};
+    var hits = items.filter(function (it) { return toks.every(function (t) { return it.hay.indexOf(t) >= 0; }); });
+    hits.sort(function (a, b) {
+      var sa = (norm(a.label).indexOf(nq) === 0 ? 0 : 1) + (a.type === "country" ? 0.5 : 0), sb = (norm(b.label).indexOf(nq) === 0 ? 0 : 1) + (b.type === "country" ? 0.5 : 0);
+      return sa - sb || a.label.localeCompare(b.label);
+    });
+    var fuzzy = [];
+    if (hits.length < 3) {
+      var seen = {}; hits.forEach(function (h) { seen[h.type + h.cc + (h.branch || "")] = 1; });
+      items.forEach(function (it) {
+        var key = it.type + it.cc + (it.branch || "");
+        if (seen[key]) return;
+        var words = it.hay.split(" "), best = 9;
+        toks.forEach(function (t) { words.forEach(function (w) { var d = w.indexOf(t) === 0 ? 0 : lev(t, w); if (d < best) best = d; }); });
+        if (best <= Math.max(1, Math.ceil(nq.length / 3)) && best < 3) fuzzy.push({it: it, d: best});
+      });
+      fuzzy.sort(function (a, b) { return a.d - b.d || (a.it.type === "country" ? 0 : 1) - (b.it.type === "country" ? 0 : 1) || a.it.label.localeCompare(b.it.label); });
+      fuzzy = fuzzy.slice(0, 6).map(function (f) { return f.it; });
+      // still nothing: offer the region's countries as a way in
+      if (!hits.length && !fuzzy.length) fuzzy = items.filter(function (it) { return it.type === "country"; }).slice(0, 0);
+    }
+    return {hits: hits.slice(0, 10), fuzzy: fuzzy};
+  }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
   function findBranch(dir, name, cc) {
@@ -37,8 +82,9 @@
     var hit = null;
     if (b) hit = findBranch(dir, b, c);
     else if (!c && stored()) hit = findBranch(dir, stored(), "");
-    if (hit) { ctx.branch = hit.name; ctx.cc = hit.cc; store(hit.name); }
-    else if (c) { ctx.cc = c; }
+    else if (!c && !q.get("country") && storedCountry() && dir[storedCountry()]) c = storedCountry();
+    if (hit) { ctx.branch = hit.name; ctx.cc = hit.cc; store(hit.name, hit.cc); }
+    else if (c) { ctx.cc = c; store("", c); }
     if (ctx.cc) { ctx.countryName = dir[ctx.cc].name; ctx.region = dir[ctx.cc].region || ""; }
     ctx.dir = dir;
   }
@@ -68,19 +114,40 @@
     bar.className = "branch-bar";
     bar.textContent = "";
     bar.appendChild(el("span", "bb-label", "Your branch"));
-    var sel = el("select"); sel.id = "branch-select";
-    sel.appendChild(new Option(ctx.cc && !ctx.branch ? "Country view: " + ctx.countryName : "Choose your branch…", ""));
-    Object.keys(dir).sort(function (a, b) { return dir[a].name < dir[b].name ? -1 : 1; }).forEach(function (cc) {
-      var g = document.createElement("optgroup"); g.label = dir[cc].name;
-      dir[cc].branches.forEach(function (n) { var o = new Option(n, cc + "|" + n); if (n === ctx.branch && cc === ctx.cc) o.selected = true; g.appendChild(o); });
-      sel.appendChild(g);
+    var wrap = el("div", "bb-search");
+    var inp = el("input"); inp.type = "search"; inp.id = "branch-search"; inp.autocomplete = "off";
+    inp.placeholder = ctx.branch ? ctx.branch : (ctx.cc ? "Country view: " + ctx.countryName + " - change…" : "Search your branch or country…");
+    inp.setAttribute("aria-label", "Search your branch or country");
+    var list = el("div", "bb-list"); list.hidden = true; list.setAttribute("role", "listbox");
+    wrap.appendChild(inp); wrap.appendChild(list); bar.appendChild(wrap);
+    var rows = [], active = -1;
+    function pick(it) { if (it.type === "branch") { store(it.branch, it.cc); go({branch: it.branch, country: it.cc}); } else { store("", it.cc); go({country: it.cc}); } }
+    function paint() {
+      list.textContent = ""; rows = [];
+      var r = search(dir, inp.value);
+      function add(it, fuzzy) {
+        var row = el("div", "bb-opt" + (fuzzy ? " fz" : "")); row.setAttribute("role", "option");
+        row.appendChild(el("b", null, (it.type === "country" ? "🌍 " : "") + it.label));
+        row.appendChild(el("span", null, it.sub));
+        row.addEventListener("mousedown", function (e) { e.preventDefault(); pick(it); });
+        list.appendChild(row); rows.push({row: row, it: it});
+      }
+      if (!inp.value.trim()) { list.hidden = true; return; }
+      r.hits.forEach(function (h) { add(h, false); });
+      if (r.fuzzy.length) { list.appendChild(el("div", "bb-sep", r.hits.length ? "Also close to what you typed:" : "No exact match - did you mean:")); r.fuzzy.forEach(function (h) { add(h, true); }); }
+      if (!rows.length) list.appendChild(el("div", "bb-sep", "No match. Try the city, the country or the company name (e.g. 'Madrid', 'Spain', 'Pelichet')."));
+      active = rows.length ? 0 : -1; mark(); list.hidden = false;
+    }
+    function mark() { rows.forEach(function (x, i) { x.row.classList.toggle("on", i === active); }); }
+    inp.addEventListener("input", paint);
+    inp.addEventListener("focus", function () { if (inp.value.trim()) paint(); });
+    inp.addEventListener("blur", function () { setTimeout(function () { list.hidden = true; }, 120); });
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown" && rows.length) { active = (active + 1) % rows.length; mark(); e.preventDefault(); }
+      else if (e.key === "ArrowUp" && rows.length) { active = (active - 1 + rows.length) % rows.length; mark(); e.preventDefault(); }
+      else if (e.key === "Enter" && rows[active]) { pick(rows[active].it); e.preventDefault(); }
+      else if (e.key === "Escape") { list.hidden = true; }
     });
-    sel.addEventListener("change", function () {
-      if (!sel.value) { store(""); go({}); return; }
-      var p = sel.value.split("|");
-      go({branch: p.slice(1).join("|"), country: p[0]});
-    });
-    bar.appendChild(sel);
     if (ctx.cc) {
       bar.appendChild(el("span", "bb-where", "📍 " + ctx.countryName + (ctx.region ? " · " + ctx.region : "")));
       var share = el("button", "bb-btn", "Copy my link"); share.type = "button";
@@ -92,10 +159,10 @@
       });
       bar.appendChild(share);
       var clear = el("button", "bb-btn ghost", "Show everything"); clear.type = "button";
-      clear.addEventListener("click", function () { store(""); go({}); });
+      clear.addEventListener("click", function () { store("", ""); go({}); });
       bar.appendChild(clear);
     } else {
-      bar.appendChild(el("span", "bb-hint", "Pick your branch to see the tenders and events for your country and to send feedback."));
+      bar.appendChild(el("span", "bb-hint", "Type your branch or country: your choice is remembered on every tab."));
     }
   }
 
