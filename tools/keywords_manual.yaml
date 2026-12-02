@@ -38,6 +38,24 @@ groups:
       - document storage
       - records storage
       - file storage
+      - medical records
+      - patient records
+      - health records
+      - mobile shelving
+      - high density mobile
+      - compactus
+      - rolling shelving
+      - deacidification
+      - entsauerung
+      - archivgut
+      - aktenvernichtung
+      - registratur
+      - archivio storico
+      - gestione documentale
+      - conservacion de documentos
+      - custodia de documentos
+      - arquivo morto
+      - gestao documental
       - document preservation
       - archival storage
       - records centre
@@ -134,6 +152,21 @@ groups:
   digitisation:
     weight: 4.5
     terms:
+      - digitization services
+      - digitization of records
+      - digitalizacao de documentos
+      - digitalizacao de arquivos
+      - aktendigitalisierung
+      - digitalisierung von akten
+      - scannen von akten
+      - dematerialisation des documents
+      - numerisation de documents
+      - scansione e archiviazione
+      - digitalizacion de archivo
+      - digitalizacion de documentos
+      - digitalizacion de expedientes
+      - escaneo de expedientes
+      - escaneo de documentos
       - numerisation
       - numerisation de documents
       - numerisation de masse

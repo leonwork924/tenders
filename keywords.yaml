@@ -11,6 +11,7 @@ groups:
   weight: 5.0
   terms:
   - aktenlagerung
+  - aktenvernichtung
   - almacenamiento de documentos
   - archivage
   - archivage electronique
@@ -24,16 +25,19 @@ groups:
   - archives
   - archives diplomatiques
   - archives papier
+  - archivgut
   - archivi
   - archiviazione
   - archivierung
   - archiving
   - archiving services
   - archivio
+  - archivio storico
   - archiviste
   - archivo
   - archivo diplomatico
   - archivos
+  - arquivo morto
   - arsiv hizmet*
   - arsiv yonetimi
   - arsivleme
@@ -42,12 +46,16 @@ groups:
   - chancery archive*
   - classement d'archives
   - cloud storage for records
+  - compactus
   - confidential shredding
+  - conservacion de documentos
   - conservation des archives
   - conservazione degli archivi
   - conservazione documentale
   - custodia de archivos
+  - custodia de documentos
   - custodia documental
+  - deacidification
   - deposito archivistico
   - deposito de archivos
   - destruccion confidencial de documentos
@@ -69,12 +77,14 @@ groups:
   - electronic records management
   - electronic records management system
   - enterprise content management
+  - entsauerung
   - evrak saklama
   - file management
   - file storage
   - filing system*
   - fonds d'archives
   - ged
+  - gestao documental
   - gestion de archivos
   - gestion de documentos
   - gestion des archives
@@ -82,17 +92,22 @@ groups:
   - gestion documental
   - gestion electronique de document*
   - gestione documentale
+  - health records
+  - high density mobile
   - information management
   - jasa kearsipan
   - luu tru ho so
   - luu tru tai lieu
   - manajemen dokumen
+  - medical records
+  - mobile shelving
   - off-site archiving
   - off-site storage facility
   - off-site warehouse
   - offsite document storage
   - offsite storage
   - on-site storage
+  - patient records
   - pengarsipan
   - pengelolaan arsip
   - pengurusan dokumen
@@ -108,7 +123,9 @@ groups:
   - records management
   - records retrieval
   - records storage
+  - registratur
   - remote storage
+  - rolling shelving
   - schriftgutverwaltung
   - secure disposal
   - secure storage
@@ -155,6 +172,7 @@ groups:
   terms:
   - 3d digitization
   - acquisizione digitale
+  - aktendigitalisierung
   - alih media
   - arsiv dijitallestirme
   - born-digital
@@ -163,13 +181,18 @@ groups:
   - conversion digital
   - data migration
   - dematerialisation
+  - dematerialisation des documents
   - digital conversion
   - digitalisasi arsip
   - digitalisasi dokumen
   - digitalisation
   - digitalisier*
+  - digitalizacao de arquivos
+  - digitalizacao de documentos
   - digitalizacion
+  - digitalizacion de archivo
   - digitalizacion de documentos
+  - digitalizacion de expedientes
   - digitalizacion masiva
   - digitalization
   - digitalizzazione
@@ -189,6 +212,7 @@ groups:
   - digitization of monument
   - digitization of objects
   - digitization of picture
+  - digitization of records
   - digitization service*
   - dijitallestirme
   - document digitisation
@@ -200,6 +224,7 @@ groups:
   - erfassung von dokumenten
   - escaneo
   - escaneo de documentos
+  - escaneo de expedientes
   - escaneo masivo
   - evrak tarama
   - high resolution scanning
@@ -223,9 +248,11 @@ groups:
   - sayisallastirma
   - scan-on-demand
   - scannen
+  - scannen von akten
   - scanning
   - scansione
   - scansione documenti
+  - scansione e archiviazione
   - so hoa ho so
   - so hoa tai lieu
   - so hoa tai lieu luu tru
@@ -1078,7 +1105,6 @@ groups:
   - magasinage
   - manutention
   - metadata
-  - mobile shelving
   - mobility
   - moving
   - packing
