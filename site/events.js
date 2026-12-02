@@ -58,8 +58,6 @@
       if (ro && e.role.indexOf(ro) < 0) return false;
       if (st && e.status !== st) return false;
       if (co && e.country !== co) return false;
-      if (ctx.cc && sc === "country" && e.country && e.country !== ctx.cc) return false;
-      if (ctx.cc && sc === "region" && e.country && regionOfCc[e.country] !== ctx.region) return false;
       if (q && (e.name + " " + e.city + " " + e.organizer + " " + e.country_name).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
@@ -113,15 +111,7 @@
     data = d.events || [];
     var dir = ctx.dir || {};
     Object.keys(dir).forEach(function (cc) { regionOfCc[cc] = dir[cc].region; });
-    var scopeSel = document.getElementById("view-scope");
-    if (ctx.cc) {
-      var opts = [["country", "My country (" + ctx.countryName + ")"]];
-      if (ctx.region) opts.push(["region", "My region (" + ctx.region + ")"]);
-      opts.push(["all", "Everything"]);
-      opts.forEach(function (o) { scopeSel.appendChild(new Option(o[1], o[0])); });
-      scopeSel.value = ctx.region ? "region" : "all";
-      scopeSel.addEventListener("input", render);
-    } else { scopeSel.style.display = "none"; document.getElementById("view-scope-label").style.display = "none"; }
+    document.getElementById("view-scope").style.display = "none"; document.getElementById("view-scope-label").style.display = "none";
     var sel = document.getElementById("country"), seen = {};
     data.forEach(function (e) { if (e.country && !seen[e.country]) seen[e.country] = e.country_name; });
     Object.keys(seen).sort(function (a, b) { return seen[a] < seen[b] ? -1 : 1; }).forEach(function (cc) {

@@ -204,3 +204,7 @@ footer { padding: 20px 24px 40px; color: var(--ink-soft); font-size: 12px; }
 .bb-hero .bb-hint{display:none}
 .bb-hero .bb-btn,.bb-hero .bb-btn.ghost{color:#fff;border-color:rgba(255,255,255,.6);background:transparent}
 .bb-hero .bb-label{color:#fff}
+
+.other-section{margin:28px 0 0;padding-top:8px;border-top:3px solid #d3deea}
+.other-section h2{font-size:17px;color:#1b3a5c;margin:12px 24px 2px}
+.other-note{margin:0 24px 12px;font-size:13px;color:#51606f}

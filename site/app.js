@@ -157,7 +157,6 @@ async function main() {
   srcSel.addEventListener('change', e => { state.src = e.target.value; refresh(); });
   countrySel.addEventListener('change', e => { state.country = e.target.value; refresh(); });
   document.getElementById('urgent-only').addEventListener('change', e => { state.urgentOnly = e.target.checked; refresh(); });
-  document.getElementById('branch-only').addEventListener('change', e => { state.branchOnly = e.target.checked; refresh(); });
   document.querySelectorAll('thead th[data-key]').forEach(th => {
     th.addEventListener('click', () => {
       const key = th.dataset.key;
@@ -207,7 +206,6 @@ async function main() {
     if (state.country) items = items.filter(it => it.country === state.country);
     if (state.src) items = items.filter(it => it.source === state.src);
     if (state.urgentOnly) items = items.filter(it => it.days_left !== '' && it.days_left !== null && parseInt(it.days_left, 10) <= 7);
-    if (state.branchOnly) items = items.filter(hasBranch);
     if (state.activities.size) items = items.filter(it => activitiesOf(it).some(a => state.activities.has(a)));
     if (state.regions.size) items = items.filter(it => state.regions.has(regionOf[it.country_name] || regionOf[it.country]));
     if (state.q) {
@@ -222,17 +220,28 @@ async function main() {
       const cmp = numeric ? (an - bn) : String(av ?? '').localeCompare(String(bv ?? ''));
       return state.sortAsc ? cmp : -cmp;
     });
-    render(items);
+    // Countries with a branch first; the rest goes in its own section below.
+    const withB = branchSet.size ? items.filter(hasBranch) : items;
+    const noB = branchSet.size ? items.filter(it => !hasBranch(it)) : [];
+    document.getElementById('count').textContent = `${withB.length} / ${data.items.length}`;
+    render(withB);
+    const sec = document.getElementById('other-section');
+    sec.style.display = noB.length ? '' : 'none';
+    if (noB.length) {
+      document.getElementById('other-title').textContent = `🌐 Tenders in countries without a branch (${noB.length})`;
+      renderInto(noB, {tbody: document.getElementById('tbody-o'), cards: document.getElementById('cards-o'), wrap: document.getElementById('table-wrap-o')});
+    }
   }
 
   function render(items) {
+    renderInto(items, {tbody: document.getElementById('tbody'), cards: document.getElementById('cards'), wrap: document.getElementById('table-wrap'), empty: document.getElementById('empty')});
+  }
+
+  function renderInto(items, els) {
     const maxScore = Math.max(1, ...items.map(it => it.score || 0));
-    const tbody = document.getElementById('tbody');
-    const cards = document.getElementById('cards');
-    const empty = document.getElementById('empty');
-    document.getElementById('count').textContent = `${items.length} / ${data.items.length}`;
+    const tbody = els.tbody, cards = els.cards, empty = els.empty || document.createElement('p');
     const cardsOn = state.layout === 'cards';
-    document.getElementById('table-wrap').style.display = cardsOn ? 'none' : '';
+    els.wrap.style.display = cardsOn ? 'none' : '';
     cards.style.display = cardsOn ? '' : 'none';
     document.getElementById('lay-cards').classList.toggle('on', cardsOn);
     document.getElementById('lay-table').classList.toggle('on', !cardsOn);

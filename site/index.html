@@ -42,7 +42,6 @@
   <label for="src">Source</label>
   <select id="src"><option value="">all</option></select>
   <label class="check"><input type="checkbox" id="urgent-only"> Closing ≤ 7 days</label>
-  <label class="check"><input type="checkbox" id="branch-only"> 🏢 Branch countries only</label>
 </div>
 
 <div class="toolbar" id="activity-filter" style="flex-wrap:wrap;gap:6px"></div>
@@ -74,6 +73,21 @@
   </table>
   </div>
   <p class="empty" id="empty" style="display:none">No tenders match this filter.</p>
+  <section id="other-section" class="other-section" style="display:none">
+    <h2 id="other-title"></h2>
+    <p class="other-note">Countries where we have no branch yet: useful to spot new markets or to pass to a neighbouring branch.</p>
+    <div id="cards-o" class="cards"></div>
+    <div id="table-wrap-o">
+    <table>
+      <thead><tr>
+        <th data-key="score">Score</th><th data-key="title">Tender</th><th data-key="buyer" class="hide-sm">Buyer</th>
+        <th data-key="country_name">Country</th><th data-key="deadline">Deadline</th>
+        <th data-key="value" class="hide-sm">Value</th><th data-key="source" class="hide-sm">Source</th>
+      </tr></thead>
+      <tbody id="tbody-o"></tbody>
+    </table>
+    </div>
+  </section>
 </main>
 
 <main id="view-history" style="display:none">
