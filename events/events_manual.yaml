@@ -179,18 +179,18 @@ events:
     note: 2026 edition was 25-28 October in Savannah; 2027 not yet announced.
     checked: 2026-12-01
 
-  - name: Worldwide ERC Global 2027
-    start: ""
-    end: ""
-    city: ""
+  - name: WERC Global 27 (Worldwide ERC / Talent Everywhere)
+    start: 2027-10-12
+    end: 2027-10-15
+    city: Orlando
     country: US
     themes: [relocation]
     role: [network, exhibit]
-    organizer: Worldwide ERC
-    url: https://www.worldwideerc.org/
-    status: tbc
-    note: 2026 edition was 27-30 October in Chicago; 2027 not yet announced.
-    checked: 2026-12-01
+    organizer: Worldwide ERC (Talent Everywhere)
+    url: https://www.talenteverywhere.org/Education/Webinars/Webinar-Details/werc-global-27
+    status: official
+    note: Largest corporate relocation / talent-mobility conference. Dates and city from the organiser's save-the-date page.
+    checked: 2026-12-02
 
   - name: DES - Digital Enterprise Show 2027
     start: 2027-06-08
@@ -268,4 +268,17 @@ events:
     url: https://www.netexpat.com/netexpat-events
     status: official
     note: Corporate global-mobility decision makers (client side), one of Europe's main mobility conferences.
+    checked: 2026-12-02
+
+  - name: RA Movers Network Event 2027 (ReloAdvisor)
+    start: 2027-02-03
+    end: 2027-02-07
+    city: Istanbul
+    country: TR
+    themes: [moving, relocation]
+    role: [network, exhibit]
+    organizer: ReloAdvisor
+    url: https://www.reloadvisor-event.org/
+    status: official
+    note: 6th edition, Swissotel The Bosphorus. Movers, service providers, tech and corporates; speed dating and booths (new in 2027). Ticket EUR 1,099 until 13 Jan 2027, EUR 1,399 after.
     checked: 2026-12-02

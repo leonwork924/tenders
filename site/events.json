@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-02",
- "count": 20,
+ "count": 21,
  "events": [
   {
    "name": "Shaping Knowledge Beyond Digital Archiving (Abu Dhabi)",
@@ -56,6 +56,29 @@
     "Contact 365"
    ],
    "days_to": 57
+  },
+  {
+   "name": "RA Movers Network Event 2027 (ReloAdvisor)",
+   "start": "2027-02-03",
+   "end": "2027-02-07",
+   "city": "Istanbul",
+   "country": "TR",
+   "country_name": "TR",
+   "themes": [
+    "moving",
+    "relocation"
+   ],
+   "role": [
+    "network",
+    "exhibit"
+   ],
+   "organizer": "ReloAdvisor",
+   "url": "https://www.reloadvisor-event.org/",
+   "status": "official",
+   "note": "6th edition, Swissotel The Bosphorus. Movers, service providers, tech and corporates; speed dating and booths (new in 2027). Ticket EUR 1,099 until 13 Jan 2027, EUR 1,399 after.",
+   "checked": "2026-12-02",
+   "branches": [],
+   "days_to": 63
   },
   {
    "name": "LACMA 2027 Convention",
@@ -594,6 +617,30 @@
    "days_to": 306
   },
   {
+   "name": "WERC Global 27 (Worldwide ERC / Talent Everywhere)",
+   "start": "2027-10-12",
+   "end": "2027-10-15",
+   "city": "Orlando",
+   "country": "US",
+   "country_name": "United States",
+   "themes": [
+    "relocation"
+   ],
+   "role": [
+    "network",
+    "exhibit"
+   ],
+   "organizer": "Worldwide ERC (Talent Everywhere)",
+   "url": "https://www.talenteverywhere.org/Education/Webinars/Webinar-Details/werc-global-27",
+   "status": "official",
+   "note": "Largest corporate relocation / talent-mobility conference. Dates and city from the organiser's save-the-date page.",
+   "checked": "2026-12-02",
+   "branches": [
+    "Memorist USA"
+   ],
+   "days_to": 314
+  },
+  {
    "name": "ICA Biennial Conference 2027",
    "start": "2027-10-19",
    "end": "2027-10-21",
@@ -662,30 +709,6 @@
    "note": "Brisbane confirmed on the organiser's page; dates not shown yet. 2026 edition was 20-22 October.",
    "checked": "2026-12-02",
    "branches": [],
-   "days_to": null
-  },
-  {
-   "name": "Worldwide ERC Global 2027",
-   "start": "",
-   "end": "",
-   "city": "",
-   "country": "US",
-   "country_name": "United States",
-   "themes": [
-    "relocation"
-   ],
-   "role": [
-    "network",
-    "exhibit"
-   ],
-   "organizer": "Worldwide ERC",
-   "url": "https://www.worldwideerc.org/",
-   "status": "tbc",
-   "note": "2026 edition was 27-30 October in Chicago; 2027 not yet announced.",
-   "checked": "2026-12-01",
-   "branches": [
-    "Memorist USA"
-   ],
    "days_to": null
   }
  ]
