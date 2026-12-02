@@ -18,8 +18,19 @@ const STATUSES = new Set(["interested", "not_relevant", "known", "comment"]);
 let directory = null;
 
 function creds() {
-  const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+  const e = process.env;
+  let url = e.KV_REST_API_URL || e.UPSTASH_REDIS_REST_URL;
+  let token = e.KV_REST_API_TOKEN || e.UPSTASH_REDIS_REST_TOKEN;
+  if (!url || !token) {
+    // The Vercel integration can use a custom prefix (e.g. STORAGE_REST_API_URL): look for any matching pair.
+    const names = Object.keys(e);
+    const u = names.find((n) => /_REST_(API_)?URL$/.test(n) && !/READ_ONLY/.test(n) && /^https?:\/\//.test(e[n] || ""));
+    if (u) {
+      const base = u.replace(/_REST_(API_)?URL$/, "");
+      const t = names.find((n) => n.indexOf(base) === 0 && /_REST_(API_)?TOKEN$/.test(n) && !/READ_ONLY/.test(n));
+      if (t) { url = e[u]; token = e[t]; }
+    }
+  }
   return url && token ? {url, token} : null;
 }
 
