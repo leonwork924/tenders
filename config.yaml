@@ -146,6 +146,17 @@ sources:
     - name: AIIB corporate procurement
       url: https://www.aiib.org/en/rss/aiib-corporate-procurements-rss.xml
       country: ''
+    # Spain PLACSP open-data syndication (daily Atom, max 500 newest tenders, excl. minor contracts)
+    - name: Spain PLACSP
+      url: https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom
+      country: ES
+    # Inter-American Development Bank procurement notices (official IDBPPI RSS, documented at iadb.org)
+    - name: IDB procurement notices
+      url: http://www5.iadb.org/idbppi/idbppirss?pLanguage=ENGLISH&pType=NG,NS
+      country: ''
+    - name: Spain PLACSP aggregated platforms
+      url: https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom
+      country: ES
   csv_inbox:
     enabled: true
     type: csv_inbox
