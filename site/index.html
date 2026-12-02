@@ -19,6 +19,8 @@
   <button id="subtab-history" onclick="showSubtab('history')">History</button>
 </nav>
 
+<div id="branch-summary" class="branch-summary" style="display:none"></div>
+
 <div id="renewal-alert" class="renewal-alert" style="display:none"></div>
 
 <div id="active-toolbar" class="toolbar">
@@ -34,6 +36,8 @@
   <select id="src"><option value="">all</option></select>
   <label class="check"><input type="checkbox" id="urgent-only"> Closing ≤ 7 days</label>
   <label class="check"><input type="checkbox" id="branch-only"> 🏢 Branch countries only</label>
+  <label class="check"><input type="checkbox" id="mine-only"> 👍 My interested</label>
+  <span class="layout-toggle"><button type="button" id="lay-cards" class="on">▦ Cards</button><button type="button" id="lay-table">☰ Table</button></span>
   <span class="count" id="count"></span>
   <button id="health-toggle" type="button">Source status</button>
 </div>
@@ -42,6 +46,7 @@
 <div class="toolbar" id="region-filter" style="flex-wrap:wrap;gap:6px"></div>
 
 <div id="health-panel" class="health-panel" style="display:none">
+  <p class="health-intro">Each line is a place we read tenders from. <b>OK</b> = working. Other states usually mean "nothing new published lately" (or a website that is temporarily down), not a problem on your side. Many are national portals that publish few notices.</p>
   <table>
     <thead><tr><th>Source</th><th>Last run</th><th>Status</th><th>Last new tender</th><th>New (14 d)</th><th>Active tenders</th></tr></thead>
     <tbody id="health-tbody"></tbody>
@@ -49,6 +54,8 @@
 </div>
 
 <main id="view-active">
+  <div id="cards" class="cards"></div>
+  <div id="table-wrap">
   <table>
     <thead>
       <tr>
@@ -63,6 +70,7 @@
     </thead>
     <tbody id="tbody"></tbody>
   </table>
+  </div>
   <p class="empty" id="empty" style="display:none">No tenders match this filter.</p>
 </main>
 

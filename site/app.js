@@ -3,7 +3,7 @@
 // on every push, so this file just has to render whatever is in data.json
 // today.
 
-const state = { minScore: 12, scope: 'all', q: '', src: '', country: '', urgentOnly: false, branchOnly: false, sortKey: 'score', sortAsc: false, activities: new Set(), regions: new Set() };
+const state = { minScore: 12, scope: 'all', q: '', src: '', country: '', urgentOnly: false, branchOnly: false, sortKey: 'score', sortAsc: false, layout: 'cards', mine: false, activities: new Set(), regions: new Set() };
 
 const ACTIVITY_LABELS = {
   records_management: 'Records & archive management',
@@ -207,13 +207,14 @@ async function main() {
     </tr>`;
   }).join('') || '<tr><td colspan="6">No data yet.</td></tr>';
   const nBad = health.filter(s => s.state && s.state !== 'ok').length;
-  if (nBad) document.getElementById('health-toggle').textContent = `Data sources: ${nBad} to check`;
+  document.getElementById('health-toggle').textContent = `Sources: ${health.length - nBad} working · ${nBad} to watch`;
   document.getElementById('health-toggle').addEventListener('click', () => {
     healthPanel.style.display = healthPanel.style.display === 'none' ? 'block' : 'none';
   });
 
   function refresh() {
     let items = (data.items || []).filter(it => (it.score || 0) >= state.minScore);
+    if (state.mine) { const mine = myInterested(); items = (data.items || []).filter(it => mine.has(it.uid)); }
     if (ctx.cc && state.scope === 'country') items = items.filter(it => it.cc === ctx.cc);
     if (ctx.cc && state.scope === 'region') items = items.filter(it => (regionOf[it.country_name] || regionOf[it.country]) === ctx.region);
     if (state.country) items = items.filter(it => it.country === state.country);
@@ -240,15 +241,53 @@ async function main() {
   function render(items) {
     const maxScore = Math.max(1, ...items.map(it => it.score || 0));
     const tbody = document.getElementById('tbody');
+    const cards = document.getElementById('cards');
     const empty = document.getElementById('empty');
     document.getElementById('count').textContent = `${items.length} / ${data.items.length}`;
+    const cardsOn = state.layout === 'cards';
+    document.getElementById('table-wrap').style.display = cardsOn ? 'none' : '';
+    cards.style.display = cardsOn ? '' : 'none';
+    document.getElementById('lay-cards').classList.toggle('on', cardsOn);
+    document.getElementById('lay-table').classList.toggle('on', !cardsOn);
 
     if (!items.length) {
-      tbody.innerHTML = '';
+      tbody.innerHTML = ''; cards.innerHTML = '';
       empty.style.display = 'block';
+      empty.textContent = state.mine ? 'You have not marked any tender as "Interested" yet.' : 'No tenders match this filter. Try lowering the minimum score or choosing "Everything" in View.';
       return;
     }
     empty.style.display = 'none';
+    if (cardsOn) {
+      tbody.innerHTML = '';
+      cards.innerHTML = items.map(it => {
+        const dl = it.days_left !== '' && it.days_left !== null && it.days_left !== undefined;
+        const sc = Math.round(it.score || 0);
+        const fit = sc >= 20 ? 'top' : sc >= 15 ? 'strong' : 'ok';
+        const why = activitiesOf(it).map(a => ACTIVITY_LABELS[a]).filter(Boolean);
+        const lines = (it.brief && it.brief.lines) || [];
+        const tags = (lines.length ? lines : why).slice(0, 3).map(t => `<span class="tag">${esc(t)}</span>`).join('');
+        return `<article class="card ${dl && urgency(it.days_left) === 'soon' ? 'urgent' : ''}">
+          <div class="card-top">
+            <span class="fit ${fit}" title="Relevance score">${sc}</span>
+            <div class="card-main">
+              <a class="title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+              ${it.is_new ? '<span class="new-badge">New</span>' : ''}
+              <div class="card-meta">${esc(it.buyer || 'Buyer not stated')} · ${esc(it.country_name || it.country)}${hasBranch(it) ? ' 🏢' : ''}</div>
+            </div>
+            <div class="card-dl ${dl ? urgency(it.days_left) : ''}">
+              ${it.deadline ? `<b>${dl ? esc(it.days_left) + ' days' : esc(it.deadline.slice(0, 10))}</b><span>deadline ${esc(it.deadline.slice(0, 10))}</span>` : '<span>No deadline stated</span>'}
+            </div>
+          </div>
+          <div class="card-tags">${tags}${it.value ? `<span class="tag val">${esc(money(it.value, it.currency))}</span>` : ''}</div>
+          ${briefHtml(it, hasBranch(it))}
+          ${it.description ? `<details class="summary"><summary>summary</summary>${esc(it.description)}</details>` : ''}
+          <div class="fb" data-kind="tender" data-id="${esc(it.uid)}" data-title="${esc((it.title || '').slice(0, 120))}"></div>
+        </article>`;
+      }).join('');
+      if (window.Feedback) Feedback.mount(cards);
+      return;
+    }
+    cards.innerHTML = '';
     tbody.innerHTML = items.map(it => `
       <tr>
         <td class="num">
@@ -274,6 +313,49 @@ async function main() {
       </tr>`).join('');
     if (window.Feedback) Feedback.mount(tbody);
   }
+
+  // Layout toggle (cards = default, table for power users) and "my interested" filter.
+  try { const l = localStorage.getItem('tr_layout'); if (l === 'table' || l === 'cards') state.layout = l; } catch (e) {}
+  const setLayout = l => { state.layout = l; try { localStorage.setItem('tr_layout', l); } catch (e) {} refresh(); };
+  document.getElementById('lay-cards').addEventListener('click', () => setLayout('cards'));
+  document.getElementById('lay-table').addEventListener('click', () => setLayout('table'));
+  document.getElementById('mine-only').addEventListener('change', e => { state.mine = e.target.checked; refresh(); });
+  function myInterested() {
+    let m = {}; try { m = JSON.parse(localStorage.getItem('tr_fb') || '{}'); } catch (e) {}
+    const pre = (ctx.branch || '') + '|tender|';
+    return new Set(Object.keys(m).filter(k => k.indexOf(pre) === 0 && m[k] === 'interested').map(k => k.slice(pre.length)));
+  }
+
+  // Summary strip: what matters for the chosen branch, or a 3-step welcome when none is chosen.
+  async function summaryStrip() {
+    const box = document.getElementById('branch-summary');
+    if (!ctx.cc) {
+      let seen = false; try { seen = localStorage.getItem('tr_tip') === '1'; } catch (e) {}
+      if (seen) { box.style.display = 'none'; return; }
+      box.innerHTML = `<div class="welcome"><b>Welcome to Tender Radar.</b>
+        <ol><li>Type your <b>branch or country</b> in the blue bar above: the choice is remembered on every tab.</li>
+        <li>Read the tenders for your country: each card says what is asked, the deadline and the buyer.</li>
+        <li>Press <b>👍 Interested</b>, <b>🚫 Not relevant</b> or <b>📌 Already on it</b>: it teaches the tool and tells HQ.</li></ol>
+        <button type="button" id="tip-close" class="bb-btn ghost">Got it</button></div>`;
+      box.style.display = '';
+      document.getElementById('tip-close').addEventListener('click', () => { try { localStorage.setItem('tr_tip', '1'); } catch (e) {} box.style.display = 'none'; });
+      return;
+    }
+    const mineAll = (data.items || []).filter(it => it.cc === ctx.cc && (it.score || 0) >= state.minScore);
+    const soon = mineAll.filter(it => it.days_left !== '' && it.days_left !== null && parseInt(it.days_left, 10) <= 14).length;
+    const fresh = mineAll.filter(it => it.is_new).length;
+    let nEv = 0;
+    try { const ev = await (await fetch('events.json', {cache: 'no-store'})).json(); nEv = (ev.events || []).filter(e => e.country === ctx.cc).length; } catch (e) {}
+    const pill = (n, label, cls, href) => `<${href ? 'a href="' + href + '"' : 'span'} class="pill ${cls}"><b>${n}</b> ${label}</${href ? 'a' : 'span'}>`;
+    box.innerHTML = `<div class="sum-title">${esc(ctx.branch || ctx.countryName)} <span>· ${esc(ctx.countryName)}</span></div>` +
+      pill(mineAll.length, 'open tenders for your country', mineAll.length ? 'ok' : 'none') +
+      pill(soon, 'closing within 14 days', soon ? 'warn' : 'none') +
+      pill(fresh, 'new this week', fresh ? 'ok' : 'none') +
+      pill(nEv, 'upcoming events', nEv ? 'ok' : 'none', 'events.html') +
+      (mineAll.length ? '' : '<span class="sum-note">Nothing yet for your country: switch View to "My region" or "Everything" to see neighbours, and tell us what you would like to see.</span>');
+    box.style.display = '';
+  }
+  summaryStrip();
 
   refresh();
   loadHistory();

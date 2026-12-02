@@ -29,7 +29,7 @@
     var ctx = window.BranchCtx || {};
     if (!ctx.branch) {
       msg.textContent = "Pick your branch in the bar above first.";
-      var s = document.getElementById("branch-select"); if (s) s.focus();
+      var s = document.getElementById("branch-search"); if (s) s.focus();
       return;
     }
     var kind = root.dataset.kind, id = root.dataset.id;
