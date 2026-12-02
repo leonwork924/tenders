@@ -72,7 +72,16 @@ async function main() {
   } catch (e) {
     console.warn('branches.json unavailable, branch filter disabled', e);
   }
+  // The branch directory (Santa Fe / Sanelo already excluded) is the source of truth; the old
+  // all-networks branches.json is only a fallback if the directory is unavailable.
+  let dirCodes = new Set();
+  try {
+    const dres = await fetch('branch_directory.json', {cache: 'no-store'});
+    dirCodes = new Set(Object.keys((await dres.json()).countries || {}));
+  } catch (e) { console.warn('branch_directory.json unavailable', e); }
+  if (dirCodes.size) branchSet = dirCodes;
   function hasBranch(it) {
+    if (dirCodes.size) return dirCodes.has(it.cc);
     return branchSet.has(String(it.country_name || '').toLowerCase())
         || branchSet.has(String(it.country || '').toLowerCase());
   }
