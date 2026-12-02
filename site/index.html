@@ -26,24 +26,26 @@
 <div id="active-toolbar" class="toolbar">
   <label for="q">Filter</label>
   <input id="q" type="search" placeholder="title, buyer, keyword…" autocomplete="off">
-  <label for="country">Country</label>
-  <select id="country"><option value="">all</option></select>
   <label for="view-scope" id="view-scope-label">View</label>
   <select id="view-scope"></select>
   <label for="min-score">Min score</label>
   <select id="min-score"><option value="8">8 (everything)</option><option value="12">12 (recommended)</option><option value="15">15 (strong)</option><option value="20">20 (top)</option></select>
+  <label class="check"><input type="checkbox" id="mine-only"> 👍 My interested</label>
+  <span class="layout-toggle"><button type="button" id="lay-cards" class="on">▦ Cards</button><button type="button" id="lay-table">☰ Table</button></span>
+  <span class="count" id="count"></span>
+  <button id="more-toggle" type="button" aria-expanded="false">⚙ More filters</button>
+  <button id="health-toggle" type="button">Source status</button>
+</div>
+<div class="toolbar more-filters" id="more-filters" style="display:none">
+  <label for="country">Country</label>
+  <select id="country"><option value="">all</option></select>
   <label for="src">Source</label>
   <select id="src"><option value="">all</option></select>
   <label class="check"><input type="checkbox" id="urgent-only"> Closing ≤ 7 days</label>
   <label class="check"><input type="checkbox" id="branch-only"> 🏢 Branch countries only</label>
-  <label class="check"><input type="checkbox" id="mine-only"> 👍 My interested</label>
-  <span class="layout-toggle"><button type="button" id="lay-cards" class="on">▦ Cards</button><button type="button" id="lay-table">☰ Table</button></span>
-  <span class="count" id="count"></span>
-  <button id="health-toggle" type="button">Source status</button>
 </div>
 
 <div class="toolbar" id="activity-filter" style="flex-wrap:wrap;gap:6px"></div>
-<div class="toolbar" id="region-filter" style="flex-wrap:wrap;gap:6px"></div>
 
 <div id="health-panel" class="health-panel" style="display:none">
   <p class="health-intro">Each line is a place we read tenders from. <b>OK</b> = working. Other states usually mean "nothing new published lately" (or a website that is temporarily down), not a problem on your side. Many are national portals that publish few notices.</p>

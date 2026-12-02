@@ -64,11 +64,11 @@ nav.branches { display: none; }
 .count { margin-left: auto; font-family: var(--mono); font-size: 12px; color: var(--ink-soft); }
 
 .toolbar label.check { display: flex; align-items: center; gap: 5px; cursor: pointer; text-transform: none; letter-spacing: normal; color: var(--ink); }
-#health-toggle {
+#health-toggle, #more-toggle {
   font: inherit; font-size: 12px; padding: 6px 12px; border: 1px solid var(--rule);
   border-radius: 3px; background: #fff; color: var(--ink-soft); cursor: pointer;
 }
-#health-toggle:hover { background: #f7f9fb; }
+#health-toggle:hover, #more-toggle:hover { background: #f7f9fb; }
 .health-panel { padding: 0 24px 12px; background: var(--card); border-bottom: 1px solid var(--rule); }
 .health-panel table { font-size: 12px; }
 .health-panel th { position: static; }

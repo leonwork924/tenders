@@ -129,24 +129,11 @@ async function main() {
     activityEl.appendChild(btn);
   });
 
-  // Region buttons -- derived from the countries present in today's data.
-  const regionsPresent = new Set();
-  (data.items || []).forEach(it => {
-    const r = regionOf[it.country_name] || regionOf[it.country];
-    if (r) regionsPresent.add(r);
-  });
-  const regionEl = document.getElementById('region-filter');
-  Array.from(regionsPresent).sort().forEach(r => {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'filter-btn';
-    btn.textContent = r;
-    btn.addEventListener('click', () => {
-      if (state.regions.has(r)) state.regions.delete(r); else state.regions.add(r);
-      btn.classList.toggle('on');
-      refresh();
-    });
-    regionEl.appendChild(btn);
+  document.getElementById('more-toggle').addEventListener('click', e => {
+    const box = document.getElementById('more-filters');
+    const open = box.style.display === 'none';
+    box.style.display = open ? '' : 'none';
+    e.target.setAttribute('aria-expanded', open);
   });
 
   // Quality + scope controls. With a branch/country chosen, default to "my country".
