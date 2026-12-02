@@ -317,15 +317,7 @@ async function main() {
   async function summaryStrip() {
     const box = document.getElementById('branch-summary');
     if (!ctx.cc) {
-      let seen = false; try { seen = localStorage.getItem('tr_tip') === '1'; } catch (e) {}
-      if (seen) { box.style.display = 'none'; return; }
-      box.innerHTML = `<div class="welcome"><b>Welcome to Tender Radar.</b>
-        <ol><li>Type your <b>branch or country</b> in the blue bar above: the choice is remembered on every tab.</li>
-        <li>Read the tenders for your country: each card says what is asked, the deadline and the buyer.</li>
-        <li>Press <b>👍 Interested</b>, <b>🚫 Not relevant</b> or <b>📌 Already on it</b>: it teaches the tool and tells HQ.</li></ol>
-        <button type="button" id="tip-close" class="bb-btn ghost">Got it</button></div>`;
-      box.style.display = '';
-      document.getElementById('tip-close').addEventListener('click', () => { try { localStorage.setItem('tr_tip', '1'); } catch (e) {} box.style.display = 'none'; });
+      box.style.display = 'none';
       return;
     }
     const mineAll = (data.items || []).filter(it => it.cc === ctx.cc && (it.score || 0) >= state.minScore);

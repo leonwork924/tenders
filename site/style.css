@@ -187,3 +187,20 @@ footer { padding: 20px 24px 40px; color: var(--ink-soft); font-size: 12px; }
 .bb-modal-btns button{padding:9px 16px;border-radius:7px;border:1px solid #1b3a5c;cursor:pointer;font-size:14px}
 .bb-yes{background:#1b3a5c;color:#fff}.bb-no{background:#fff;color:#1b3a5c}
 .bb-modal .bb-modal-note{font-size:12px;color:#6a7783}
+
+.branch-bar.bb-hero{padding:22px 24px;background:linear-gradient(135deg,#1b3a5c,#2c5d8f);border-bottom:0;color:#fff;gap:16px 24px}
+.bb-hero-t{flex:1 1 380px}
+.bb-hero-h{font-size:22px;font-weight:700;margin-bottom:4px}
+.bb-hero-s{font-size:14px;opacity:.9;margin-bottom:10px}
+.bb-hero-b{display:flex;flex-wrap:wrap;gap:8px}
+.bb-chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:3px 11px;font-size:12px}
+.bb-hero .bb-search{flex:1 1 360px;max-width:520px}
+.bb-hero .bb-search input{padding:13px 16px;font-size:16px;border:2px solid #fff;border-radius:10px;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:bbpulse 2.2s ease-out 3}
+.bb-hero .bb-list{color:#1b3a5c}
+.bb-nudge{color:#8a5a00;font-weight:600}
+@keyframes bbpulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}100%{box-shadow:0 0 0 14px rgba(255,255,255,0)}}
+@media (max-width:640px){.branch-bar.bb-hero{padding:18px 14px}.bb-hero-h{font-size:19px}}
+.bb-suggest[hidden]{display:none!important}
+.bb-hero .bb-hint{display:none}
+.bb-hero .bb-btn,.bb-hero .bb-btn.ghost{color:#fff;border-color:rgba(255,255,255,.6);background:transparent}
+.bb-hero .bb-label{color:#fff}

@@ -139,10 +139,23 @@
     }
     bar.className = "branch-bar";
     bar.textContent = "";
-    bar.appendChild(el("span", "bb-label", "Your branch"));
+    var hero = !ctx.branch && !ctx.cc;
+    if (hero) {
+      bar.className = "branch-bar bb-hero";
+      var h = el("div", "bb-hero-t");
+      h.appendChild(el("div", "bb-hero-h", "👋 Start here: find your branch"));
+      h.appendChild(el("div", "bb-hero-s", "30 seconds, no login. Type your city, country or company name."));
+      var ul = el("div", "bb-hero-b");
+      ["🎯 Tenders and events for your country", "👍 Tell HQ what is relevant to you", "📬 Weekly digest for your branch"].forEach(function (t) { ul.appendChild(el("span", "bb-chip", t)); });
+      h.appendChild(ul);
+      bar.appendChild(h);
+    } else {
+      bar.appendChild(el("span", "bb-label", ctx.branch ? "Your branch" : "Country view"));
+      if (!ctx.branch) bar.appendChild(el("span", "bb-nudge", "Pick your branch to send feedback to HQ →"));
+    }
     var wrap = el("div", "bb-search");
     var inp = el("input"); inp.type = "search"; inp.id = "branch-search"; inp.autocomplete = "off";
-    inp.placeholder = ctx.branch ? ctx.branch : (ctx.cc ? "Country view: " + ctx.countryName + " - change…" : "Search your branch or country…");
+    inp.placeholder = ctx.branch ? ctx.branch : (ctx.cc ? "Country view: " + ctx.countryName + " - find my branch…" : "🔍 e.g. Madrid, Spain, Pelichet…");
     inp.setAttribute("aria-label", "Search your branch or country");
     var list = el("div", "bb-list"); list.hidden = true; list.setAttribute("role", "listbox");
     wrap.appendChild(inp); wrap.appendChild(list); bar.appendChild(wrap);
