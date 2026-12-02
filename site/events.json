@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "count": 14,
  "events": [
   {
@@ -27,7 +27,7 @@
     "Contact 365 Limited t/a Executive Relocations Africa",
     "Contact 365"
    ],
-   "days_to": 58
+   "days_to": 57
   },
   {
    "name": "LACMA 2027 Convention",
@@ -47,7 +47,7 @@
    "note": "Dates from the IAM events list; city not confirmed.",
    "checked": "2026-12-01",
    "branches": [],
-   "days_to": 75
+   "days_to": 74
   },
   {
    "name": "ASA 2027 Conference (Australian Society of Archivists)",
@@ -67,7 +67,7 @@
    "note": "Venue not yet confirmed.",
    "checked": "2026-12-01",
    "branches": [],
-   "days_to": 90
+   "days_to": 89
   },
   {
    "name": "FIDI Conference 2027",
@@ -88,7 +88,7 @@
    "note": "Main annual gathering of international movers. Registration opened 16 Nov 2026, early-bird until 25 Jan 2027.",
    "checked": "2026-12-01",
    "branches": [],
-   "days_to": 131
+   "days_to": 130
   },
   {
    "name": "EuRA Conference Lyon 2027",
@@ -181,7 +181,7 @@
     "Pelichet Paris",
     "AGS Toulon"
    ],
-   "days_to": 146
+   "days_to": 145
   },
   {
    "name": "Documation Paris 2027",
@@ -275,7 +275,7 @@
     "Pelichet Paris",
     "AGS Toulon"
    ],
-   "days_to": 190
+   "days_to": 189
   },
   {
    "name": "ARCHIVES*RECORDS 2027 (SAA Annual Meeting)",
@@ -298,7 +298,7 @@
    "branches": [
     "Memorist USA"
    ],
-   "days_to": 267
+   "days_to": 266
   },
   {
    "name": "ARA Conference 2027",
@@ -326,7 +326,7 @@
     "Contact 365 Limited t/a Executive Relocations Africa",
     "Contact 365"
    ],
-   "days_to": 274
+   "days_to": 273
   },
   {
    "name": "PAIMA 43rd Convention",
@@ -346,7 +346,7 @@
    "note": "Dates from the IAM events list; city not announced there. Check with Asia-Pacific branches.",
    "checked": "2026-12-01",
    "branches": [],
-   "days_to": 304
+   "days_to": 303
   },
   {
    "name": "IAM 65th Annual Meeting & Expo",
@@ -370,7 +370,7 @@
    "branches": [
     "Memorist USA"
    ],
-   "days_to": 307
+   "days_to": 306
   },
   {
    "name": "ICA Biennial Conference 2027",
@@ -392,7 +392,7 @@
    "branches": [
     "AGS Malaysia"
    ],
-   "days_to": 319
+   "days_to": 318
   },
   {
    "name": "ARMA InfoCon 2027",

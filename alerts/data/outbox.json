@@ -837,5 +837,35 @@
    "link": "https://sam.gov/workspace/contract/opp/40ef9f251c604cbc87fb355ebda91957/view",
    "score": 15.2
   }
+ },
+ {
+  "id": "TENDER:ted:836771-2026",
+  "created": "2026-12-02",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Scanning services – Servicios especializados para la digitalización de las series document (deadline 2027-01-04)",
+  "body": "New tender above the alert threshold (score 36.0).\n\nTitle:     Spain – Scanning services – Servicios especializados para la digitalización de las series documentales en papel de los expedientes de licencias de obras mayores y apertura de actividades, depositados en el Archivo Municipal de Córdoba.\nBuyer:     Junta de Gobierno del Ayuntamiento de Córdoba\nCountry:   Spain\nDeadline:  2027-01-04\nPublished: 2026-12-02\nValue:     579,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/836771-2026\n\nWhy it scored:\n  records_management(12.0): archivo*T | digitisation(12.0): digitalizacion*T, scanning*T | cpv(+12.0): cpv:79995100\n\nDescription (start of the notice):\n  Servicios especializados para la digitalización de las series documentales en papel de los expedientes de licencias de obras mayores y apertura de actividades, depositados en el Archivo Municipal de Córdoba. Servicios especializados para la digitalización de las series documentales en papel de los expedientes de licencias de obras mayores y apertura de actividades, depositados en el Archivo Municipal de Córdoba.\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:836771-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/836771-2026",
+   "score": 36.0
+  }
+ },
+ {
+  "id": "TENDER:ted:837193-2026",
+  "created": "2026-12-02",
+  "to": [],
+  "subject": "[Tender Radar] Norway: Computer archiving services – System for case handling, archiving, eByggesak, ePlansak and (deadline 2027-01-04)",
+  "body": "New tender above the alert threshold (score 22.0).\n\nTitle:     Norway – Computer archiving services – System for case handling, archiving, eByggesak, ePlansak and political meeting - second publications.\nBuyer:     Lørenskog kommune\nCountry:   Norway\nDeadline:  2027-01-04\nPublished: 2026-12-02\nValue:     17,000,000 NOK\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/837193-2026\n\nWhy it scored:\n  records_management(12.0): archive, archiving*T, archiving services*T | cpv(+10.0): cpv:92512000\n\nDescription (start of the notice):\n  Lørenskog municipality invites tenderers to a competition with negotiations for the procurement of contracts for the following: - Case and archive system. - System for eByggesak and ePlansak. - System for handling political meetings. The tender contest is divided into two parts. Part 1: This part consists of two sub-contracts: - Sub-contract 1: Case and archive system. - Sub-contract 2: System for eByggesak and ePlansak Part 2: This part consists of: - System for handling political meetings. Tenderers can submit tenders for part 1, part 2 or both parts in the competition. We ask tenderers to r...\n\nNo branch listed in Norway: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:837193-2026",
+   "event": "tender",
+   "location": "Norway",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/837193-2026",
+   "score": 22.0
+  }
  }
 ]
