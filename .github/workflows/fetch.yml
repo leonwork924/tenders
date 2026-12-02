@@ -36,6 +36,11 @@ jobs:
         continue-on-error: true
         run: python alerts/notify.py
 
+      # Digest hebdo par pays (cadence 6 jours geree par le script ; test mode = Leon seul).
+      - name: Branch digests
+        continue-on-error: true
+        run: python alerts/branch_digest.py
+
       - name: Rebuild events list (drops past events)
         continue-on-error: true
         run: python tools/build_events.py

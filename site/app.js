@@ -207,7 +207,7 @@ async function main() {
     </tr>`;
   }).join('') || '<tr><td colspan="6">No data yet.</td></tr>';
   const nBad = health.filter(s => s.state && s.state !== 'ok').length;
-  if (nBad) document.getElementById('health-toggle').textContent = `Source status ⚠ ${nBad}`;
+  if (nBad) document.getElementById('health-toggle').textContent = `Data sources: ${nBad} to check`;
   document.getElementById('health-toggle').addEventListener('click', () => {
     healthPanel.style.display = healthPanel.style.display === 'none' ? 'block' : 'none';
   });
