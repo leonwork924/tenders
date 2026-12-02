@@ -1,0 +1,966 @@
+{
+ "generated": "2026-12-02",
+ "countries": {
+  "AE": {
+   "name": "United Arab Emirates",
+   "region": "Middle East",
+   "branches": [
+    "AGS UAE - Abu Dhabi",
+    "AGS UAE - Dubai",
+    "Executive Relocations Dubai"
+   ]
+  },
+  "AL": {
+   "name": "Albania",
+   "region": "Europe",
+   "branches": [
+    "AGS Tirana"
+   ]
+  },
+  "AO": {
+   "name": "Angola",
+   "region": "Africa",
+   "branches": [
+    "AGS Angola"
+   ]
+  },
+  "AT": {
+   "name": "Austria",
+   "region": "Europe",
+   "branches": [
+    "AGS Austria GMBH"
+   ]
+  },
+  "AW": {
+   "name": "Aruba",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AGS Meyer Aruba"
+   ]
+  },
+  "BA": {
+   "name": "Bosnia and Herzegovina",
+   "region": "Europe",
+   "branches": [
+    "AGS Sarajevo",
+    "Arhiv Servis"
+   ]
+  },
+  "BE": {
+   "name": "Belgium",
+   "region": "Europe",
+   "branches": [
+    "AGS Brussels"
+   ]
+  },
+  "BF": {
+   "name": "Burkina Faso",
+   "region": "Africa",
+   "branches": [
+    "AGS Burkina Faso"
+   ]
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "region": "Europe",
+   "branches": [
+    "AGS Sofia"
+   ]
+  },
+  "BH": {
+   "name": "Bahrain",
+   "region": "Middle East",
+   "branches": [
+    "AGS Bahrain"
+   ]
+  },
+  "BI": {
+   "name": "Burundi",
+   "region": "Africa",
+   "branches": [
+    "AGS Burundi"
+   ]
+  },
+  "BJ": {
+   "name": "Benin",
+   "region": "Africa",
+   "branches": [
+    "AGS Benin",
+    "Ags Records Management Benin"
+   ]
+  },
+  "BQ": {
+   "name": "Bonaire",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AGS Meyer Bonaire"
+   ]
+  },
+  "BW": {
+   "name": "Botswana",
+   "region": "Africa",
+   "branches": [
+    "AGS Botswana",
+    "AGS Records Management Botswana"
+   ]
+  },
+  "CD": {
+   "name": "Congo, the Democratic Republic of the",
+   "region": "Africa",
+   "branches": [
+    "AGS DRC"
+   ]
+  },
+  "CF": {
+   "name": "Central African Republic",
+   "region": "Africa",
+   "branches": [
+    "Moving and Storage Bangui"
+   ]
+  },
+  "CG": {
+   "name": "Congo",
+   "region": "Africa",
+   "branches": [
+    "AGS Congo Brazzaville",
+    "AGS Congo Pointe-Noire"
+   ]
+  },
+  "CH": {
+   "name": "Switzerland",
+   "region": "Europe",
+   "branches": [
+    "AIMS - Division A",
+    "AIMS - Division B",
+    "AIMS SARL",
+    "Memorist Switzerland",
+    "Pelichet Archivage SA",
+    "Pelichet NLC",
+    "Pelichet Vaud"
+   ]
+  },
+  "CI": {
+   "name": "Ivory Coast",
+   "region": "Africa",
+   "branches": [
+    "AGS Ivory Coast",
+    "AGS Records Management Ivory Coast"
+   ]
+  },
+  "CM": {
+   "name": "Cameroon",
+   "region": "Africa",
+   "branches": [
+    "AGS Cameroon",
+    "AGS Records Management Cameroon",
+    "Codem Yaounde"
+   ]
+  },
+  "CN": {
+   "name": "China (People's Republic)",
+   "region": "Asia",
+   "branches": [
+    "AGS Beijing",
+    "AGS Chengdu",
+    "AGS Guangzhou",
+    "AGS Shanghai",
+    "Asia United Group Beijing",
+    "Asia United Group Chengdu",
+    "Asia United Group Shanghai"
+   ]
+  },
+  "CV": {
+   "name": "Cape Verde",
+   "region": "Africa",
+   "branches": [
+    "AGS Cabo Verde"
+   ]
+  },
+  "CZ": {
+   "name": "Czech Republic",
+   "region": "Europe",
+   "branches": [
+    "AGS Prague"
+   ]
+  },
+  "DE": {
+   "name": "Germany",
+   "region": "Europe",
+   "branches": [
+    "AGS Berlin",
+    "AGS Berlin - Fine Art",
+    "AGS Erlangen",
+    "AGS Koblenz",
+    "AGS Munich",
+    "AGS Pietsch Berlin",
+    "AGS Pietsch Koblenz",
+    "Memorist Germany",
+    "Winco"
+   ]
+  },
+  "DJ": {
+   "name": "Djibouti",
+   "region": "Africa",
+   "branches": [
+    "Ags Records Management Djibouti"
+   ]
+  },
+  "DZ": {
+   "name": "Algeria",
+   "region": "Africa",
+   "branches": [
+    "AGS Algeria"
+   ]
+  },
+  "EG": {
+   "name": "Egypt",
+   "region": "Africa",
+   "branches": [
+    "AGS Egypt"
+   ]
+  },
+  "ES": {
+   "name": "Spain",
+   "region": "Europe",
+   "branches": [
+    "AGS Barcelona",
+    "AGS Madrid"
+   ]
+  },
+  "ET": {
+   "name": "Ethiopia",
+   "region": "Africa",
+   "branches": [
+    "SEGON MARILL Ethiopia"
+   ]
+  },
+  "FR": {
+   "name": "France",
+   "region": "Europe",
+   "branches": [
+    "AGP",
+    "AGS Alsace",
+    "AGS Bordeaux",
+    "AGS Brest",
+    "AGS Le Mans",
+    "AGS Lille",
+    "AGS Lorraine - Luxembourg",
+    "AGS Marseille",
+    "AGS Montpellier",
+    "AGS Nantes",
+    "AGS Nice",
+    "AGS Paris",
+    "AGS Poitou-Charentes - Poitiers",
+    "AGS Records Management Corse",
+    "AGS Records Management France",
+    "AGS Rhône-Alpes-Auvergne",
+    "AGS Tarbes",
+    "AGS Toulon",
+    "AGS Toulouse",
+    "AGS Troyes",
+    "Architea",
+    "Arkhenum BNF",
+    "Arkhenum BNF Partenariats",
+    "Arkhenum International",
+    "Arkhenum ONU",
+    "Arkhenum Switzerland",
+    "CASENAVE INVEST",
+    "CHAMPION",
+    "Charles 5",
+    "Compagnie Mondiale de Transport (CMT)",
+    "Coordination French military",
+    "Cygest",
+    "DEMENAGEURS BRETONS INTERNATIONAL",
+    "Demepool",
+    "DU BON NOEL",
+    "Echolive",
+    "EDEN GARDEN",
+    "ELIF",
+    "Executive Relocations France",
+    "GALLIENI",
+    "GAY LUSSAC",
+    "HOPHUNIEUX",
+    "La reliure du Limousin",
+    "La reliure du Limousin (CFA)",
+    "LES VINGT ROSES",
+    "Memorist France",
+    "Mobi test branch",
+    "Mobilitas",
+    "Move In",
+    "MVD",
+    "Office Conseil",
+    "Pallas Athena",
+    "Pelichet Paris",
+    "Pelidem",
+    "Phocea",
+    "QUINDECIM",
+    "SA de la Bongarde",
+    "SAI RICORD",
+    "SARL ATELIER BENOIST",
+    "SARL ATELIER GUIONIE",
+    "SAYOLA",
+    "SCI Du Stadium",
+    "SCI ROCHEGAL",
+    "SNGCA",
+    "SOCADEM",
+    "SOFDI MAE Canada",
+    "Stocker Seul",
+    "THOMAS EDISON",
+    "Tribvn Imaging",
+    "Vectracom",
+    "VIGINTI BORGO"
+   ]
+  },
+  "GA": {
+   "name": "Gabon",
+   "region": "Africa",
+   "branches": [
+    "AAC Gabon",
+    "AGS Libreville",
+    "AGS Port Gentil"
+   ]
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "region": "Europe",
+   "branches": [
+    "AGS London",
+    "Contact 365",
+    "Contact 365 - World Bank",
+    "Contact 365 Limited t/a Executive Relocations Africa",
+    "Executive Relocations Asia",
+    "Executive Relocations Europe"
+   ]
+  },
+  "GF": {
+   "name": "French Guiana",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AAG Guyane",
+    "AGS French Guiana"
+   ]
+  },
+  "GH": {
+   "name": "Ghana",
+   "region": "Africa",
+   "branches": [
+    "AGS Ghana"
+   ]
+  },
+  "GM": {
+   "name": "Gambia",
+   "region": "Africa",
+   "branches": [
+    "AGS Gambia"
+   ]
+  },
+  "GN": {
+   "name": "Guinea",
+   "region": "Africa",
+   "branches": [
+    "AGS Guinea"
+   ]
+  },
+  "GP": {
+   "name": "Guadeloupe",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AAG Guadeloupe",
+    "AGS Guadeloupe"
+   ]
+  },
+  "GQ": {
+   "name": "Equatorial Guinea",
+   "region": "Africa",
+   "branches": [
+    "AGS Equatorial Guinea"
+   ]
+  },
+  "GW": {
+   "name": "Guinea-Bissau",
+   "region": "Africa",
+   "branches": [
+    "AGS Guinea-Bissau"
+   ]
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "region": "Asia",
+   "branches": [
+    "AGS Hong Kong",
+    "Asia United Group Hong-Kong"
+   ]
+  },
+  "HR": {
+   "name": "Croatia",
+   "region": "Europe",
+   "branches": [
+    "AGS Slovenia",
+    "AGS Zagreb"
+   ]
+  },
+  "HT": {
+   "name": "Haiti",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AGS Meyer Haiti"
+   ]
+  },
+  "HU": {
+   "name": "Hungary",
+   "region": "Europe",
+   "branches": [
+    "AGS Budapest"
+   ]
+  },
+  "ID": {
+   "name": "Indonesia",
+   "region": "Asia",
+   "branches": [
+    "AGS Indonesia",
+    "AGS Surabaya",
+    "PT Relokasi Jaya, Indonesia"
+   ]
+  },
+  "IN": {
+   "name": "India",
+   "region": "Asia",
+   "branches": [
+    "AGS Bangalore",
+    "AGS Chennai",
+    "AGS Delhi",
+    "AGS Hyderabad",
+    "AGS Mumbai",
+    "Mobilitas India"
+   ]
+  },
+  "JP": {
+   "name": "Japan",
+   "region": "Asia",
+   "branches": [
+    "AGS Japan",
+    "Asia United Group - Japan K.K."
+   ]
+  },
+  "KE": {
+   "name": "Kenya",
+   "region": "Africa",
+   "branches": [
+    "AGS Kenya",
+    "Emanage Kenya"
+   ]
+  },
+  "KH": {
+   "name": "Cambodia",
+   "region": "Asia",
+   "branches": [
+    "AGS Cambodia"
+   ]
+  },
+  "KM": {
+   "name": "Comoros",
+   "region": "Africa",
+   "branches": [
+    "AGS Comoros"
+   ]
+  },
+  "KR": {
+   "name": "South Korea, Republic of",
+   "region": "Asia",
+   "branches": [
+    "AGS Korea"
+   ]
+  },
+  "KW": {
+   "name": "Kuwait",
+   "region": "Middle East",
+   "branches": [
+    "AGS Kuwait",
+    "Vectracom Kuwait"
+   ]
+  },
+  "LA": {
+   "name": "Laos",
+   "region": "Asia",
+   "branches": [
+    "AGS Laos"
+   ]
+  },
+  "LR": {
+   "name": "Liberia",
+   "region": "Africa",
+   "branches": [
+    "AGS Liberia"
+   ]
+  },
+  "LS": {
+   "name": "Lesotho",
+   "region": "Africa",
+   "branches": [
+    "AGS Lesotho",
+    "STUTTAFORD VAN LINES LESOTHO"
+   ]
+  },
+  "MA": {
+   "name": "Morocco",
+   "region": "Africa",
+   "branches": [
+    "AGS Casablanca",
+    "AGS Rabat",
+    "Doc Archives Morocco"
+   ]
+  },
+  "ME": {
+   "name": "Montenegro",
+   "region": "Europe",
+   "branches": [
+    "AGS Podgorica"
+   ]
+  },
+  "MF": {
+   "name": "Saint Martin",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AGS Saint Martin (FR)"
+   ]
+  },
+  "MG": {
+   "name": "Madagascar",
+   "region": "Africa",
+   "branches": [
+    "AGS Madagascar",
+    "AGS Records Management Madagascar"
+   ]
+  },
+  "MK": {
+   "name": "North Macedonia",
+   "region": "Europe",
+   "branches": [
+    "AGS Skopje"
+   ]
+  },
+  "ML": {
+   "name": "Mali",
+   "region": "Africa",
+   "branches": [
+    "AGS Mali"
+   ]
+  },
+  "MM": {
+   "name": "Myanmar",
+   "region": "Asia",
+   "branches": [
+    "AGS Myanmar"
+   ]
+  },
+  "MO": {
+   "name": "Macau",
+   "region": "Asia",
+   "branches": [
+    "AGS Macau"
+   ]
+  },
+  "MQ": {
+   "name": "Martinique",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AAG Martinique",
+    "AGS Martinique"
+   ]
+  },
+  "MR": {
+   "name": "Mauritania",
+   "region": "Africa",
+   "branches": [
+    "AGS Mauritania"
+   ]
+  },
+  "MU": {
+   "name": "Mauritius",
+   "region": "Africa",
+   "branches": [
+    "AGS Mauritius",
+    "AGS Records Management Mauritius"
+   ]
+  },
+  "MW": {
+   "name": "Malawi",
+   "region": "Africa",
+   "branches": [
+    "AGS Lilongwe"
+   ]
+  },
+  "MX": {
+   "name": "Mexico",
+   "region": "Americas",
+   "branches": [
+    "Phocea Mexico"
+   ]
+  },
+  "MY": {
+   "name": "Malaysia",
+   "region": "Asia",
+   "branches": [
+    "AGS Malaysia"
+   ]
+  },
+  "MZ": {
+   "name": "Mozambique",
+   "region": "Africa",
+   "branches": [
+    "AGS Mozambique",
+    "AGS Records Management Mozafiles",
+    "STUTTAFORD VAN LINES Maputo"
+   ]
+  },
+  "NA": {
+   "name": "Namibia",
+   "region": "Africa",
+   "branches": [
+    "AGS Records Management Namibia",
+    "STUTTAFORD VAN LINES WINDHOEK"
+   ]
+  },
+  "NC": {
+   "name": "New Caledonia",
+   "region": "Oceania",
+   "branches": [
+    "AGS Noumea",
+    "La Demat",
+    "Noumea Archives",
+    "Noumea GED"
+   ]
+  },
+  "NE": {
+   "name": "Niger",
+   "region": "Africa",
+   "branches": [
+    "DAN Niger"
+   ]
+  },
+  "NG": {
+   "name": "Nigeria",
+   "region": "Africa",
+   "branches": [
+    "AGS Nigeria - Abuja",
+    "AGS Nigeria - Lagos",
+    "AGS Nigeria - Port Harcourt"
+   ]
+  },
+  "NL": {
+   "name": "Netherlands",
+   "region": "Europe",
+   "branches": [
+    "AGS Meyer Curacao",
+    "AGS Netherlands",
+    "AGS Sint Maarten (NL)",
+    "De Gruijter & Co.",
+    "Executive Relocations Netherlands",
+    "NEDVAN",
+    "Noble Mobility BV",
+    "Passies Verhuizers",
+    "XLPack"
+   ]
+  },
+  "OM": {
+   "name": "Oman",
+   "region": "Middle East",
+   "branches": [
+    "AGS Oman"
+   ]
+  },
+  "PF": {
+   "name": "French Polynesia",
+   "region": "Oceania",
+   "branches": [
+    "AGS Records Management Tahiti",
+    "AGS Tahiti"
+   ]
+  },
+  "PH": {
+   "name": "Philippines",
+   "region": "Asia",
+   "branches": [
+    "AGS Cebu",
+    "AGS Manila"
+   ]
+  },
+  "PL": {
+   "name": "Poland",
+   "region": "Europe",
+   "branches": [
+    "AGS Warsaw"
+   ]
+  },
+  "PT": {
+   "name": "Portugal",
+   "region": "Europe",
+   "branches": [
+    "AGS Lisbon",
+    "Graf IT"
+   ]
+  },
+  "QA": {
+   "name": "Qatar",
+   "region": "Middle East",
+   "branches": [
+    "AGS Qatar"
+   ]
+  },
+  "RE": {
+   "name": "Reunion",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AGS Records Management La Reunion",
+    "AGS Reunion"
+   ]
+  },
+  "RO": {
+   "name": "Romania",
+   "region": "Europe",
+   "branches": [
+    "AGS Bucharest",
+    "AGS European Traffic Center (ETC)",
+    "Distristoc"
+   ]
+  },
+  "RS": {
+   "name": "Serbia",
+   "region": "Europe",
+   "branches": [
+    "AGS Belgrade",
+    "AGS Pristina"
+   ]
+  },
+  "RU": {
+   "name": "Russian Federation",
+   "region": "Europe",
+   "branches": [
+    "AGS Moscow"
+   ]
+  },
+  "RW": {
+   "name": "Rwanda",
+   "region": "Africa",
+   "branches": [
+    "AGS Rwanda"
+   ]
+  },
+  "SC": {
+   "name": "Seychelles",
+   "region": "Africa",
+   "branches": [
+    "AGS Records Management Seychelles"
+   ]
+  },
+  "SD": {
+   "name": "Sudan",
+   "region": "Africa",
+   "branches": [
+    "AGS Sudan"
+   ]
+  },
+  "SG": {
+   "name": "Singapore",
+   "region": "Asia",
+   "branches": [
+    "AGS Singapore",
+    "Asia United Group Singapore"
+   ]
+  },
+  "SK": {
+   "name": "Slovakia (Slovak Republic)",
+   "region": "Europe",
+   "branches": [
+    "AGS Bratislava"
+   ]
+  },
+  "SL": {
+   "name": "Sierra Leone",
+   "region": "Africa",
+   "branches": [
+    "AGS Sierra Leone"
+   ]
+  },
+  "SN": {
+   "name": "Senegal",
+   "region": "Africa",
+   "branches": [
+    "AGS Senegal",
+    "Pro Archives Systèmes Senegal"
+   ]
+  },
+  "SS": {
+   "name": "South Sudan",
+   "region": "Africa",
+   "branches": [
+    "AGS South Sudan"
+   ]
+  },
+  "ST": {
+   "name": "Sao Tome and Principe",
+   "region": "Africa",
+   "branches": [
+    "AGS Sao Tome"
+   ]
+  },
+  "SZ": {
+   "name": "Eswatini",
+   "region": "Africa",
+   "branches": [
+    "AGS Swaziland",
+    "STUTTAFORD VAN LINES Eswatini"
+   ]
+  },
+  "TD": {
+   "name": "Chad",
+   "region": "Africa",
+   "branches": [
+    "AGS Chad"
+   ]
+  },
+  "TG": {
+   "name": "Togo",
+   "region": "Africa",
+   "branches": [
+    "AGS Togo"
+   ]
+  },
+  "TH": {
+   "name": "Thailand",
+   "region": "Asia",
+   "branches": [
+    "AGS Thailand"
+   ]
+  },
+  "TN": {
+   "name": "Tunisia",
+   "region": "Africa",
+   "branches": [
+    "AGS Tunisia Carthago",
+    "CDIE",
+    "Doc Archives Tunisia"
+   ]
+  },
+  "TW": {
+   "name": "Taiwan",
+   "region": "Asia",
+   "branches": [
+    "AGS Taiwan Ltd."
+   ]
+  },
+  "TZ": {
+   "name": "Tanzania",
+   "region": "Africa",
+   "branches": [
+    "AGS Dar es Salaam"
+   ]
+  },
+  "UA": {
+   "name": "Ukraine",
+   "region": "Europe",
+   "branches": [
+    "AGS Kiev"
+   ]
+  },
+  "UG": {
+   "name": "Uganda",
+   "region": "Africa",
+   "branches": [
+    "AGS Uganda"
+   ]
+  },
+  "US": {
+   "name": "United States",
+   "region": "Other sources",
+   "branches": [
+    "Memorist USA"
+   ]
+  },
+  "VN": {
+   "name": "Vietnam",
+   "region": "Asia",
+   "branches": [
+    "AGS Hanoi",
+    "AGS Ho Chi Minh City"
+   ]
+  },
+  "YT": {
+   "name": "Mayotte",
+   "region": "Caribbean / Overseas Territories",
+   "branches": [
+    "AGS Mayotte"
+   ]
+  },
+  "ZA": {
+   "name": "South Africa",
+   "region": "Africa",
+   "branches": [
+    "AGS Cape Town",
+    "AGS Dirco Business Unit",
+    "AGS Durban",
+    "AGS Johannesburg",
+    "AGS JV SNGCA Dirco Business Unit",
+    "AGS Port Elizabeth",
+    "BPOS SA",
+    "Executive Relocations Africa Head Office",
+    "EXECUTIVE RELOCATIONS SOUTH AFRICA",
+    "Laser Clearing and Forwarding",
+    "LASER Head Office",
+    "Laser Pricing Division",
+    "Laser shuttle",
+    "Laser Test Branch",
+    "MAGNA-THOMSON CAPE TOWN",
+    "MAGNA-THOMSON DURBAN",
+    "MAGNA-THOMSON JOHANNESBURG",
+    "Memorist Siège",
+    "Meyer Caribbean 17",
+    "OMM - AGS Worldwide",
+    "OMM RMC Division",
+    "Overseas AM",
+    "PICKFORDS BLOEMFONTEIN",
+    "PICKFORDS CAPE TOWN",
+    "PICKFORDS DURBAN",
+    "PICKFORDS EAST LONDON",
+    "PICKFORDS GEORGE",
+    "PICKFORDS JOHANNESBURG",
+    "PICKFORDS PORT ELIZABETH",
+    "PICKFORDS PRETORIA",
+    "SANDTON OFFICE REMOVALS",
+    "SNGCA Cape Town",
+    "SNGCA Digital",
+    "SNGCA Digital Johannesburg",
+    "SNGCA Durban",
+    "SNGCA Johannesburg",
+    "SNGCA Port Elizabeth",
+    "SNGCA Properties",
+    "SNGCA South Africa (PTY) t/a AGS Records Management South Africa",
+    "STUTTAFORD VAN LINES BLOEMFONTEIN",
+    "STUTTAFORD VAN LINES CAPE TOWN",
+    "STUTTAFORD VAN LINES DURBAN",
+    "STUTTAFORD VAN LINES EAST LONDON",
+    "STUTTAFORD VAN LINES GEORGE",
+    "STUTTAFORD VAN LINES JOHANNESBURG",
+    "STUTTAFORD VAN LINES PORT ELIZABETH",
+    "STUTTAFORD VAN LINES PRETORIA",
+    "The Memorist South Africa"
+   ]
+  },
+  "ZM": {
+   "name": "Zambia",
+   "region": "Africa",
+   "branches": [
+    "AGS Zambia",
+    "Flexifile"
+   ]
+  },
+  "ZW": {
+   "name": "Zimbabwe",
+   "region": "Africa",
+   "branches": [
+    "AGS Zimbabwe",
+    "Pickfords Zimbabwe"
+   ]
+  }
+ }
+}

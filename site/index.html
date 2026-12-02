@@ -13,7 +13,6 @@
 </header>
 <nav class="site-tabs">
   <a href="index.html" class="active">📋 Tenders</a>
-  <a href="newsletter.html">📰 Business Newsletter</a>
   <a href="events.html">📅 Events</a>
   <span class="tabs-sep" aria-hidden="true"></span>
   <button id="subtab-active" class="on" onclick="showSubtab('active')">Active</button>
@@ -27,6 +26,10 @@
   <input id="q" type="search" placeholder="title, buyer, keyword…" autocomplete="off">
   <label for="country">Country</label>
   <select id="country"><option value="">all</option></select>
+  <label for="view-scope" id="view-scope-label">View</label>
+  <select id="view-scope"></select>
+  <label for="min-score">Min score</label>
+  <select id="min-score"><option value="8">8 (everything)</option><option value="12">12 (recommended)</option><option value="15">15 (strong)</option><option value="20">20 (top)</option></select>
   <label for="src">Source</label>
   <select id="src"><option value="">all</option></select>
   <label class="check"><input type="checkbox" id="urgent-only"> Closing ≤ 7 days</label>
@@ -90,6 +93,8 @@
   this page's link is all you need.
 </footer>
 
+<script src="branch.js"></script>
+<script src="feedback.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

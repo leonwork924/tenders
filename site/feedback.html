@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Branch feedback — Tender Radar</title>
+<link rel="stylesheet" href="style.css">
+<style>
+ .fbp{max-width:1200px;margin:0 auto;padding:16px 24px 40px}
+ .fbp table{width:100%;border-collapse:collapse;font-size:13px}
+ .fbp th,.fbp td{border-bottom:1px solid #d9e1ea;padding:6px 8px;text-align:left;vertical-align:top}
+ .fbp input{padding:6px 8px;border:1px solid #b9c8d8;border-radius:6px}
+ .fbp button{padding:6px 12px;border-radius:6px;border:1px solid #1b3a5c;background:#1b3a5c;color:#fff;cursor:pointer}
+</style>
+</head>
+<body>
+<header><h1>Branch feedback</h1><span class="meta">Admin view · needs the admin key</span></header>
+<main class="fbp">
+  <p><input id="key" type="password" placeholder="Admin key" autocomplete="off"> <button id="load" type="button">Load</button>
+  <button id="csv" type="button" style="display:none">Download CSV</button> <span id="msg"></span></p>
+  <table id="tbl" style="display:none"><thead><tr><th>When</th><th>Branch</th><th>Country</th><th>Type</th><th>Item</th><th>Status</th><th>Comment</th></tr></thead><tbody></tbody></table>
+</main>
+<script>
+(function () {
+  var rows = [];
+  function td(t) { var c = document.createElement("td"); c.textContent = t; return c; }
+  document.getElementById("load").addEventListener("click", function () {
+    var m = document.getElementById("msg"); m.textContent = "Loading…";
+    fetch("/api/feedback?admin=" + encodeURIComponent(document.getElementById("key").value), {cache: "no-store"}).then(function (r) {
+      if (r.status === 401) throw new Error("Wrong key");
+      if (r.status === 503) throw new Error("Storage not configured in Vercel yet");
+      if (!r.ok) throw new Error("Error " + r.status);
+      return r.json();
+    }).then(function (d) {
+      rows = (d.rows || []).sort(function (a, b) { return a.ts < b.ts ? 1 : -1; });
+      var tb = document.querySelector("#tbl tbody"); tb.textContent = "";
+      rows.forEach(function (r) {
+        var tr = document.createElement("tr");
+        [r.ts.slice(0, 16).replace("T", " "), r.branch, r.country, r.kind, r.title || r.id, r.status, r.comment].forEach(function (v) { tr.appendChild(td(v || "")); });
+        tb.appendChild(tr);
+      });
+      document.getElementById("tbl").style.display = ""; document.getElementById("csv").style.display = "";
+      m.textContent = rows.length + " answer(s)";
+    }).catch(function (e) { m.textContent = e.message; });
+  });
+  document.getElementById("csv").addEventListener("click", function () {
+    var q = function (v) { return '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"'; };
+    var csv = ["ts,branch,country,kind,id,title,status,comment"].concat(rows.map(function (r) {
+      return [r.ts, r.branch, r.country, r.kind, r.id, r.title, r.status, r.comment].map(q).join(",");
+    })).join("\n");
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"})); a.download = "branch_feedback.csv"; a.click();
+  });
+})();
+</script>
+</body>
+</html>

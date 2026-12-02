@@ -92,6 +92,25 @@ def _excerpt(description: str | None, limit: int = 400) -> str:
     return text[:cut].rstrip(",.;:") + "…"
 
 
+_ALPHA3_FIX = {"ENG": "GB", "SCT": "GB", "WLS": "GB", "NIR": "GB", "UK": "GB", "UNI": ""}
+
+
+def _alpha2(code: str) -> str:
+    """Source country code (ISO2, ISO3 or in-house) -> ISO2, '' when unknown."""
+    code = (code or "").strip().upper()
+    if not code:
+        return ""
+    if code in _ALPHA3_FIX:
+        return _ALPHA3_FIX[code]
+    try:
+        import pycountry
+        c = pycountry.countries.get(alpha_2=code) if len(code) == 2 else (
+            pycountry.countries.get(alpha_3=code) if len(code) == 3 else None)
+        return c.alpha_2 if c else ""
+    except Exception:
+        return code if len(code) == 2 else ""
+
+
 def _country_name(code: str) -> str:
     """Best-effort ISO country name. Falls back to the raw code for the
     non-ISO regional codes some sources (World Bank in particular) use for
@@ -136,6 +155,7 @@ def write_history_json(expired_rows, renewal_rows, path: str | Path, meta: dict)
             "title": d.get("title"),
             "buyer": d.get("buyer"),
             "country": d.get("country"),
+            "cc": _alpha2(d.get("country") or ""),
             "country_name": _country_name(d.get("country") or ""),
             "deadline": d.get("deadline"),
             "contract_end": d.get("contract_end"),
@@ -185,6 +205,7 @@ def write_json(rows, path: str | Path, meta: dict, source_health: list[dict] | N
             "title": d.get("title"),
             "buyer": d.get("buyer"),
             "country": d.get("country"),
+            "cc": _alpha2(d.get("country") or ""),
             "country_name": _country_name(d.get("country") or ""),
             "deadline": d.get("deadline"),
             "days_left": d.get("days_left"),

@@ -33,12 +33,13 @@
 </header>
 <nav class="site-tabs">
   <a href="index.html">📋 Tenders</a>
-  <a href="newsletter.html">📰 Business Newsletter</a>
   <a href="events.html" class="active">📅 Events</a>
 </nav>
 <div class="toolbar" style="flex-wrap:wrap;gap:8px">
   <label for="q">Filter</label>
   <input id="q" type="search" placeholder="name, city, organizer…" autocomplete="off">
+  <label for="view-scope" id="view-scope-label">View</label>
+  <select id="view-scope"></select>
   <label for="country">Country</label>
   <select id="country"><option value="">all</option></select>
   <label for="theme">Theme</label>
@@ -49,6 +50,8 @@
   <select id="status"><option value="">all</option><option value="official">Confirmed</option><option value="check">To confirm</option><option value="tbc">Not announced</option></select>
 </div>
 <main class="ev-main" id="list"></main>
+<script src="branch.js"></script>
+<script src="feedback.js"></script>
 <script src="events.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 // on every push, so this file just has to render whatever is in data.json
 // today.
 
-const state = { q: '', src: '', country: '', urgentOnly: false, branchOnly: false, sortKey: 'score', sortAsc: false, activities: new Set(), regions: new Set() };
+const state = { minScore: 12, scope: 'all', q: '', src: '', country: '', urgentOnly: false, branchOnly: false, sortKey: 'score', sortAsc: false, activities: new Set(), regions: new Set() };
 
 const ACTIVITY_LABELS = {
   records_management: 'Records & archive management',
@@ -48,6 +48,8 @@ function money(value, currency) {
 async function main() {
   const res = await fetch('data.json', {cache: 'no-store'});
   const data = await res.json();
+  // Branch context (branch.js): ?branch=AGS Madrid or ?country=ES, remembered per browser.
+  const ctx = window.BranchReady ? await window.BranchReady : {};
 
   let regionOf = {};
   try {
@@ -98,7 +100,7 @@ async function main() {
       opt.value = code; opt.textContent = name;
       countrySel.appendChild(opt);
     });
-  const initialCountry = new URLSearchParams(location.search).get('country');
+  const initialCountry = ctx.cc ? '' : new URLSearchParams(location.search).get('country');
   if (initialCountry && countryNames.has(initialCountry)) {
     state.country = initialCountry;
     countrySel.value = initialCountry;
@@ -147,6 +149,23 @@ async function main() {
     regionEl.appendChild(btn);
   });
 
+  // Quality + scope controls. With a branch/country chosen, default to "my country".
+  const minSel = document.getElementById('min-score');
+  minSel.value = String(state.minScore);
+  minSel.addEventListener('change', e => { state.minScore = parseFloat(e.target.value); refresh(); });
+  const scopeSel = document.getElementById('view-scope');
+  if (ctx.cc) {
+    scopeSel.innerHTML = `<option value="country">My country (${esc(ctx.countryName)})</option>` +
+      (ctx.region ? `<option value="region">My region (${esc(ctx.region)})</option>` : '') +
+      '<option value="all">Everything</option>';
+    state.scope = 'country';
+    scopeSel.value = 'country';
+    scopeSel.addEventListener('change', e => { state.scope = e.target.value; refresh(); });
+  } else {
+    scopeSel.style.display = 'none';
+    document.getElementById('view-scope-label').style.display = 'none';
+  }
+
   document.getElementById('q').addEventListener('input', e => { state.q = e.target.value.toLowerCase(); refresh(); });
   srcSel.addEventListener('change', e => { state.src = e.target.value; refresh(); });
   countrySel.addEventListener('change', e => { state.country = e.target.value; refresh(); });
@@ -194,7 +213,9 @@ async function main() {
   });
 
   function refresh() {
-    let items = data.items || [];
+    let items = (data.items || []).filter(it => (it.score || 0) >= state.minScore);
+    if (ctx.cc && state.scope === 'country') items = items.filter(it => it.cc === ctx.cc);
+    if (ctx.cc && state.scope === 'region') items = items.filter(it => (regionOf[it.country_name] || regionOf[it.country]) === ctx.region);
     if (state.country) items = items.filter(it => it.country === state.country);
     if (state.src) items = items.filter(it => it.source === state.src);
     if (state.urgentOnly) items = items.filter(it => it.days_left !== '' && it.days_left !== null && parseInt(it.days_left, 10) <= 7);
@@ -240,6 +261,7 @@ async function main() {
           <span class="why">${esc((it.matched || '').slice(0, 180))}</span>
           ${briefHtml(it, hasBranch(it))}
           ${it.description ? `<details class="summary"><summary>summary</summary>${esc(it.description)}</details>` : ''}
+          <div class="fb" data-kind="tender" data-id="${esc(it.uid)}" data-title="${esc((it.title || '').slice(0, 120))}"></div>
         </td>
         <td class="hide-sm">${esc(it.buyer)}</td>
         <td>${esc(it.country_name || it.country)}${hasBranch(it) ? ' <span class="branch-badge" title="Country with a Mobilitas branch">🏢</span>' : ''}</td>
@@ -250,6 +272,7 @@ async function main() {
         <td class="num hide-sm">${esc(money(it.value, it.currency))}</td>
         <td class="src hide-sm"><span class="src-chip">${esc(it.source)}</span></td>
       </tr>`).join('');
+    if (window.Feedback) Feedback.mount(tbody);
   }
 
   refresh();

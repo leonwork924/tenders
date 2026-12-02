@@ -4,7 +4,7 @@
   var ROLE = {exhibit: "Exhibit", attend: "Visit", network: "Network"};
   var STATUS = {official: "Dates confirmed", check: "Dates to confirm", tbc: "Dates not announced"};
   var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
-  var data = [];
+  var data = [], ctx = {}, regionOfCc = {};
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -34,6 +34,7 @@
     var ro = document.getElementById("role").value;
     var st = document.getElementById("status").value;
     var co = document.getElementById("country").value;
+    var sc = document.getElementById("view-scope").value;
     var list = document.getElementById("list");
     list.textContent = "";
     var shown = data.filter(function (e) {
@@ -41,6 +42,8 @@
       if (ro && e.role.indexOf(ro) < 0) return false;
       if (st && e.status !== st) return false;
       if (co && e.country !== co) return false;
+      if (ctx.cc && sc === "country" && e.country && e.country !== ctx.cc) return false;
+      if (ctx.cc && sc === "region" && e.country && regionOfCc[e.country] !== ctx.region) return false;
       if (q && (e.name + " " + e.city + " " + e.organizer + " " + e.country_name).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
@@ -74,13 +77,30 @@
         var b = e.branches.slice(0, 6).join(", ") + (e.branches.length > 6 ? " +" + (e.branches.length - 6) : "");
         body.appendChild(el("div", "ev-br", "Branches in " + e.country + ": " + b));
       }
+      var fb = el("div", "fb");
+      fb.dataset.kind = "event"; fb.dataset.id = e.name + "|" + (e.start || "tbc"); fb.dataset.title = e.name;
+      body.appendChild(fb);
       card.appendChild(body);
       list.appendChild(card);
     });
+    if (window.Feedback) Feedback.mount(list);
   }
 
-  fetch("events.json?" + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+  var ready = window.BranchReady || Promise.resolve({});
+  Promise.all([fetch("events.json?" + Date.now()).then(function (r) { return r.json(); }), ready]).then(function (res) {
+    var d = res[0]; ctx = res[1] || {};
     data = d.events || [];
+    var dir = ctx.dir || {};
+    Object.keys(dir).forEach(function (cc) { regionOfCc[cc] = dir[cc].region; });
+    var scopeSel = document.getElementById("view-scope");
+    if (ctx.cc) {
+      var opts = [["country", "My country (" + ctx.countryName + ")"]];
+      if (ctx.region) opts.push(["region", "My region (" + ctx.region + ")"]);
+      opts.push(["all", "Everything"]);
+      opts.forEach(function (o) { scopeSel.appendChild(new Option(o[1], o[0])); });
+      scopeSel.value = ctx.region ? "region" : "all";
+      scopeSel.addEventListener("input", render);
+    } else { scopeSel.style.display = "none"; document.getElementById("view-scope-label").style.display = "none"; }
     var sel = document.getElementById("country"), seen = {};
     data.forEach(function (e) { if (e.country && !seen[e.country]) seen[e.country] = e.country_name; });
     Object.keys(seen).sort(function (a, b) { return seen[a] < seen[b] ? -1 : 1; }).forEach(function (cc) {
