@@ -177,3 +177,13 @@ footer { padding: 20px 24px 40px; color: var(--ink-soft); font-size: 12px; }
 .bb-suggest{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 24px;background:#f6f8fa;border-bottom:1px solid #d3deea}
 .bb-suggest textarea{flex:1 1 360px;padding:6px 8px;border:1px solid #b9c8d8;border-radius:6px;font:inherit;font-size:13px}
 .ev-cal{font-size:12px;color:#1b3a5c;text-decoration:none;display:inline-block;margin:2px 0}
+
+.bb-modal-back{position:fixed;inset:0;background:rgba(15,30,50,.55);z-index:1000;display:flex;align-items:center;justify-content:center;padding:16px}
+.bb-modal{background:#fff;border-radius:10px;max-width:440px;width:100%;padding:22px 24px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.bb-modal h2{margin:0 0 8px;font-size:18px;color:#1b3a5c}
+.bb-modal p{margin:6px 0;font-size:14px;color:#33424f}
+.bb-modal .bb-modal-name{font-size:17px;font-weight:600;color:#1b3a5c;margin:12px 0}
+.bb-modal-btns{display:flex;gap:10px;margin:14px 0 8px;flex-wrap:wrap}
+.bb-modal-btns button{padding:9px 16px;border-radius:7px;border:1px solid #1b3a5c;cursor:pointer;font-size:14px}
+.bb-yes{background:#1b3a5c;color:#fff}.bb-no{background:#fff;color:#1b3a5c}
+.bb-modal .bb-modal-note{font-size:12px;color:#6a7783}

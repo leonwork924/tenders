@@ -104,6 +104,32 @@
     location.search = q.toString();
   }
 
+  var OK = "tr_ok";
+  function okGet() { try { return localStorage.getItem(OK) || ""; } catch (e) { return ""; } }
+  function okSet(v) { try { localStorage.setItem(OK, v); } catch (e) {} }
+  function track(action) {
+    if (!ctx.confirmed || !ctx.branch) return;
+    try {
+      fetch("/api/feedback?usage=1", {method: "POST", headers: {"Content-Type": "application/json"}, keepalive: true,
+        body: JSON.stringify({branch: ctx.branch, country: ctx.countryName || "", action: action})}).catch(function () {});
+    } catch (e) {}
+  }
+  function confirmBranch() {
+    if (!ctx.branch) return;
+    if (okGet() === ctx.branch) { ctx.confirmed = true; return; }
+    var back = el("div", "bb-modal-back");
+    var box = el("div", "bb-modal"); box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true");
+    box.appendChild(el("h2", "", "Please confirm your branch"));
+    box.appendChild(el("p", "", "There is no login, so we just ask: are you working at this branch?"));
+    box.appendChild(el("p", "bb-modal-name", ctx.branch + " (" + ctx.countryName + ")"));
+    var yes = el("button", "bb-yes", "Yes, that's my branch"), no = el("button", "bb-no", "No, change it");
+    var row = el("div", "bb-modal-btns"); row.appendChild(yes); row.appendChild(no); box.appendChild(row);
+    box.appendChild(el("p", "bb-modal-note", "Your answers (interested, applied, won, comments) are shared with HQ under this branch name."));
+    back.appendChild(box); document.body.appendChild(back); yes.focus();
+    yes.addEventListener("click", function () { okSet(ctx.branch); ctx.confirmed = true; back.remove(); track("visit:" + location.pathname); });
+    no.addEventListener("click", function () { store("", ctx.cc); okSet(""); back.remove(); var s = document.getElementById("branch-search"); if (s) { s.value = ""; s.focus(); } go({country: ctx.cc}); });
+  }
+
   function render(dir) {
     var bar = document.getElementById("branch-bar");
     if (!bar) {
@@ -185,9 +211,13 @@
 
   window.BranchCtx = ctx;
   window.BranchLink = link;
+  window.BranchTrack = track;
   window.BranchReady = fetch("branch_directory.json", {cache: "no-store"}).then(function (r) { return r.json(); }).then(function (d) {
     resolve(d.countries || {});
     render(d.countries || {});
+    confirmBranch();
+    if (ctx.confirmed) track("visit:" + location.pathname);
+    document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest(".card a, #tbody a, .ev a"); if (a) track("open_link"); });
     return ctx;
   }).catch(function (e) { console.warn("branch directory unavailable", e); return ctx; });
 })();

@@ -5,6 +5,7 @@
   "use strict";
   var LS = "tr_fb";
   var BTN = [["interested", "👍 Interested"], ["not_relevant", "🚫 Not relevant"], ["known", "📌 Already on it"]];
+  var OUT = [["applied", "📨 Applied"], ["won", "🏆 Won"], ["lost", "❌ Lost"]];
   var mine = {};
   try { mine = JSON.parse(localStorage.getItem(LS) || "{}"); } catch (e) { mine = {}; }
   var summary = {};
@@ -20,6 +21,7 @@
     if (!s) return "";
     var parts = [];
     if (s.interested && s.interested.length) parts.push("Interested: " + s.interested.slice(0, 4).join(", ") + (s.interested.length > 4 ? " +" + (s.interested.length - 4) : ""));
+    ["applied", "won", "lost"].forEach(function (k) { if (s[k] && s[k].length) parts.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + s[k].slice(0, 4).join(", ")); });
     if (s.known && s.known.length) parts.push("Already on it: " + s.known.slice(0, 4).join(", "));
     if (s.not_relevant) parts.push(s.not_relevant + " not relevant");
     return parts.join(" · ");
@@ -27,8 +29,8 @@
 
   function send(root, status, comment, msg, paint) {
     var ctx = window.BranchCtx || {};
-    if (!ctx.branch) {
-      msg.textContent = "Pick your branch in the bar above first.";
+    if (!ctx.branch || !ctx.confirmed) {
+      msg.textContent = "Pick and confirm your branch in the bar above first.";
       var s = document.getElementById("branch-search"); if (s) s.focus();
       return;
     }
@@ -47,7 +49,7 @@
     if (root.dataset.ready) return;
     root.dataset.ready = "1";
     var kind = root.dataset.kind, id = root.dataset.id;
-    var buttons = BTN.map(function (b) {
+    var buttons = (kind === "tender" ? BTN.concat(OUT) : BTN).map(function (b) {
       var x = el("button", "", b[1]); x.type = "button"; x.dataset.status = b[0]; return x;
     });
     var cbtn = el("button", "", "💬"); cbtn.type = "button"; cbtn.title = "Add a comment";

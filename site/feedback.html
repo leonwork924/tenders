@@ -10,6 +10,7 @@
  .fbp{max-width:1200px;margin:0 auto;padding:16px 24px 40px}
  .fbp table{width:100%;border-collapse:collapse;font-size:13px}
  .fbp th,.fbp td{border-bottom:1px solid #d9e1ea;padding:6px 8px;text-align:left;vertical-align:top}
+ .fbp h2{font-size:15px;margin:22px 0 8px;color:#1b3a5c}
  .fbp input{padding:6px 8px;border:1px solid #b9c8d8;border-radius:6px}
  .fbp button{padding:6px 12px;border-radius:6px;border:1px solid #1b3a5c;background:#1b3a5c;color:#fff;cursor:pointer}
 </style>
@@ -19,6 +20,9 @@
 <main class="fbp">
   <p><input id="key" type="password" placeholder="Admin key" autocomplete="off"> <button id="load" type="button">Load</button>
   <button id="csv" type="button" style="display:none">Download CSV</button> <span id="msg"></span></p>
+  <h2 id="h-branches" style="display:none">Who uses it</h2>
+  <table id="bt" style="display:none"><thead><tr><th>Branch</th><th>Country</th><th>Last seen</th><th>Active days</th><th>Visits</th><th>Link clicks</th><th>👍 Interested</th><th>📨 Applied</th><th>🏆 Won</th><th>❌ Lost</th><th>🚫 Not rel.</th><th>📌 On it</th><th>💬 Comments</th></tr></thead><tbody></tbody></table>
+  <h2 id="h-rows" style="display:none">All answers</h2>
   <table id="tbl" style="display:none"><thead><tr><th>When</th><th>Branch</th><th>Country</th><th>Type</th><th>Item</th><th>Status</th><th>Comment</th></tr></thead><tbody></tbody></table>
 </main>
 <script>
@@ -40,8 +44,27 @@
         [r.ts.slice(0, 16).replace("T", " "), r.branch, r.country, r.kind, r.title || r.id, r.status, r.comment].forEach(function (v) { tr.appendChild(td(v || "")); });
         tb.appendChild(tr);
       });
+      var usage = d.usage || {}, by = {};
+      function B(name, country) { var k = String(name || "").toLowerCase(); return by[k] || (by[k] = {name: name, country: country || "", last: "", days: 0, visit: 0, open_link: 0, interested: 0, applied: 0, won: 0, lost: 0, not_relevant: 0, known: 0, comments: 0}); }
+      (d.seen || []).forEach(function (s) { var o = B(s.branch, s.country); o.last = s.last || ""; });
+      Object.keys(usage).forEach(function (k) {
+        var p = k.split("|"), o = B(p[0]);
+        if (p[1] === "day") o.days++; else if (p[1] === "visit" || p[1] === "open_link") o[p[1]] += usage[k];
+      });
+      rows.forEach(function (r) {
+        var o = B(r.branch, r.country); if (!o.country) o.country = r.country;
+        if (o[r.status] !== undefined && r.kind !== "suggestion") o[r.status]++;
+        if (r.comment) o.comments++;
+      });
+      var bt = document.querySelector("#bt tbody"); bt.textContent = "";
+      Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) { return (b.last || "").localeCompare(a.last || ""); }).forEach(function (o) {
+        var tr = document.createElement("tr");
+        [o.name, o.country, o.last ? o.last.slice(0, 16).replace("T", " ") : "-", o.days, o.visit, o.open_link, o.interested, o.applied, o.won, o.lost, o.not_relevant, o.known, o.comments].forEach(function (v) { tr.appendChild(td(v === 0 ? "·" : v)); });
+        bt.appendChild(tr);
+      });
+      ["bt", "h-branches", "h-rows"].forEach(function (i) { document.getElementById(i).style.display = ""; });
       document.getElementById("tbl").style.display = ""; document.getElementById("csv").style.display = "";
-      m.textContent = rows.length + " answer(s)";
+      m.textContent = Object.keys(by).length + " branch(es) seen, " + rows.length + " answer(s)";
     }).catch(function (e) { m.textContent = e.message; });
   });
   document.getElementById("csv").addEventListener("click", function () {
