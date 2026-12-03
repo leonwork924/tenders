@@ -1065,5 +1065,20 @@
    "branch": "AGS Cape Town; AGS Dirco Business Unit; AGS Durban; AGS Johannesburg; AGS JV SNGCA Dirco Business Unit",
    "link": "https://tenders-rho.vercel.app/?country=ZA"
   }
+ },
+ {
+  "id": "TENDER:ted:840543-2026",
+  "created": "2026-12-03",
+  "to": [],
+  "subject": "[Tender Radar] Belgium: Relocation services – Industriële verhuis TCN (deadline 2027-01-12)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Belgium – Relocation services – Industriële verhuis TCN\nBuyer:     Antwerpen\nCountry:   Belgium\nDeadline:  2027-01-12\nPublished: 2026-12-03\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/840543-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Industriële verhuis Technische Cluster Noord (TCN) Het gaat hierbij om een niet alledaagse verhuisopdracht voor het project Technische Cluster Noord. Verschillende operationele diensten verhuizen vanuit 4 locaties naar 1 technische cluster. Te verhuizen items (indicatief en niet limitatief): - Bureaus administratie: 80 personen - Lockers operationele medewerkers: 500 personen - Tafels en stoelen voor eetruimte voor 500 personen - Magazijnen: (excl. magazijninrichting) o Voorraad en materialen - Technische installaties uit voertuigencentrum (excl. hefbruggen) De verhuisbeweging zal gefaseerd ge...\n\nBranches in Belgium (1):\n  - AGS Brussels\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:840543-2026",
+   "event": "tender",
+   "location": "Belgium",
+   "branch": "AGS Brussels",
+   "link": "https://ted.europa.eu/en/notice/-/detail/840543-2026",
+   "score": 24.0
+  }
  }
 ]
