@@ -53,7 +53,10 @@ def _passes_filters(tender: Tender, config: dict) -> bool:
     # Publication age is not an eligibility rule: an older AO remains actionable
     # while its submission deadline is still open.
     if tender.deadline and tender.deadline < date.today():
-        return False
+        # Renewal watch: a closed tender whose (estimated) contract end is still
+        # ahead is kept, so the Historique tab can flag the re-tender to come.
+        if not (tender.contract_end and tender.contract_end >= date.today()):
+            return False
     min_days = int(config.get("run", {}).get("min_days_to_deadline", 0))
     if min_days and tender.deadline and tender.deadline < date.today() + timedelta(days=min_days):
         return False

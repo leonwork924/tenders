@@ -45,7 +45,11 @@ class Deduplicator:
                                        score_cutoff=self.title_threshold)
             if match:
                 other_uid = self._title_index[match[2]][0]
-                if other_uid != uid:
+                # Manually curated inbox files list distinct notices of one buyer
+                # family (e.g. one empanelment per embassy): never merge them together.
+                same_inbox = (tender.source.startswith("inbox_")
+                              and other_uid.startswith(tender.source + ":"))
+                if other_uid != uid and not same_inbox:
                     other_buyer = self.buyers.get(other_uid, "")
                     # No buyer on either side: title alone has to carry it, so be strict.
                     if not buyer or not other_buyer:
