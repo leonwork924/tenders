@@ -1080,5 +1080,50 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/840543-2026",
    "score": 24.0
   }
+ },
+ {
+  "id": "TENDER:ted:843957-2026",
+  "created": "2026-12-04",
+  "to": [],
+  "subject": "[Tender Radar] Finland: Archive services – Analogisen asiakirja-aineiston säilyttäminen palveluna (deadline 2027-01-15)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Finland – Archive services – Analogisen asiakirja-aineiston säilyttäminen palveluna\nBuyer:     Patentti- ja rekisterihallitus\nCountry:   Finland\nDeadline:  2027-01-15\nPublished: 2026-12-04\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/843957-2026\n\nWhy it scored:\n  records_management(12.0): archive*T | cpv(+12.0): cpv:79995100\n\nDescription (start of the notice):\n  HANKINNAN KOHDE Hankinnan kohteena ovat analogisen asiakirja-aineiston säilyttäminen palveluna. Palvelun tavoitteena on varmistaa tilaajan analogisen asiakirja-aineiston turvallinen, järjestelmällinen ja lainsäädännön vaatimukset huomioon ottava säilytys. Hankittava palvelu käsittää säilyttämisen lisäksi asiakirjakopioiden ja asiakirjojen toimittamisen tilaajan toiminnan tarpeisiin. Hankinnan kohde on kuvattu tarkemmin tarjouspyynnössä ja sen liitteissä, erityisesti liitteessä 1 \"Hankinnan kohteen kuvaus\". SOPIMUSKAUSI Sopimus tulee voimaan sopijapuolten allekirjoitettua sopimuksen. Sopimus on...\n\nNo branch listed in Finland: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:843957-2026",
+   "event": "tender",
+   "location": "Finland",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/843957-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:844644-2026",
+  "created": "2026-12-04",
+  "to": [],
+  "subject": "[Tender Radar] Luxembourg: Library and archive services – Numérisation et création de métadonnées METS-ALTO de périod (deadline 2027-01-19)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Luxembourg – Library and archive services – Numérisation et création de métadonnées METS-ALTO de périodiques historiques\nBuyer:     Bibliothèque nationale du Luxembourg\nCountry:   Luxembourg\nDeadline:  2027-01-19\nPublished: 2026-12-04\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/844644-2026\n\nWhy it scored:\n  records_management(12.0): archive*T | digitisation(12.0): numerisation*T\n\nDescription (start of the notice):\n  Le soumissionnaire est invité à soumettre à la Bibliothèque nationale du Luxembourg sa meilleure proposition pour la numérisation et création de métadonnées METS-ALTO pour 666.920 pages de périodiques historiques. Le soumissionnaire est invité à soumettre à la Bibliothèque nationale du Luxembourg sa meilleure proposition pour la numérisation et création de métadonnées METS-ALTO pour 666.920 pages de périodiques historiques.\n\nNo branch listed in Luxembourg: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:844644-2026",
+   "event": "tender",
+   "location": "Luxembourg",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/844644-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:rss_feeds:c1eb5fe98efeb22c0cde",
+  "created": "2026-12-04",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Digitalización de expedientes del fondo del Archivo Histórico Provincial de Gipuzkoa",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Digitalización de expedientes del fondo del Archivo Histórico Provincial de Gipuzkoa\nBuyer:     Spain PLACSP aggregated platforms\nCountry:   Spain\nDeadline:  not stated\nPublished: not stated\nValue:     not stated\nSource:    rss_feeds\nLink:      https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758235/es_doc/index.html\n\nWhy it scored:\n  records_management(12.0): archivo*T | digitisation(12.0): digitalizacion*T, digitalizacion de expedientes*T\n\nDescription (start of the notice):\n  Id licitación: 78GO-73S-2026; Ó“rgano de Contratación: Gobierno Vasco-Director/a del Instituto de la Memoria, la Convivencia y los Derechos Humanos; Importe: 59977EUR; Estado: EV\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender rss_feeds:c1eb5fe98efeb22c0cde",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758235/es_doc/index.html",
+   "score": 24.0
+  }
  }
 ]
