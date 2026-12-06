@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-06",
   "regions": {
     "Europe": [
       {
@@ -30355,18 +30355,6 @@
         "url": "https://www.diplocam.cm/",
         "diplomats": [
           {
-            "name": "Oumarou CHINMOUN",
-            "title": " des Relations Extérieures, M.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": "2026-11-24",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.diplocam.cm/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Tommo Monthe, Michel",
             "title": "Ambassador|UNGA General Debate Speaker",
             "role": "org_delegate",
@@ -31529,30 +31517,6 @@
             "phone": null
           },
           {
-            "name": "Mohammed Suleiman Meets Uganda’s",
-            "title": "Ambassador",
-            "role": "ambassador",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.shabait.com/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Mohammed Suleiman Meets Uganda’s",
-            "title": "Ambassador",
-            "role": "ambassador",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.shabait.com/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Menkerios, Haile",
             "title": "Special Representative for the Sudan, UNMIS|Ambassador",
             "role": "org_delegate",
@@ -31882,18 +31846,6 @@
         "country": "Gabon",
         "url": "https://www.diplomatie.gouv.ga/",
         "diplomats": [
-          {
-            "name": "Joseph John Gargadi",
-            "title": "le du Nigeria au Gabon, S.E.M.",
-            "role": "other",
-            "represented_country": "Nigeria",
-            "start_date": "2026-11-23",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://diplomatie.gouv.ga/annuaire-et-situation-geographique-du-corps-diplomatique-au-gabon/",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Shuji NOGUCHI",
             "title": "S.E.M.",
@@ -32353,18 +32305,6 @@
           {
             "name": "Chang Soo RYU",
             "title": "S.E.M.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://diplomatie.gouv.ga/annuaire-et-situation-geographique-du-corps-diplomatique-au-gabon/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Brice Clotaire OLIGUI NGUEMA",
-            "title": "La visite d’État de S.E",
             "role": "other",
             "represented_country": null,
             "start_date": null,
@@ -48623,6 +48563,54 @@
             "phone": null
           },
           {
+            "name": "O País",
+            "title": "Conselho Consultivo",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minec.gov.mz/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Missões Diplomáticas",
+            "title": "Missões Consulares",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minec.gov.mz/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Missões Consulares",
+            "title": "Consulados Honorários",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minec.gov.mz/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Missões Consulares",
+            "title": "Missões Diplomáticas e Consulares",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minec.gov.mz/",
+            "email": null,
+            "phone": null
+          },
+          {
             "name": "Lobo, José Carlos",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -48655,6 +48643,30 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Consulados Honorários",
+            "title": "Missões Consulares",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minec.gov.mz/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Consulados Honorários",
+            "title": "Missões Consulares",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minec.gov.mz/",
             "email": null,
             "phone": null
           },
@@ -49236,13 +49248,37 @@
         "diplomats": [
           {
             "name": "Usta Kaitesi",
+            "title": "r 2026 - Minister of State Dr.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": "2026-12-03",
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minaffet.gov.rw/updates/news-details/minister-nduhungirehe-briefs-diplomatic-corps-in-kigali",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Prof. Charity Manyeruke",
+            "title": ".P. Nduhungirehe received H.E.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": "2026-11-27",
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minaffet.gov.rw/updates/news-details/minister-nduhungirehe-briefs-diplomatic-corps-in-kigali",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Usta Kaitesi",
             "title": "r 2026 – Minister of State Dr.",
             "role": "other",
             "represented_country": null,
             "start_date": "2026-11-23",
             "end_date": null,
             "data_source": "web_scrape",
-            "source_url": "https://www.minaffet.gov.rw/",
+            "source_url": "https://www.minaffet.gov.rw/updates/news-details/minister-nduhungirehe-briefs-diplomatic-corps-in-kigali",
             "email": null,
             "phone": null
           },
@@ -49254,7 +49290,31 @@
             "start_date": "2026-11-23",
             "end_date": null,
             "data_source": "web_scrape",
-            "source_url": "https://www.minaffet.gov.rw/",
+            "source_url": "https://www.minaffet.gov.rw/updates/news-details/minister-nduhungirehe-briefs-diplomatic-corps-in-kigali",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Usta Kaitesi",
+            "title": "r 2026 - Minister of State Dr.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": "2026-11-19",
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minaffet.gov.rw/updates/news-details/minister-nduhungirehe-briefs-diplomatic-corps-in-kigali",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Etleva Kadilli",
+            "title": " Dr. Usta Kaitesi received Ms.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": "2026-11-19",
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.minaffet.gov.rw/updates/news-details/minister-nduhungirehe-briefs-diplomatic-corps-in-kigali",
             "email": null,
             "phone": null
           },
@@ -49643,18 +49703,6 @@
             "phone": null
           },
           {
-            "name": "Monsieur Cheikh NIANG",
-            "title": "Visite de S.E.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.diplomatie.gouv.sn/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Kane, Falilou",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -49675,18 +49723,6 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Ibrahima Nour Eddine Diagne",
-            "title": "M.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.diplomatie.gouv.sn/",
             "email": null,
             "phone": null
           },
@@ -49764,7 +49800,31 @@
           },
           {
             "name": "Cheikh NIANG",
+            "title": "Participation de S.E.M.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.diplomatie.gouv.sn/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Cheikh NIANG",
             "title": "S.E.M.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.diplomatie.gouv.sn/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Cheikh NIANG",
+            "title": "Participation de S.E.M.",
             "role": "other",
             "represented_country": null,
             "start_date": null,
@@ -49805,198 +49865,6 @@
         "url": "https://mfa.gov.sc/",
         "diplomats": [
           {
-            "name": "Nicholas Préa",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": "2026-01-08",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Fock Tave",
-            "title": "Ambassador",
-            "role": "ambassador",
-            "represented_country": null,
-            "start_date": "2025-08-01",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Fock Tave",
-            "title": "May 2021, Ambassador",
-            "role": "ambassador",
-            "represented_country": null,
-            "start_date": "2021-05-01",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Amenda Padayachy",
-            "title": "Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": "1985-07-05",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Christian Faure",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": "1984-02-21",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Kenneth Jacques Gervais Racombo",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": "1977-01-03",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Bessy Banane",
-            "title": "Mrs.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": "1975-07-22",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Myrna Hoareau",
-            "title": "Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": "1970-03-27",
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "United Arab Emirates",
-            "title": "(Türkiye)Consulate Ankara",
-            "role": "consul",
-            "represented_country": "Uganda",
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "The Ambassadors",
-            "title": "The Principal Secretary",
-            "role": "diplomatic_staff",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Terry Romain",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Terry Romain",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Terence Malbrook",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Shirley Low-Meng",
-            "title": "Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Selby Pillay",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Sandra Michel",
-            "title": "Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Potter, Marie-Louise",
             "title": "Ambassador|UNGA General Debate Speaker",
             "role": "org_delegate",
@@ -50005,54 +49873,6 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Patsy Moustache",
-            "title": "Mrs.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Patrick Victor",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Organisational Structure",
-            "title": "The Ambassadors",
-            "role": "ambassador",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Myra Laporte",
-            "title": "Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
             "email": null,
             "phone": null
           },
@@ -50093,54 +49913,6 @@
             "phone": null
           },
           {
-            "name": "Lindy Ernesta",
-            "title": "Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Li Te Ve War",
-            "title": " Ocean. His regional projects include the musical production",
-            "role": "ambassador",
-            "represented_country": "India",
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Lalatiana Accouche",
-            "title": "Mrs.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Kenneth Racombo",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Jumeau, Ronald Jean",
             "title": "Ambassador|UNGA General Debate Speaker",
             "role": "org_delegate",
@@ -50149,78 +49921,6 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Jemma Simeon",
-            "title": "Dr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Jacques Belle",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Jacqueline Moustache-Belle",
-            "title": "Mrs.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "International Organisations",
-            "title": "Consular Missions",
-            "role": "consul",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Ian Madeleine",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Ian Madeleine",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
             "email": null,
             "phone": null
           },
@@ -50237,30 +49937,6 @@
             "phone": null
           },
           {
-            "name": "Gervais Moumou",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Georges Tirant",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Fock Tave, Vivianne Simone",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -50273,42 +49949,6 @@
             "phone": null
           },
           {
-            "name": "Conrad Mederic",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Claude Morel",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Cilia Mangroo",
-            "title": "Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Bonnelame, Jérémie",
             "title": "Ambassador|UNGA General Debate Speaker",
             "role": "org_delegate",
@@ -50317,42 +49957,6 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Beryl Samson",
-            "title": "Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Anne Lafortune",
-            "title": "Mrs.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Andre Pool",
-            "title": "Mr.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://mfa.gov.sc/diplomatic-directory-2/seychelles-representative-overseas/",
             "email": null,
             "phone": null
           }
@@ -51288,8 +50892,8 @@
           },
           {
             "name": "Cape Town",
-            "title": "Attaché – J K Meena",
-            "role": "diplomatic_staff",
+            "title": "Consulate-General",
+            "role": "consul",
             "represented_country": null,
             "start_date": null,
             "end_date": null,
@@ -51735,7 +51339,44 @@
       {
         "country": "Tanzania",
         "url": "https://www.foreign.go.tz/about/protocol-department/1000",
-        "diplomats": []
+        "diplomats": [
+          {
+            "name": "Yusuph Mndolwa",
+            "title": "Ambassador",
+            "role": "ambassador",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.foreign.go.tz/index.php/about/protocol-department",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Yusuph Mndolwa",
+            "title": ": Ambassador",
+            "role": "ambassador",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.foreign.go.tz/index.php/about/protocol-department",
+            "email": null,
+            "phone": "+255 22 2110270"
+          },
+          {
+            "name": "Previous Ministers",
+            "title": "Current Ambassadors",
+            "role": "ambassador",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.foreign.go.tz/index.php/about/protocol-department",
+            "email": null,
+            "phone": null
+          }
+        ]
       },
       {
         "country": "Togo",
@@ -52282,6 +51923,18 @@
         "url": "https://www.mofa.go.ug/",
         "diplomats": [
           {
+            "name": "Adonia Ayebare",
+            "title": " of Foreign Affairs, Hon. Amb.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": "2026-12-03",
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.go.ug/article/hon-minister-foreign-affairs-engages-honorary-consuls-advance-bilateral-and-economic",
+            "email": null,
+            "phone": null
+          },
+          {
             "name": "Wapenyi, Elidad Kanyanya",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -52290,6 +51943,18 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Tamouh Moustafa",
+            "title": "3. Dr.",
+            "role": "consul",
+            "represented_country": "Romania",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.go.ug/article/hon-minister-foreign-affairs-engages-honorary-consuls-advance-bilateral-and-economic",
             "email": null,
             "phone": null
           },
@@ -52422,6 +52087,30 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Gollapalli Naga Mohana Rao",
+            "title": "1. Mr.",
+            "role": "consul",
+            "represented_country": "Romania",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.go.ug/article/hon-minister-foreign-affairs-engages-honorary-consuls-advance-bilateral-and-economic",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Godwin Murungi",
+            "title": "2. Mr.",
+            "role": "consul",
+            "represented_country": "Colombia",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.go.ug/article/hon-minister-foreign-affairs-engages-honorary-consuls-advance-bilateral-and-economic",
             "email": null,
             "phone": null
           },
@@ -53291,6 +52980,18 @@
             "phone": null
           },
           {
+            "name": "S. Jaishankar",
+            "title": "Dr.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mea.gov.in/",
+            "email": null,
+            "phone": null
+          },
+          {
             "name": "Rau, Benegal Narsing",
             "title": "Ambassador|Security Council Representative|Security Council President (Mar. 1951)|Security Council President (June 1950)|UNGA General Debate Speaker",
             "role": "org_delegate",
@@ -53447,6 +53148,18 @@
             "phone": null
           },
           {
+            "name": "Indian Treaties Database",
+            "title": "Consular Services",
+            "role": "consul",
+            "represented_country": "India",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mea.gov.in/",
+            "email": null,
+            "phone": null
+          },
+          {
             "name": "Gharekhan, Chinmaya R.",
             "title": "Ambassador|ECOSOC President (1990)|Security Council Representative|Security Council President (Dec. 1992)|Security Council President (Oct. 1991)",
             "role": "org_delegate",
@@ -53467,6 +53180,18 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Consular Services",
+            "title": "Guide to Consular Services",
+            "role": "consul",
+            "represented_country": "India",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mea.gov.in/",
             "email": null,
             "phone": null
           },
@@ -54490,30 +54215,6 @@
             "phone": null
           },
           {
-            "name": "Sirilak Niyom",
-            "title": "ာန၊ ဒုတိယအမြဲတမ်းအတွင်းဝန် Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.mofa.gov.mm/",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Sirilak Niyom",
-            "title": "ာန၊ ဒုတိယအမြဲတမ်းအတွင်းဝန် Ms.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.mofa.gov.mm/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Ricardo Cateb Cury",
             "title": "Honorary Consul-General : Mr.",
             "role": "consul",
@@ -54622,6 +54323,42 @@
             "phone": "713 311-8"
           },
           {
+            "name": "Gwyn Lewis",
+            "title": "င်ရာ ယာယီညှိနှိုင်းရေးမှူး Ms.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.gov.mm/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Gwyn Lewis",
+            "title": "င်ရာ ယာယီညှိနှိုင်းရေးမှူး Ms.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.gov.mm/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Gwyn Lewis",
+            "title": "င်ရာ ယာယီညှိနှိုင်းရေးမှူး Ms.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.gov.mm/",
+            "email": null,
+            "phone": null
+          },
+          {
             "name": "Foreign Policy",
             "title": "Myanmar Honorary Consulates Abroad",
             "role": "consul",
@@ -54704,6 +54441,18 @@
             "source_url": "https://www.mofa.gov.mm/sample-page-3/myanmar-honorary-consulates-abroad/",
             "email": null,
             "phone": "0035722 277255"
+          },
+          {
+            "name": "Daniele Regge",
+            "title": "cross အဖွဲ့၏ ဥက္ကဋ္ဌဖြစ်သူ Dr.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.gov.mm/",
+            "email": null,
+            "phone": null
           },
           {
             "name": "Dam Trung Bac",
@@ -76819,7 +76568,32 @@
       {
         "country": "Taiwan",
         "url": "https://www.mofa.gov.tw/",
-        "diplomats": []
+        "diplomats": [
+          {
+            "name": "Jung Yul P",
+            "title": "Medical Association, WMA）會長Dr.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.gov.tw/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Jung Yul P",
+            "title": "Medical Association, WMA）會長Dr.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.gov.tw/",
+            "email": null,
+            "phone": null
+          }
+        ]
       },
       {
         "country": "Thailand",
