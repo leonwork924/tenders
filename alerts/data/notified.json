@@ -10,9 +10,12 @@
   "chile_mercadopublico:ocds-70d2nz-3621-64-LE26",
   "rss_feeds:c1eb5fe98efeb22c0cde",
   "sam_gov:0a3557f2449043889094906c15a2a724",
+  "sam_gov:0df83a39050f48bca952cb1a9aac0118",
   "sam_gov:40ef9f251c604cbc87fb355ebda91957",
   "sam_gov:6c84404a8aa44b1abb8f726d5e9e46ec",
   "sam_gov:783d49b807eb4424a9dfa8996f116abf",
+  "sam_gov:7d66e362942849109ba028e5581fe480",
+  "sam_gov:e492725b74de4233bbe6d14c597a3947",
   "sam_gov:f5f8756a65f14305902dcc9e669bd04b",
   "ted:587046-2026",
   "ted:591260-2026",
@@ -172,6 +175,9 @@
   "ted:840543-2026",
   "ted:843957-2026",
   "ted:844644-2026",
+  "ted:847328-2026",
+  "ted:847355-2026",
+  "ted:850198-2026",
   "za_etenders:ocds-9t57fa-176415"
  ]
 }

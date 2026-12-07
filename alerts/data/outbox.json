@@ -1125,5 +1125,95 @@
    "link": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758235/es_doc/index.html",
    "score": 24.0
   }
+ },
+ {
+  "id": "TENDER:ted:847328-2026",
+  "created": "2026-12-07",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Document management services – Servicio de planificación, tratamiento archivístico y digit (deadline 2027-01-04)",
+  "body": "New tender above the alert threshold (score 34.0).\n\nTitle:     Spain – Document management services – Servicio de planificación, tratamiento archivístico y digitalización del archivo municipal de Torremolinos, Plan de Actuación Integrado (PAI) de Torremolinos, transformando el paraíso, cofinanciado por Unión Europea a través FEDER en el marco POPE 2021-2027\nBuyer:     Concejalía Delegada en Materia de Contratación del Ayuntamiento de Torremolinos\nCountry:   Spain\nDeadline:  2027-01-04\nPublished: 2026-12-07\nValue:     229,631 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/847328-2026\n\nWhy it scored:\n  records_management(12.0): archivo*T, document management*T | digitisation(12.0): digitalizacion*T | cpv(+10.0): cpv:79999100\n\nDescription (start of the notice):\n  Servicio de planificación, tratamiento archivístico y digitalización del archivo municipal de Torremolinos, Plan de Actuación Integrado (PAI) de Torremolinos, transformando el paraíso, cofinanciado por Unión Europea a través FEDER en el marco POPE 2021-2027 Servicio de planificación, tratamiento archivístico y digitalización del archivo municipal de Torremolinos, Plan de Actuación Integrado (PAI) de Torremolinos, transformando el paraíso, cofinanciado por Unión Europea a través FEDER en el marco POPE 2021-2027\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:847328-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/847328-2026",
+   "score": 34.0
+  }
+ },
+ {
+  "id": "TENDER:ted:847355-2026",
+  "created": "2026-12-07",
+  "to": [],
+  "subject": "[Tender Radar] Norway: Archiving services – NRK 2026/1102 RFI Archive management system",
+  "body": "New tender above the alert threshold (score 24.3).\n\nTitle:     Norway – Archiving services – NRK 2026/1102 RFI Archive management system\nBuyer:     Norsk rikskringkasting AS\nCountry:   Norway\nDeadline:  not stated\nPublished: 2026-12-07\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/847355-2026\n\nWhy it scored:\n  records_management(12.0): archival, archive*T, archiving*T, archiving services*T | support(0.3): preservation~weak | cpv(+12.0): cpv:79995100\n\nDescription (start of the notice):\n  Request for Information (RFI) – Archive Management System (AMS) Deadline for written response: 21 January 2027 at 12:00 CETNorwegian Broadcasting Corporation AS (NRK) has initiated this Request for Information (RFI), which may be followed by a Request for Proposal (RFP) to procure a modern Archive Management System (AMS). Ahead of relocating our headquarters to Ensjø in Oslo, NRK is modernising its digital workplace. In line with our strategic priorities, we seek standard commercial off-shelf (COTS) solutions rather than custom development to reduce implementation risk, increase speed, and ref...\n\nNo branch listed in Norway: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:847355-2026",
+   "event": "tender",
+   "location": "Norway",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/847355-2026",
+   "score": 24.3
+  }
+ },
+ {
+  "id": "TENDER:ted:850198-2026",
+  "created": "2026-12-07",
+  "to": [],
+  "subject": "[Tender Radar] Slovenia: Relocation services – Storitve selitev v UKC Ljubljana (sukcesivna izvedba) (deadline 2027-01-11)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Slovenia – Relocation services – Storitve selitev v UKC Ljubljana (sukcesivna izvedba)\nBuyer:     UNIVERZITETNI KLINIČNI CENTER LJUBLJANA\nCountry:   Slovenia\nDeadline:  2027-01-11\nPublished: 2026-12-07\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/850198-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Storitve selitev v UKC Ljubljana (sukcesivna izvedba) Storitve selitev v UKC Ljubljana (sukcesivna izvedba)\n\nNo branch listed in Slovenia: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:850198-2026",
+   "event": "tender",
+   "location": "Slovenia",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/850198-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:sam_gov:e492725b74de4233bbe6d14c597a3947",
+  "created": "2026-12-07",
+  "to": [],
+  "subject": "[Tender Radar] United States: Packing and Crating Services - Area 3 (BPA) (deadline 2027-01-05)",
+  "body": "New tender above the alert threshold (score 15.2).\n\nTitle:     Packing and Crating Services - Area 3 (BPA)\nBuyer:     DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\nCountry:   United States\nDeadline:  2027-01-05\nPublished: 2026-12-07\nValue:     not stated\nSource:    sam_gov\nLink:      https://sam.gov/workspace/contract/opp/e492725b74de4233bbe6d14c597a3947/view\n\nWhy it scored:\n  mobility(12.0): packing and crating*T | fine_art(2.5): crating*T~weak | support(0.8): packing*T~weak\n\nDescription (start of the notice):\n  NAICS 488991 · Place of performance: MA\n\nBranches in United States (1):\n  - Memorist USA\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender sam_gov:e492725b74de4233bbe6d14c597a3947",
+   "event": "tender",
+   "location": "United States",
+   "branch": "Memorist USA",
+   "link": "https://sam.gov/workspace/contract/opp/e492725b74de4233bbe6d14c597a3947/view",
+   "score": 15.2
+  }
+ },
+ {
+  "id": "TENDER:sam_gov:7d66e362942849109ba028e5581fe480",
+  "created": "2026-12-07",
+  "to": [],
+  "subject": "[Tender Radar] United States: Packing and Crating Services - Area 4 (BPA) (deadline 2027-01-05)",
+  "body": "New tender above the alert threshold (score 15.2).\n\nTitle:     Packing and Crating Services - Area 4 (BPA)\nBuyer:     DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\nCountry:   United States\nDeadline:  2027-01-05\nPublished: 2026-12-07\nValue:     not stated\nSource:    sam_gov\nLink:      https://sam.gov/workspace/contract/opp/7d66e362942849109ba028e5581fe480/view\n\nWhy it scored:\n  mobility(12.0): packing and crating*T | fine_art(2.5): crating*T~weak | support(0.8): packing*T~weak\n\nDescription (start of the notice):\n  NAICS 488991 · Place of performance: MA\n\nBranches in United States (1):\n  - Memorist USA\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender sam_gov:7d66e362942849109ba028e5581fe480",
+   "event": "tender",
+   "location": "United States",
+   "branch": "Memorist USA",
+   "link": "https://sam.gov/workspace/contract/opp/7d66e362942849109ba028e5581fe480/view",
+   "score": 15.2
+  }
+ },
+ {
+  "id": "TENDER:sam_gov:0df83a39050f48bca952cb1a9aac0118",
+  "created": "2026-12-07",
+  "to": [],
+  "subject": "[Tender Radar] United States: Packing and Crating Services - Area 1 (BPA) (deadline 2027-01-05)",
+  "body": "New tender above the alert threshold (score 15.2).\n\nTitle:     Packing and Crating Services - Area 1 (BPA)\nBuyer:     DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\nCountry:   United States\nDeadline:  2027-01-05\nPublished: 2026-12-07\nValue:     not stated\nSource:    sam_gov\nLink:      https://sam.gov/workspace/contract/opp/0df83a39050f48bca952cb1a9aac0118/view\n\nWhy it scored:\n  mobility(12.0): packing and crating*T | fine_art(2.5): crating*T~weak | support(0.8): packing*T~weak\n\nDescription (start of the notice):\n  NAICS 488991 · Place of performance: MA\n\nBranches in United States (1):\n  - Memorist USA\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender sam_gov:0df83a39050f48bca952cb1a9aac0118",
+   "event": "tender",
+   "location": "United States",
+   "branch": "Memorist USA",
+   "link": "https://sam.gov/workspace/contract/opp/0df83a39050f48bca952cb1a9aac0118/view",
+   "score": 15.2
+  }
  }
 ]
