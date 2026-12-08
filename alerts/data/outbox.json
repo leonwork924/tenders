@@ -1215,5 +1215,233 @@
    "link": "https://sam.gov/workspace/contract/opp/0df83a39050f48bca952cb1a9aac0118/view",
    "score": 15.2
   }
+ },
+ {
+  "id": "TENDER:ted:851585-2026",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Germany: Relocation services – Umzugstransport- und Lagerdienstleistung (deadline 2027-01-12)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Germany – Relocation services – Umzugstransport- und Lagerdienstleistung\nBuyer:     Universitätsmedizin der Johannes Gutenberg-Universität Mainz\nCountry:   Germany\nDeadline:  2027-01-12\nPublished: 2026-12-08\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/851585-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Besondere Anforderungen an die Durchführung der Leistungen und die Obhut Sämtliche Umzugs-, Transport- und Lagerleistungen sind unter uneingeschränkter Berücksichtigung des vorrangigen Klinikbetriebs durchzuführen. Die Aufrechterhaltung des Krankenhausbetriebs und die Vermeidung von Beeinträchtigungen der Patientenversorgung haben dabei höchste Priorität. Der Auftragnehmer hat während der gesamten Dauer der Übernahme, Handhabung, des Transports sowie der Ein- und Auslagerung die erforderlichen Obhuts- und Sorgfaltspflichten zu gewährleisten. Der Auftragnehmer hat durch geeignete organisatorisc...\n\nBranches in Germany (9):\n  - AGS Berlin\n  - AGS Berlin - Fine Art\n  - AGS Erlangen\n  - AGS Koblenz\n  - AGS Munich\n  - AGS Pietsch Berlin\n  - AGS Pietsch Koblenz\n  - Memorist Germany\n  - Winco\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:851585-2026",
+   "event": "tender",
+   "location": "Germany",
+   "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
+   "link": "https://ted.europa.eu/en/notice/-/detail/851585-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:852552-2026",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Romania: Archiving services – Servicii de arhivare fizica, electronica si depozitare a documentelor (deadline 2027-01-13)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Romania – Archiving services – Servicii de arhivare fizica, electronica si depozitare a documentelor\nBuyer:     SPITALUL UNIVERSITAR DE URGENTA ELIAS\nCountry:   Romania\nDeadline:  2027-01-13\nPublished: 2026-12-08\nValue:     4,899,080 RON\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/852552-2026\n\nWhy it scored:\n  records_management(12.0): archiving*T, archiving services*T | cpv(+12.0): cpv:79995100\n\nDescription (start of the notice):\n  SERVICII DE ARHIVARE FIZICĂ, ELECTRONICĂ ȘI DEPOZITARE A DOCUMENTELOR 1.1 Preluare documente nou create cutie 1250 5000 5000 20000 1.2 Servicii Depozitare arhiva * 48 luni cutie/luna 6500 11500 26000 46000 1.3 Consultare cutii/documente regim normal cutie 125 500 500 2000 1.4 Consultare cutii/documente regim urgent cutie 12 50 50 200 1.5 Arhivare documente ML 2 12 10 50 1.6 Conversie digitala ML 2 12 10 50 Prin atribuirea Acordului -cadru și a viitoarelor contracte subsecvente , se urmareste asigurarea serviciilor de arhivare fizica, electronica si depozitare a documentelor, in conformitate cu...\n\nBranches in Romania (3):\n  - AGS Bucharest\n  - AGS European Traffic Center (ETC)\n  - Distristoc\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:852552-2026",
+   "event": "tender",
+   "location": "Romania",
+   "branch": "AGS Bucharest; AGS European Traffic Center (ETC); Distristoc",
+   "link": "https://ted.europa.eu/en/notice/-/detail/852552-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:852936-2026",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] France: Archiving services – Traitement de documents issus de fonds non traités ou en vrac des 3 s (deadline 2027-01-20)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     France – Archiving services – Traitement de documents issus de fonds non traités ou en vrac des 3 sites des Archives départementales de la Seine-Maritime\nBuyer:     Département de la Seine-Maritime\nCountry:   France\nDeadline:  2027-01-20\nPublished: 2026-12-08\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/852936-2026\n\nWhy it scored:\n  records_management(12.0): archives*T, archiving*T, archiving services*T | cpv(+12.0): cpv:79995100\n\nDescription (start of the notice):\n  Accord-cadre à bons de commande sans minimum et avec maximum (80 000,00 euro(s) HT par année) mono-attributaire de services, passé en Procédure adaptée ouverte (Article R2123-1 3° - Services sociaux et autres services spécifiques - Code de la commande publique), non alloti Accord-cadre à bons de commande sans minimum et avec maximum (80 000,00 euro(s) HT par année) mono-attributaire de services, passé en Procédure adaptée ouverte (Article R2123-1 3° - Services sociaux et autres services spécifiques - Code de la commande publique), non alloti\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:852936-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/852936-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:852499-2026",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Belgium: Scanning services – ACCORD-CADRE – NUMÉRISATION ET AUTOMATISATION DES PROCESSUS DOCUMENTAI (deadline 2026-12-24)",
+  "body": "New tender above the alert threshold (score 22.0).\n\nTitle:     Belgium – Scanning services – ACCORD-CADRE – NUMÉRISATION ET AUTOMATISATION DES PROCESSUS DOCUMENTAIRES\nBuyer:     Union Nationale des Mutualites Neutres\nCountry:   Belgium\nDeadline:  2026-12-24\nPublished: 2026-12-08\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/852499-2026\n\nWhy it scored:\n  digitisation(12.0): numerisation*T, scanning*T | cpv(+10.0): cpv:79999100\n\nDescription (start of the notice):\n  Ce lot couvre les besoins opérationnels depuis la réception des documents jusqu'à la remise des scans. Le lot 1 vise à moderniser le processus existant déjà mis en place. Ce lot comprend : -le traitement des documents scannés concernant les données du membre et d’actions spécifiques selon le type de document. Pour ce faire, nous comptons sur une reconnaissance maximale à l'aide de l'IA afin de passer par les étapes suivantes : · Classification – reconnaissance du type de document sur la base des données · Identification – reconnaissance du membre, de la mutualité et d’autres données utiles · V...\n\nBranches in Belgium (1):\n  - AGS Brussels\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:852499-2026",
+   "event": "tender",
+   "location": "Belgium",
+   "branch": "AGS Brussels",
+   "link": "https://ted.europa.eu/en/notice/-/detail/852499-2026",
+   "score": 22.0
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:BE:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Belgium: 3 open tender(s), 1 new - week 50",
+  "body": "Tender Radar - weekly summary for Belgium\n\n3 open tender(s) matching relocation / moving / archiving / digitisation, 1 new this week.\n\n- NEW [22] Belgium – Scanning services – ACCORD-CADRE – NUMÉRISATION ET AUTOMATISATION DES PROCESSUS DOCUMENTAIRES | deadline 2026-12-24\n    Buyer: Union Nationale des Mutualites Neutres\n    https://ted.europa.eu/en/notice/-/detail/852499-2026\n- [24] Belgium – Relocation services – Industriële verhuis TCN | deadline 2027-01-12\n    Buyer: Antwerpen\n    https://ted.europa.eu/en/notice/-/detail/840543-2026\n- [15] Belgium – Filing equipment – Aménagement des espaces de stockage du futur Heritage Center de la SNCB à Schaerb | deadline 2026-12-10 | 650,000 EUR\n    Buyer: SNCB\n    https://ted.europa.eu/en/notice/-/detail/778378-2026\n\nAll tenders for Belgium, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=BE\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Brussels\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest BE 2026-W50",
+   "event": "branch-digest",
+   "location": "Belgium",
+   "branch": "AGS Brussels",
+   "link": "https://tenders-rho.vercel.app/?country=BE"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:CZ:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Czech Republic: 1 open tender(s) - week 50",
+  "body": "Tender Radar - weekly summary for Czech Republic\n\n1 open tender(s) matching relocation / moving / archiving / digitisation.\n\n- [18] Czechia – Cargo handling and storage services – 25-010.2 Živé stádo – rezervace 240 tun | deadline 2027-01-04 | 22,789,920 CZK\n    Buyer: Správa státních hmotných rezerv\n    https://ted.europa.eu/en/notice/-/detail/833858-2026\n\nAll tenders for Czech Republic, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=CZ\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Prague\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest CZ 2026-W50",
+   "event": "branch-digest",
+   "location": "Czech Republic",
+   "branch": "AGS Prague",
+   "link": "https://tenders-rho.vercel.app/?country=CZ"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:DE:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Germany: 11 open tender(s), 1 new - week 50",
+  "body": "Tender Radar - weekly summary for Germany\n\n11 open tender(s) matching relocation / moving / archiving / digitisation, 1 new this week.\n\n- NEW [24] Germany – Relocation services – Umzugstransport- und Lagerdienstleistung | deadline 2027-01-12\n    Buyer: Universitätsmedizin der Johannes Gutenberg-Universität Mainz\n    https://ted.europa.eu/en/notice/-/detail/851585-2026\n- [24] Germany – Relocation services – Rahmenvereinbarung Umzugs- und Transportleistungen | deadline 2026-12-14\n    Buyer: Deutsche Rentenversicherung Rheinland\n    https://ted.europa.eu/en/notice/-/detail/790105-2026\n- [24] Germany – Archive services – Rahmenvereinbarung für die Archiv- und Bibliothekbetreuung des DRK-Generalsekreta | deadline 2026-12-14 | 282,353 EUR\n    Buyer: Deutsches Rotes Kreuz e.V. Generalsekretariat\n    https://ted.europa.eu/en/notice/-/detail/792304-2026\n- [24] Germany – Relocation services – Spedition | deadline 2026-12-18\n    Buyer: Klinikum Main-Spessart\n    https://ted.europa.eu/en/notice/-/detail/801814-2026\n- [24] Germany – Relocation services – Az. 25666 Umzüge, Transporte und Entrümpelungen städtischer Einrichtungen | deadline 2027-01-06\n    Buyer: Amt für Recht, Vergabe und Versicherungen\n    https://ted.europa.eu/en/notice/-/detail/833276-2026\n- [24] Germany – Relocation services – Ausschreibung RV Transportdienstleistungen Lechfeld und Ulrich-Kaserne | deadline 2027-01-26\n    Buyer: Bundeswehr-Dienstleistungszentrum Landsberg am Lech\n    https://ted.europa.eu/en/notice/-/detail/767670-2026\n- [24] Germany – Computer archiving services – Verlängerung 2021-0544-18 - Dynamisches Beschaffungssystem - Digitalis\n    Buyer: Stadt Münster\n    https://ted.europa.eu/en/notice/-/detail/729643-2026\n- [22] Germany – Administration, defence and social security services – Rahmenvereinbarung über die Reinigung und Ent | deadline 2027-01-04 | 520,792 EUR\n    Buyer: Niedersächsisches Landesarchiv\n    https://ted.europa.eu/en/notice/-/detail/829317-2026\n  ... and 3 more on the site.\n\nUpcoming events worth a visit:\n- 2027-09-14 Zukunft Personal Europe 2027 (HR expo) (Cologne, Germany) https://www.zukunft-personal.com/en/zp-europe/visit/\n- 2027-09-15 IMT Hanover (International Mobility & Talent Management Conference) (Hanover, Germany) https://www.netexpat.com/netexpat-events\n\nAll tenders for Germany, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=DE\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich; AGS Pietsch Berlin; AGS Pietsch Koblenz; Memorist Germany; Winco\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest DE 2026-W50",
+   "event": "branch-digest",
+   "location": "Germany",
+   "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
+   "link": "https://tenders-rho.vercel.app/?country=DE"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:ES:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Spain: 10 open tender(s), 1 new - week 50",
+  "body": "Tender Radar - weekly summary for Spain\n\n10 open tender(s) matching relocation / moving / archiving / digitisation, 1 new this week.\n\n- NEW [34] Spain – Document management services – Servicio de planificación, tratamiento archivístico y digitalización de | deadline 2027-01-04 | 229,631 EUR\n    Buyer: Concejalía Delegada en Materia de Contratación del Ayuntamiento de Torremolinos\n    https://ted.europa.eu/en/notice/-/detail/847328-2026\n- [36] Spain – Scanning services – Digitalización del Archivo Fotográfico | deadline 2026-12-17 | 1,120,000 EUR\n    Buyer: Compras de la Corporación de Radio y Televisión Española S.A.\n    https://ted.europa.eu/en/notice/-/detail/790426-2026\n- [36] Spain – Scanning services – Servicios especializados para la digitalización de las series documentales en pape | deadline 2027-01-04 | 579,000 EUR\n    Buyer: Junta de Gobierno del Ayuntamiento de Córdoba\n    https://ted.europa.eu/en/notice/-/detail/836771-2026\n- [24] Spain – Filing services – Servicio de gestión y digitalización del archivo externo de historias clínicas y cus | deadline 2026-12-16 | 264,000 EUR\n    Buyer: Gerencia de Atención Especializada de Medina del Campo\n    https://ted.europa.eu/en/notice/-/detail/796693-2026\n- [24] Spain – Document management services – servicio de registro, digitalización, grabación de datos y tratamiento  | deadline 2026-12-21 | 468,000 EUR\n    Buyer: Comisión Nacional del Mercado de Valores\n    https://ted.europa.eu/en/notice/-/detail/807646-2026\n- [24] Spain – Relocation services – Servicio de traslado de vehículos mediante grúa | deadline 2026-12-28 | 413,233 EUR\n    Buyer: Gobierno Vasco - Seguridad\n    https://ted.europa.eu/en/notice/-/detail/807404-2026\n- [24] Digitalización de expedientes del fondo del Archivo Histórico Provincial de Gipuzkoa\n    Buyer: Spain PLACSP aggregated platforms\n    https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758235/es_doc/index.html\n- [24] Spain – Office-support services – Servicio de gestión y ordenación documental | deadline 2026-12-28 | 4,842,951 EUR\n    Buyer: Comisionado para el Mercado de Tabacos\n    https://ted.europa.eu/en/notice/-/detail/816292-2026\n  ... and 2 more on the site.\n\nUpcoming events worth a visit:\n- 2027-06-08 DES - Digital Enterprise Show 2027 (Málaga (FYCMA), Spain) https://des-show.com/\n\nAll tenders for Spain, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=ES\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Barcelona; AGS Madrid\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest ES 2026-W50",
+   "event": "branch-digest",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://tenders-rho.vercel.app/?country=ES"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:FR:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] France: 13 open tender(s), 1 new - week 50",
+  "body": "Tender Radar - weekly summary for France\n\n13 open tender(s) matching relocation / moving / archiving / digitisation, 1 new this week.\n\n- NEW [24] France – Archiving services – Traitement de documents issus de fonds non traités ou en vrac des 3 sites des Ar | deadline 2027-01-20\n    Buyer: Département de la Seine-Maritime\n    https://ted.europa.eu/en/notice/-/detail/852936-2026\n- [30] France – Archiving services – Prestations d'archivage pour les besoins de Sia Habitat, Escaut Habitat, SIGH et | deadline 2027-01-11 | 600,000 EUR\n    Buyer: Sia Habitat\n    https://ted.europa.eu/en/notice/-/detail/829916-2026\n- [24] France – Archive services – Prestation d'externalisation des archives pour les besoins de l'EPCI de Corse | deadline 2026-12-14 | 240,000 EUR\n    Buyer: Etablissement Public du Commerce et de l'Industrie de Corse\n    https://ted.europa.eu/en/notice/-/detail/784067-2026\n- [24] Prestations de numérisation et d'océrisation de documents d'archives 2027-2031 | deadline 2026-12-21\n    Buyer: DEPARTEMENT DES DEUX-SEVRES\n    https://www.boamp.fr/pages/avis/?q=idweb:26-112937\n- [24] France – Relocation services – Prestations de déménagement dans le cadre d'opérations de réhabilitation, de dé | deadline 2026-12-22\n    Buyer: France Loire\n    https://ted.europa.eu/en/notice/-/detail/812540-2026\n- [24] France – Cargo handling and storage services – Accord cadre - Prestations de logistique SOWEE | deadline 2026-12-18\n    Buyer: EDF SA\n    https://ted.europa.eu/en/notice/-/detail/832257-2026\n- [22] France – Scanning services – NUMERISATION DE DOSSIERS - ACCORD CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE | deadline 2026-12-14\n    Buyer: OPH 13 HABITAT\n    https://ted.europa.eu/en/notice/-/detail/785673-2026\n- [22] France – Archive services – GESTION EXTERNALISEE ET CONSERVATION DES ARCHIVES DE LA SHLMR | deadline 2026-12-17\n    Buyer: Société d'Habitations à Loyer Modéré de la Réunion\n    https://ted.europa.eu/en/notice/-/detail/790286-2026\n  ... and 5 more on the site.\n\nUpcoming events worth a visit:\n- 2027-01-12 Museum Connections Paris 2027 (Paris, France) https://www.museumconnections.com/en\n- 2027-04-26 EuRA Conference Lyon 2027 (Lyon, France) https://www.eura-relocation.com/events\n- 2027-06-09 Documation Paris 2027 (Paris (Porte de Versailles), France) https://www.documation.fr/\n\nAll tenders for France, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=FR\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGP; AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille; AGS Lorraine - Luxembourg; AGS Marseille; AGS Montpellier; AGS Nantes; AGS Nice; AGS Paris; AGS Poitou-Charentes - Poitiers; AGS Records Management Corse; AGS Records Management France; AGS Rhône-Alpes-Auvergne; AGS Tarbes; AGS Toulon; AGS Toulouse; AGS Troyes; Architea; Arkhenum BNF; Arkhenum BNF Partenariats; Arkhenum International; Arkhenum ONU; Arkhenum Switzerland; CASENAVE INVEST; CHAMPION; Charles 5; Compagnie Mondiale de Transport (CMT); Coordination French military; Cygest; DEMENAGEURS BRETONS INTERNATIONAL; Demepool; DU BON NOEL; Echolive; EDEN GARDEN; ELIF; Executive Relocations France; GALLIENI; GAY LUSSAC; HOPHUNIEUX; La reliure du Limousin; La reliure du Limousin (CFA); LES VINGT ROSES; Memorist France; Mobi test branch; Mobilitas; Move In; MVD; Office Conseil; Pallas Athena; Pelichet Paris; Pelidem; Phocea; QUINDECIM; SA de la Bongarde; SAI RICORD; SARL ATELIER BENOIST; SARL ATELIER GUIONIE; SAYOLA; SCI Du Stadium; SCI ROCHEGAL; SNGCA; SOCADEM; SOFDI MAE Canada; Stocker Seul; THOMAS EDISON; Tribvn Imaging; Vectracom; VIGINTI BORGO\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest FR 2026-W50",
+   "event": "branch-digest",
+   "location": "France",
+   "branch": "AGP; AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans",
+   "link": "https://tenders-rho.vercel.app/?country=FR"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:HR:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Croatia: 2 open tender(s) - week 50",
+  "body": "Tender Radar - weekly summary for Croatia\n\n2 open tender(s) matching relocation / moving / archiving / digitisation.\n\n- [24] Croatia – Relocation services – USLUGA PRESELJENJA ZA OBJEKT PAROMLIN 2027. | deadline 2026-12-15 | 280,000 EUR\n    Buyer: GRAD ZAGREB\n    https://ted.europa.eu/en/notice/-/detail/781974-2026\n- [24] Croatia – Archiving services – Usluga digitalizacije arhivskog sadržaja, papirna kulturna baština | deadline 2026-12-18 | 500,000 EUR\n    Buyer: HRT\n    https://ted.europa.eu/en/notice/-/detail/792278-2026\n\nAll tenders for Croatia, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=HR\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Slovenia; AGS Zagreb\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest HR 2026-W50",
+   "event": "branch-digest",
+   "location": "Croatia",
+   "branch": "AGS Slovenia; AGS Zagreb",
+   "link": "https://tenders-rho.vercel.app/?country=HR"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:NL:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Netherlands: 7 open tender(s) - week 50",
+  "body": "Tender Radar - weekly summary for Netherlands\n\n7 open tender(s) matching relocation / moving / archiving / digitisation.\n\n- [24] Netherlands – Relocation services – Verhuisdiensten | deadline 2026-12-18 | 59,802,000 EUR\n    Buyer: Belastingdienst, IUC Belastingdienst\n    https://ted.europa.eu/en/notice/-/detail/684830-2026\n- [24] Netherlands – Relocation services – Verhuisdiensten | deadline 2027-01-06\n    Buyer: Stichting Hogeschool van Arnhem en Nijmegen\n    https://ted.europa.eu/en/notice/-/detail/670478-2026\n- [24] Netherlands – Relocation services – Verhuisdiensten | 13,000,000 EUR\n    Buyer: Gemeente Amsterdam\n    https://ted.europa.eu/en/notice/-/detail/587046-2026\n- [24] Netherlands – Relocation services – Centrale stemopneming verkiezingen | 500,000 EUR\n    Buyer: Gemeente Amsterdam\n    https://ted.europa.eu/en/notice/-/detail/591260-2026\n- [22] Netherlands – Library, archives, museums and other cultural services – EA Archiefbewerking | deadline 2027-01-18\n    Buyer: Gemeente Twenterand\n    https://ted.europa.eu/en/notice/-/detail/799056-2026\n- [20] Netherlands – Storage and warehousing services – Europese Openbare aanbesteding voor Warehousing en Aanverwant | deadline 2027-01-11 | 3,300,000 EUR\n    Buyer: De Nederlandsche Bank N.V.\n    https://ted.europa.eu/en/notice/-/detail/781022-2026\n- [17] Netherlands – Archiving services – Marktconsultatie E-Depot | 1 EUR\n    Buyer: Provincie Limburg\n    https://ted.europa.eu/en/notice/-/detail/814277-2026\n\nAll tenders for Netherlands, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=NL\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Meyer Curacao; AGS Netherlands; AGS Sint Maarten (NL); De Gruijter & Co.; Executive Relocations Netherlands; NEDVAN; Noble Mobility BV; Passies Verhuizers; XLPack\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest NL 2026-W50",
+   "event": "branch-digest",
+   "location": "Netherlands",
+   "branch": "AGS Meyer Curacao; AGS Netherlands; AGS Sint Maarten (NL); De Gruijter & Co.; Executive Relocations Netherlands",
+   "link": "https://tenders-rho.vercel.app/?country=NL"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:PL:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Poland: 3 open tender(s) - week 50",
+  "body": "Tender Radar - weekly summary for Poland\n\n3 open tender(s) matching relocation / moving / archiving / digitisation.\n\n- [24] Poland – Archiving services – Świadczenie usługi przechowywania i udostępniania dokumentacji na rzecz Sądu Rej | deadline 2026-12-10\n    Buyer: SĄD REJONOWY DLA MIASTA STOŁECZNEGO WARSZAWY W WARSZAWIE\n    https://ted.europa.eu/en/notice/-/detail/762659-2026\n- [18] Poland – Cargo handling and storage services – Świadczenie usług zwałowania i/lub zbierania węgla na składowis | deadline 2026-12-18\n    Buyer: Lubelski Węgiel Bogdanka S.A. w Bogdance\n    https://ted.europa.eu/en/notice/-/detail/796404-2026\n- [18] Poland – Cargo handling and storage services – Usługi przeładunku i składowania towarów w Zakładach JSW S.A.: \n    Buyer: Jastrzębska Spółka Węglowa S.A. z siedzibą w Jastrzębiu Zdroju, Zakład Wsparcia Produkcji\n    https://ted.europa.eu/en/notice/-/detail/775741-2026\n\nAll tenders for Poland, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=PL\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Warsaw\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest PL 2026-W50",
+   "event": "branch-digest",
+   "location": "Poland",
+   "branch": "AGS Warsaw",
+   "link": "https://tenders-rho.vercel.app/?country=PL"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:PT:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Portugal: 1 open tender(s) - week 50",
+  "body": "Tender Radar - weekly summary for Portugal\n\n1 open tender(s) matching relocation / moving / archiving / digitisation.\n\n- [18] Portugal – Cargo handling and storage services – Aquisição de serviços de movimentações de bens e gestão de de | deadline 2026-12-21 | 802,440 EUR\n    Buyer: Banco de Portugal\n    https://ted.europa.eu/en/notice/-/detail/802664-2026\n\nAll tenders for Portugal, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=PT\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Lisbon; Graf IT\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest PT 2026-W50",
+   "event": "branch-digest",
+   "location": "Portugal",
+   "branch": "AGS Lisbon; Graf IT",
+   "link": "https://tenders-rho.vercel.app/?country=PT"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:RO:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Romania: 1 open tender(s), 1 new - week 50",
+  "body": "Tender Radar - weekly summary for Romania\n\n1 open tender(s) matching relocation / moving / archiving / digitisation, 1 new this week.\n\n- NEW [24] Romania – Archiving services – Servicii de arhivare fizica, electronica si depozitare a documentelor | deadline 2027-01-13 | 4,899,080 RON\n    Buyer: SPITALUL UNIVERSITAR DE URGENTA ELIAS\n    https://ted.europa.eu/en/notice/-/detail/852552-2026\n\nAll tenders for Romania, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=RO\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Bucharest; AGS European Traffic Center (ETC); Distristoc\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest RO 2026-W50",
+   "event": "branch-digest",
+   "location": "Romania",
+   "branch": "AGS Bucharest; AGS European Traffic Center (ETC); Distristoc",
+   "link": "https://tenders-rho.vercel.app/?country=RO"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:TN:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] Tunisia: 1 open tender(s) - week 50",
+  "body": "Tender Radar - weekly summary for Tunisia\n\n1 open tender(s) matching relocation / moving / archiving / digitisation.\n\n- [20] Packing and Crating Services at American Embassy Tunis | deadline 2026-12-28\n    Buyer: STATE, DEPARTMENT OF.STATE, DEPARTMENT OF.US EMBASSY TUNIS\n    https://sam.gov/workspace/contract/opp/783d49b807eb4424a9dfa8996f116abf/view\n\nAll tenders for Tunisia, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=TN\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: AGS Tunisia Carthago; CDIE; Doc Archives Tunisia\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest TN 2026-W50",
+   "event": "branch-digest",
+   "location": "Tunisia",
+   "branch": "AGS Tunisia Carthago; CDIE; Doc Archives Tunisia",
+   "link": "https://tenders-rho.vercel.app/?country=TN"
+  }
+ },
+ {
+  "id": "BRANCH-DIGEST:US:2026-W50",
+  "created": "2026-12-08",
+  "to": [],
+  "subject": "[Tender Radar] United States: 5 open tender(s), 3 new - week 50",
+  "body": "Tender Radar - weekly summary for United States\n\n5 open tender(s) matching relocation / moving / archiving / digitisation, 3 new this week.\n\n- NEW [15] Packing and Crating Services - Area 3 (BPA) | deadline 2027-01-05\n    Buyer: DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\n    https://sam.gov/workspace/contract/opp/e492725b74de4233bbe6d14c597a3947/view\n- NEW [15] Packing and Crating Services - Area 4 (BPA) | deadline 2027-01-05\n    Buyer: DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\n    https://sam.gov/workspace/contract/opp/7d66e362942849109ba028e5581fe480/view\n- NEW [15] Packing and Crating Services - Area 1 (BPA) | deadline 2027-01-05\n    Buyer: DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\n    https://sam.gov/workspace/contract/opp/0df83a39050f48bca952cb1a9aac0118/view\n- [15] Packing and Crating Services - Area 5 (BPA) | deadline 2026-12-18\n    Buyer: DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\n    https://sam.gov/workspace/contract/opp/f5f8756a65f14305902dcc9e669bd04b/view\n- [15] Packing and Crating Services - Area 2 (BPA) | deadline 2026-12-18\n    Buyer: DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA2835 AFLCMC HANSCOM PZI\n    https://sam.gov/workspace/contract/opp/6c84404a8aa44b1abb8f726d5e9e46ec/view\n\nUpcoming events worth a visit:\n- 2027-08-25 ARCHIVES*RECORDS 2027 (SAA Annual Meeting) (Chicago, United States) https://www2.archivists.org/am2027/expo/advance-prospectus\n- 2027-10-01 PAIMA 43rd Convention (Washington, D.C., United States) https://iamovers.org/events/\n- 2027-10-04 IAM 65th Annual Meeting & Expo (National Harbor, Maryland, United States) https://iammeetings.com/\n\nAll tenders for United States, with a feedback button (Interested / Not relevant / Already known): https://tenders-rho.vercel.app/?country=US\nYour feedback tunes the scoring - 10 seconds per tender is enough.\n\nTEST MODE: this summary goes to Leon only.\nWould be sent to: Memorist USA\n\nAutomatic message from Tender Radar: please check each notice before acting.",
+  "meta": {
+   "name": "Branch digest US 2026-W50",
+   "event": "branch-digest",
+   "location": "United States",
+   "branch": "Memorist USA",
+   "link": "https://tenders-rho.vercel.app/?country=US"
+  }
  }
 ]
