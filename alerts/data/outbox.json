@@ -1443,5 +1443,20 @@
    "branch": "Memorist USA",
    "link": "https://tenders-rho.vercel.app/?country=US"
   }
+ },
+ {
+  "id": "TENDER:ted:853986-2026",
+  "created": "2026-12-09",
+  "to": [],
+  "subject": "[Tender Radar] France: Relocation services – 2026950MAPS064 Marchés de déménagement et de mise en œuvre d’espaces (deadline 2027-01-22)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     France – Relocation services – 2026950MAPS064 Marchés de déménagement et de mise en œuvre d’espaces modulaires dans le cadre des travaux de réhabilitation des bâtiments C (BU) et D (droit) de l’Université de Caen Normandie\nBuyer:     Université de Caen Normandie\nCountry:   France\nDeadline:  2027-01-22\nPublished: 2026-12-09\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/853986-2026\n\nWhy it scored:\n  mobility(12.0): demenagement**T, relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Déménagements Espaces modulaires La présente consultation concerne des marchés de déménagements et de mise en œuvre d’espaces modulaires dans le cadre des travaux de réhabilitation des bâtiments C (BU) et D (droit) de l’université de Caen Normandie.\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:853986-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/853986-2026",
+   "score": 24.0
+  }
  }
 ]
