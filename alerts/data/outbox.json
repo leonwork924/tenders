@@ -1503,5 +1503,35 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/859290-2026",
    "score": 18.5
   }
+ },
+ {
+  "id": "TENDER:ted:862002-2026",
+  "created": "2026-12-10",
+  "to": [],
+  "subject": "[Tender Radar] Netherlands: Archive services – Papieren archiefachterstanden wegwerken en bewerken (deadline 2027-02-05)",
+  "body": "New tender above the alert threshold (score 22.0).\n\nTitle:     Netherlands – Archive services – Papieren archiefachterstanden wegwerken en bewerken\nBuyer:     Gemeente Halderberge\nCountry:   Netherlands\nDeadline:  2027-02-05\nPublished: 2026-12-11\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/862002-2026\n\nWhy it scored:\n  records_management(12.0): archive*T | cpv(+10.0): cpv:92512000\n\nDescription (start of the notice):\n  Het wegwerken van archiefachterstanden. Het verwerken, schonen, selecteren, beschrijven, archiveren en voorbereiden op vernietiging of overbrenging van analoge archiefbescheiden. 1. Losse archiefbescheiden (+/- 30 meter) 2. Dynamisch archief (+/- 10 meter) 3. Archiefblok 1997–2009 (195 meter) 4. Archiefblok 2010–2019 (120 meter) Het wegwerken van archiefachterstanden. Het verwerken, schonen, selecteren, beschrijven, archiveren en voorbereiden op vernietiging of overbrenging van analoge archiefbescheiden. 1. Losse archiefbescheiden (+/- 30 meter) 2. Dynamisch archief (+/- 10 meter) 3. Archiefbl...\n\nBranches in Netherlands (9):\n  - AGS Meyer Curacao\n  - AGS Netherlands\n  - AGS Sint Maarten (NL)\n  - De Gruijter & Co.\n  - Executive Relocations Netherlands\n  - NEDVAN\n  - Noble Mobility BV\n  - Passies Verhuizers\n  - XLPack\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:862002-2026",
+   "event": "tender",
+   "location": "Netherlands",
+   "branch": "AGS Meyer Curacao; AGS Netherlands; AGS Sint Maarten (NL); De Gruijter & Co.; Executive Relocations Netherlands",
+   "link": "https://ted.europa.eu/en/notice/-/detail/862002-2026",
+   "score": 22.0
+  }
+ },
+ {
+  "id": "TENDER:ted:861309-2026",
+  "created": "2026-12-10",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Cargo handling and storage services – Contratar un servicio de manipulación de mercancía d (deadline 2027-01-19)",
+  "body": "New tender above the alert threshold (score 17.5).\n\nTitle:     Spain – Cargo handling and storage services – Contratar un servicio de manipulación de mercancía de almacén en el Almacén Central de Policía Nacional ubicado en Fuenlabrada.\nBuyer:     División Económica y Técnica (Cuerpo Nacional de Policía)\nCountry:   Spain\nDeadline:  2027-01-19\nPublished: 2026-12-11\nValue:     1,054,941 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/861309-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(1.5): cargo handling*T~weak, storage*T~weak | cpv(+4.0): cpv:63100000\n\nDescription (start of the notice):\n  Este servicio comprende las tareas de carga, descarga, almacenamiento, movimiento, consolidación, recogida, etiquetado, transporte, acondicionamiento y recuento de la mercancía manipulada en el Almacén Central de Policía Nacional ubicado en Fuenlabrada. Este servicio comprende las tareas de carga, descarga, almacenamiento, movimiento, consolidación, recogida, etiquetado, transporte, acondicionamiento y recuento de la mercancía manipulada en el Almacén Central de Policía Nacional ubicado en Fuenlabrada.\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:861309-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/861309-2026",
+   "score": 17.5
+  }
  }
 ]
