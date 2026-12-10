@@ -1458,5 +1458,50 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/853986-2026",
    "score": 24.0
   }
+ },
+ {
+  "id": "TENDER:ted:859195-2026",
+  "created": "2026-12-10",
+  "to": [],
+  "subject": "[Tender Radar] France: Relocation services – PRESTATIONS DE DEMENAGEMENT, DE GARDE-MEUBLES ET DE MISE EN REBUT (deadline 2027-01-11)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     France – Relocation services – PRESTATIONS DE DEMENAGEMENT, DE GARDE-MEUBLES ET DE MISE EN REBUT\nBuyer:     EFS ILE-DE-FRANCE\nCountry:   France\nDeadline:  2027-01-11\nPublished: 2026-12-10\nValue:     260,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/859195-2026\n\nWhy it scored:\n  mobility(12.0): demenagement**T, relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  PRESTATIONS DE DEMENAGEMENT, DE GARDE-MEUBLES ET DE MISE EN REBUT PRESTATIONS DE DEMENAGEMENT, DE GARDE-MEUBLES ET DE MISE EN REBUT\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:859195-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/859195-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:860684-2026",
+  "created": "2026-12-10",
+  "to": [],
+  "subject": "[Tender Radar] Germany: Relocation services – Umzugsdienstleistungen RIM Köln (deadline 2027-01-12)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Germany – Relocation services – Umzugsdienstleistungen RIM Köln\nBuyer:     Bundesagentur für Arbeit (BA), vertreten durch den Vorstand, hier vertreten durch die Leitung des Geschäftsbereiches Einkauf im BA-Service-Haus\nCountry:   Germany\nDeadline:  2027-01-12\nPublished: 2026-12-10\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/860684-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Die Umzugsdienstleistungen werden für die dem Regionalen Infrastruktur- management (RIM) Köln zugeordneten Liegenschaften mit einem geschätzten Volumen von 1.630.568,24 € netto zzgl. der gesetzlichen Umsatzsteuer ausgeschrieben. Das geschätzte Volumen stellt einen Erfahrungswert aus den Abrufen aus der Vergangenheit dar. Der Höchstwert des Vertrages beträgt insgesamt 2.328.451,45 € brutto. Eine Abrufverpflichtung seitens der BA besteht nicht. Die Abrechnung erfolgt nach tatsächlichem Aufwand. Die Leistung wird in 2 Losen vergeben. Los 1 - Bergisch Gladbach, Bonn inkl. Zentrale Auslands- und Fa...\n\nBranches in Germany (9):\n  - AGS Berlin\n  - AGS Berlin - Fine Art\n  - AGS Erlangen\n  - AGS Koblenz\n  - AGS Munich\n  - AGS Pietsch Berlin\n  - AGS Pietsch Koblenz\n  - Memorist Germany\n  - Winco\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:860684-2026",
+   "event": "tender",
+   "location": "Germany",
+   "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
+   "link": "https://ted.europa.eu/en/notice/-/detail/860684-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:859290-2026",
+  "created": "2026-12-10",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Cargo handling and storage services – Almacenaje, recepción y distribución de la producció (deadline 2027-01-19)",
+  "body": "New tender above the alert threshold (score 18.5).\n\nTitle:     Spain – Cargo handling and storage services – Almacenaje, recepción y distribución de la producción editorial del Servicio de Publicaciones\nBuyer:     Rectorado de la Universidad de Salamanca\nCountry:   Spain\nDeadline:  2027-01-19\nPublished: 2026-12-10\nValue:     548,515 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/859290-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(1.5): cargo handling*T~weak, storage*T~weak | cpv(+5.0): cpv:63120000\n\nDescription (start of the notice):\n  Procedimiento abierto, pluralidad de criterios, tramitación anticipada y de regulación armonizada. Procedimiento abierto, pluralidad de criterios, tramitación anticipada y de regulación armonizada.\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:859290-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/859290-2026",
+   "score": 18.5
+  }
  }
 ]
