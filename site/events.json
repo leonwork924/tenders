@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "count": 24,
  "events": [
   {
@@ -94,7 +94,7 @@
     "Pelichet Paris",
     "AGS Toulon"
    ],
-   "days_to": 32
+   "days_to": 31
   },
   {
    "name": "Shaping Knowledge Beyond Digital Archiving (Abu Dhabi)",
@@ -121,7 +121,7 @@
     "AGS UAE - Abu Dhabi",
     "AGS UAE - Dubai"
    ],
-   "days_to": 38
+   "days_to": 37
   },
   {
    "name": "Fragomen EMEA HR & Mobility Conference 2027",
@@ -149,7 +149,7 @@
     "Contact 365 Limited t/a Executive Relocations Africa",
     "Contact 365"
    ],
-   "days_to": 48
+   "days_to": 47
   },
   {
    "name": "RA Movers Network Event 2027 (ReloAdvisor)",
@@ -172,7 +172,7 @@
    "note": "6th edition, Swissotel The Bosphorus. Movers, service providers, tech and corporates; speed dating and booths (new in 2027). Ticket EUR 1,099 until 13 Jan 2027, EUR 1,399 after.",
    "checked": "2026-12-02",
    "branches": [],
-   "days_to": 54
+   "days_to": 53
   },
   {
    "name": "LACMA 2027 Convention",
@@ -195,7 +195,7 @@
    "branches": [
     "Phocea Mexico"
    ],
-   "days_to": 65
+   "days_to": 64
   },
   {
    "name": "ASA 2027 Conference (Australian Society of Archivists)",
@@ -216,7 +216,7 @@
    "note": "Venue not yet confirmed.",
    "checked": "2026-12-01",
    "branches": [],
-   "days_to": 80
+   "days_to": 79
   },
   {
    "name": "FIDI Conference 2027",
@@ -238,7 +238,7 @@
    "note": "Main annual gathering of international movers. Registration opened 16 Nov 2026, early-bird until 25 Jan 2027.",
    "checked": "2026-12-01",
    "branches": [],
-   "days_to": 121
+   "days_to": 120
   },
   {
    "name": "EuRA Conference Lyon 2027",
@@ -332,7 +332,7 @@
     "Pelichet Paris",
     "AGS Toulon"
    ],
-   "days_to": 136
+   "days_to": 135
   },
   {
    "name": "Museums + Heritage Show 2027",
@@ -362,7 +362,7 @@
     "Contact 365 Limited t/a Executive Relocations Africa",
     "Contact 365"
    ],
-   "days_to": 152
+   "days_to": 151
   },
   {
    "name": "IRMS Conference 2027",
@@ -391,7 +391,7 @@
     "Contact 365 Limited t/a Executive Relocations Africa",
     "Contact 365"
    ],
-   "days_to": 156
+   "days_to": 155
   },
   {
    "name": "Merath Expo (Middle East Museums & Heritage)",
@@ -413,7 +413,7 @@
    "note": "Rescheduled to June 2027. Visitors include libraries, archives and government bodies; exhibitor sectors include archival conservation and museum logistics.",
    "checked": "2026-12-02",
    "branches": [],
-   "days_to": 172
+   "days_to": 171
   },
   {
    "name": "DES - Digital Enterprise Show 2027",
@@ -438,7 +438,7 @@
     "AGS Barcelona",
     "AGS Madrid"
    ],
-   "days_to": 179
+   "days_to": 178
   },
   {
    "name": "Documation Paris 2027",
@@ -533,7 +533,7 @@
     "Pelichet Paris",
     "AGS Toulon"
    ],
-   "days_to": 180
+   "days_to": 179
   },
   {
    "name": "SASA Annual Conference 2027 (South African Society of Archivists)",
@@ -605,7 +605,7 @@
     "PICKFORDS GEORGE",
     "PICKFORDS EAST LONDON"
    ],
-   "days_to": 207
+   "days_to": 206
   },
   {
    "name": "ARCHIVES*RECORDS 2027 (SAA Annual Meeting)",
@@ -629,7 +629,7 @@
    "branches": [
     "Memorist USA"
    ],
-   "days_to": 257
+   "days_to": 256
   },
   {
    "name": "ARA Conference 2027",
@@ -658,7 +658,7 @@
     "Contact 365 Limited t/a Executive Relocations Africa",
     "Contact 365"
    ],
-   "days_to": 264
+   "days_to": 263
   },
   {
    "name": "Zukunft Personal Europe 2027 (HR expo)",
@@ -690,7 +690,7 @@
     "AGS Berlin",
     "AGS Pietsch Berlin"
    ],
-   "days_to": 277
+   "days_to": 276
   },
   {
    "name": "IMT Hanover (International Mobility & Talent Management Conference)",
@@ -722,7 +722,7 @@
     "AGS Berlin",
     "AGS Pietsch Berlin"
    ],
-   "days_to": 278
+   "days_to": 277
   },
   {
    "name": "PAIMA 43rd Convention",
@@ -745,7 +745,7 @@
    "branches": [
     "Memorist USA"
    ],
-   "days_to": 294
+   "days_to": 293
   },
   {
    "name": "IAM 65th Annual Meeting & Expo",
@@ -770,7 +770,7 @@
    "branches": [
     "Memorist USA"
    ],
-   "days_to": 297
+   "days_to": 296
   },
   {
    "name": "WERC Global 27 (Worldwide ERC / Talent Everywhere)",
@@ -794,7 +794,7 @@
    "branches": [
     "Memorist USA"
    ],
-   "days_to": 305
+   "days_to": 304
   },
   {
    "name": "ICA Biennial Conference 2027",
@@ -817,7 +817,7 @@
    "branches": [
     "AGS Malaysia"
    ],
-   "days_to": 312
+   "days_to": 311
   },
   {
    "name": "ARMA InfoCon 2027",
