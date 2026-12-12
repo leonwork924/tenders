@@ -1458,5 +1458,20 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/861309-2026",
    "score": 17.5
   }
+ },
+ {
+  "id": "TENDER:world_bank:OP00481439",
+  "created": "2026-12-12",
+  "to": [],
+  "subject": "[Tender Radar] Kenya: Government Electronic Document and Records Management System (GEDRMS) and Digitization of  (deadline 2027-01-28)",
+  "body": "New tender above the alert threshold (score 24.3).\n\nTitle:     Government Electronic Document and Records Management System (GEDRMS) and Digitization of Manual Records in Six (6) Lots — Kenya Digital Economy Acceleration Project\nBuyer:     ICT Authority\nCountry:   Kenya\nDeadline:  2027-01-28\nPublished: 2026-12-11\nValue:     not stated\nSource:    world_bank\nLink:      https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481439\n\nWhy it scored:\n  records_management(12.0): records management*T | digitisation(12.0): digitization*T | support(0.3): installation~weak\n\nDescription (start of the notice):\n  Specific Procurement Notice &ndash; Request for Proposals without Prequalification Request for Proposal Information Systems (Design, Supply and Installation) (Without Prequalification) Purchaser : The Information and Communications Technology Authority Project : Kenya Digital Economy Acceleration Project Contract title : Government Electronic Document and Records Management System (GEDRMS) and Digitization of Manual Records in Six (6) Lots Country : Kenya Loan No. / Credit No. / Grant No.: 7289-KE and 7290-KE RFP No : KE-ICTA-573611-NC-RFP Issued on: 15th December 2026 The Government of Kenya ...\n\nBranches in Kenya (2):\n  - AGS Kenya\n  - Emanage Kenya\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender world_bank:OP00481439",
+   "event": "tender",
+   "location": "Kenya",
+   "branch": "AGS Kenya; Emanage Kenya",
+   "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481439",
+   "score": 24.3
+  }
  }
 ]
