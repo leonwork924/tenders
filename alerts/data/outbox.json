@@ -1458,5 +1458,35 @@
    "link": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481439",
    "score": 24.3
   }
+ },
+ {
+  "id": "TENDER:boamp:26-120115",
+  "created": "2026-12-13",
+  "to": [],
+  "subject": "[Tender Radar] France: Le marché public a pour objet des prestations de numérisation, de réexpédition et d’archiv (deadline 2027-01-25)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Le marché public a pour objet des prestations de numérisation, de réexpédition et d’archivage physique de titres d’identité et divers documents.\nBuyer:     AGENCE NATIONALE DES TITRES SECURISES\nCountry:   France\nDeadline:  2027-01-25\nPublished: 2026-12-13\nValue:     not stated\nSource:    boamp\nLink:      https://www.boamp.fr/pages/avis/?q=idweb:26-120115\n\nWhy it scored:\n  records_management(12.0): archivage*T, archivage physique*T | digitisation(12.0): numerisation*T\n\nDescription (start of the notice):\n  Le marché public a pour objet des prestations de numérisation, de réexpédition et d’archivage physique de titres d’identité et divers documents.\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender boamp:26-120115",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://www.boamp.fr/pages/avis/?q=idweb:26-120115",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:uk_find_a_tender:ocds-h6vhtk-051d26",
+  "created": "2026-12-13",
+  "to": [],
+  "subject": "[Tender Radar] United Kingdom: Primary Care Support Services: GP Patient Medical Records (deadline 2027-02-01)",
+  "body": "New tender above the alert threshold (score 16.8).\n\nTitle:     Primary Care Support Services: GP Patient Medical Records\nBuyer:     NHS England\nCountry:   United Kingdom\nDeadline:  2027-02-01\nPublished: 2026-10-22\nValue:     244,700,000 GBP\nSource:    uk_find_a_tender\nLink:      https://atamis-1928.my.salesforce.com/sfc/p/0O000000rwim/a/Pz00000N4nWL/clfQKYiKRG28YXSWOToLnyWFrE4fnQGob6L_Z1aj1DU\n\nWhy it scored:\n  records_management(12.0): medical records*T, records management | digitisation(4.5): digitisation | support(0.3): storage~weak\n\nDescription (start of the notice):\n  The GP Patient Medical Records Service covers the end-to-end management of high-volume GP Patient medical records. The Service supports GP practices and authorised parties that require records for continuity of care, patient registration, operational processing or legally mandated access. The Supplier will be responsible for: Providing secure transportation and exchanging of GP Patient medical records between GP practices, storage facilities and authorised recipients. Receiving registration transactions generated through patient registration activity and authorised manual requests. Creating GP...\n\nBranches in United Kingdom (6):\n  - AGS London\n  - Contact 365\n  - Contact 365 - World Bank\n  - Contact 365 Limited t/a Executive Relocations Africa\n  - Executive Relocations Asia\n  - Executive Relocations Europe\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender uk_find_a_tender:ocds-h6vhtk-051d26",
+   "event": "tender",
+   "location": "United Kingdom",
+   "branch": "AGS London; Contact 365; Contact 365 - World Bank; Contact 365 Limited t/a Executive Relocations Africa; Executive Relocations Asia",
+   "link": "https://atamis-1928.my.salesforce.com/sfc/p/0O000000rwim/a/Pz00000N4nWL/clfQKYiKRG28YXSWOToLnyWFrE4fnQGob6L_Z1aj1DU",
+   "score": 16.8
+  }
  }
 ]
