@@ -1624,5 +1624,20 @@
    "branch": "Memorist USA",
    "link": "https://tenders-rho.vercel.app/?country=US"
   }
+ },
+ {
+  "id": "TENDER:ted:868527-2026",
+  "created": "2026-12-15",
+  "to": [],
+  "subject": "[Tender Radar] Ireland: Scanning services – Request for Tender for the Supply, Delivery, Installation, Commissioni (deadline 2027-01-11)",
+  "body": "New tender above the alert threshold (score 22.7).\n\nTitle:     Ireland – Scanning services – Request for Tender for the Supply, Delivery, Installation, Commissioning, Staffing and Support / Maintenance of MRI Mobile-Relocatable Unit\nBuyer:     Tallaght University Hospital\nCountry:   Ireland\nDeadline:  2027-01-11\nPublished: 2026-12-15\nValue:     832,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/868527-2026\n\nWhy it scored:\n  digitisation(11.2): scanning*T | support(1.4): installation*T~weak | cpv(+10.0): cpv:79999100\n\nDescription (start of the notice):\n  Request for Tender for the Supply, Delivery, Installation, Commissioning, Staffing and Support / Maintenance of MRI Mobile-Relocatable Unit - 2 Lots Lot 1 / Contract 1: Supply, Delivery, Installation, Commissioning, Staffing and Support/Maintenance of a Temporary MRI Mobile-relocatable Unit Lot 2 / Contract 2: Supply, Delivery, Installation, Commissioning, Staffing and Support/Maintenance of a Temporary MRI Mobile-relocatable Unit with Ground Level Access. Note: Only one contract will be awarded. Lot 1 or Lot 2 will be awarded only. Request for Tender for the Supply, Delivery, Installation, Co...\n\nNo branch listed in Ireland: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:868527-2026",
+   "event": "tender",
+   "location": "Ireland",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/868527-2026",
+   "score": 22.7
+  }
  }
 ]
