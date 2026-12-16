@@ -1639,5 +1639,65 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/868527-2026",
    "score": 22.7
   }
+ },
+ {
+  "id": "TENDER:ted:874369-2026",
+  "created": "2026-12-16",
+  "to": [],
+  "subject": "[Tender Radar] Malta: Scanning services – CT3059/2026 - TENDER FOR THE SCANNING AND DIGITISING OF THE PHYSICAL A (deadline 2027-02-08)",
+  "body": "New tender above the alert threshold (score 34.0).\n\nTitle:     Malta – Scanning services – CT3059/2026 - TENDER FOR THE SCANNING AND DIGITISING OF THE PHYSICAL ARCHIVES OF THE LAND TRANSPORT DIRECTORATE\nBuyer:     Department of Contracts\nCountry:   Malta\nDeadline:  2027-02-08\nPublished: 2026-12-16\nValue:     2,632,500 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/874369-2026\n\nWhy it scored:\n  records_management(12.0): archives*T | digitisation(12.0): scanning*T | cpv(+10.0): cpv:79999100\n\nDescription (start of the notice):\n  CT3059/2026 - TENDER FOR THE SCANNING AND DIGITISING OF THE PHYSICAL ARCHIVES OF THE LAND TRANSPORT DIRECTORATE CT3059/2026 - TENDER FOR THE SCANNING AND DIGITISING OF THE PHYSICAL ARCHIVES OF THE LAND TRANSPORT DIRECTORATE\n\nNo branch listed in Malta: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:874369-2026",
+   "event": "tender",
+   "location": "Malta",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/874369-2026",
+   "score": 34.0
+  }
+ },
+ {
+  "id": "TENDER:ted:871145-2026",
+  "created": "2026-12-16",
+  "to": [],
+  "subject": "[Tender Radar] Italy: Relocation services – Servizio di trasloco, facchinaggio e movimentazioni logistiche varie (deadline 2027-01-19)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Italy – Relocation services – Servizio di trasloco, facchinaggio e movimentazioni logistiche varie per il Comune di Brescia per il periodo 01.05.2027 30.04.2030\nBuyer:     SETTORE ACQUISIZIONI DI BENI SERVIZI E LAVORI\nCountry:   Italy\nDeadline:  2027-01-19\nPublished: 2026-12-16\nValue:     5,332,224 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/871145-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T, servizio di trasloco*T, trasloco*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Servizio di trasloco, facchinaggio e movimentazioni logistiche varie per il Comune di Brescia per il periodo 01.05.2027 30.04.2030 Servizio di trasloco, facchinaggio e movimentazioni logistiche varie per il Comune di Brescia per il periodo 01.05.2027 30.04.2030\n\nNo branch listed in Italy: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:871145-2026",
+   "event": "tender",
+   "location": "Italy",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/871145-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:873655-2026",
+  "created": "2026-12-16",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Archive services – Servicio de tratamiento y proceso técnico retrospectivo de aprox 900 me (deadline 2027-01-25)",
+  "body": "New tender above the alert threshold (score 22.0).\n\nTitle:     Spain – Archive services – Servicio de tratamiento y proceso técnico retrospectivo de aprox 900 metros lineales de documentación ingresada extraordinariamente en el Archivo Central del Ministerio de Trabajo y Economía Social.\nBuyer:     Junta de Contratación del Ministerio de Trabajo y Economía Social\nCountry:   Spain\nDeadline:  2027-01-25\nPublished: 2026-12-16\nValue:     420,332 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/873655-2026\n\nWhy it scored:\n  records_management(12.0): archive*T, archivo*T | cpv(+10.0): cpv:92512000\n\nDescription (start of the notice):\n  El objeto del contrato al que se refiere el presente pliego el servicio para la ejecución de los trabajos de tratamiento y proceso técnico retrospectivo de aproximadamente 900 metros lineales de documentación ingresada de forma extraordinaria en el Archivo Central del Ministerio de Trabajo y Economía Social (sede Paseo de la Castellana, 63) por un periodo de 36 meses, desde el 1 de junio de 2027 o desde la formalización del contrato si ésta fuera posterior El objeto del contrato al que se refiere el presente pliego el servicio para la ejecución de los trabajos de tratamiento y proceso técnico ...\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:873655-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/873655-2026",
+   "score": 22.0
+  }
+ },
+ {
+  "id": "TENDER:ted:872737-2026",
+  "created": "2026-12-16",
+  "to": [],
+  "subject": "[Tender Radar] Norway: Cargo handling and storage services – Up and down rigging of project premises as well as t (deadline 2027-01-18)",
+  "body": "New tender above the alert threshold (score 19.2).\n\nTitle:     Norway – Cargo handling and storage services – Up and down rigging of project premises as well as temporary storage and cleaning of IT equipment in the Oslo area.\nBuyer:     Statsbygg\nCountry:   Norway\nDeadline:  2027-01-18\nPublished: 2026-12-16\nValue:     1,500,000 NOK\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/872737-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T, temporary storage*T | support(2.2): cargo handling*T~weak, moving~weak, storage*T~weak | cpv(+5.0): cpv:63120000\n\nDescription (start of the notice):\n  As one of Norway's largest public organisations, Statsbygg operates a complex IT landscape consisting of a large number of final user units, server, network and storage systems. As a result of continual replacement, modernisation and further development of this IT infrastructure, there is a regular need for services connected to secure, traceable and sustainable disposal, moving and storing IT equipment throughout its entire life cycle. As one of Norway's largest public organisations, Statsbygg operates a complex IT landscape consisting of a large number of final user units, server, network an...\n\nNo branch listed in Norway: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:872737-2026",
+   "event": "tender",
+   "location": "Norway",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/872737-2026",
+   "score": 19.2
+  }
  }
 ]
