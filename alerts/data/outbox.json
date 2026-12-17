@@ -1,35 +1,5 @@
 [
  {
-  "id": "TENDER:ted:795685-2026",
-  "created": "2026-11-16",
-  "to": [],
-  "subject": "[Tender Radar] Norway: Relocation services – Consultancy and relocation services for the health authorities in th (deadline 2026-12-15)",
-  "body": "New tender above the alert threshold (score 24.8).\n\nTitle:     Norway – Relocation services – Consultancy and relocation services for the health authorities in the South-East Health Authority.\nBuyer:     SYKEHUSINNKJØP HF\nCountry:   Norway\nDeadline:  2026-12-15\nPublished: 2026-11-16\nValue:     42,000,000 NOK\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/795685-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | support(0.8): moving~weak | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  The aim of the procurement is to ensure assistance with the execution of consultancy and moving in connection with various relocation assignments for the health authorities in the South-East Health Authority. Assistance is wanted with i.a. the following assignments: Mapping, project consultancy services prior to major moving assignments and moving into new buildings/areas, moving processes. The aim of the procurement is to ensure assistance with the execution of consultancy and moving in connection with various relocation assignments for the health authorities in the South-East Health Authorit...\n\nNo branch listed in Norway: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
-  "meta": {
-   "name": "Tender ted:795685-2026",
-   "event": "tender",
-   "location": "Norway",
-   "branch": "",
-   "link": "https://ted.europa.eu/en/notice/-/detail/795685-2026",
-   "score": 24.8
-  }
- },
- {
-  "id": "TENDER:ted:798286-2026",
-  "created": "2026-11-16",
-  "to": [],
-  "subject": "[Tender Radar] Denmark: Relocation services – Offentligt udbud vedr. flytteydelser (deadline 2027-01-12)",
-  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Denmark – Relocation services – Offentligt udbud vedr. flytteydelser\nBuyer:     NEXT Uddannelse København\nCountry:   Denmark\nDeadline:  2027-01-12\nPublished: 2026-11-17\nValue:     4,400,000 DKK\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/798286-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  NEXT Uddannelse København udbyder rammeaftale på flytteydelser. NEXT Uddannelse København er ansvarlig for udbuddets gennemførelse og varetager således den løbende kommunikation med tilbudsgiverne. Rammeaftalen vedrører Ordregivers indkøb af Flytteydelser hos Leverandøren. Flytteydelser omfatter flytning af inventar indenfor eller mellem Ordregivers bygninger samt til Ordregivers forskellige lokationer i Storkøbenhavn. Flytteopgaven omfatter rådgivning, planlægning, vejledning, afhentning af flyttegodset, kørsel samt løs anbringelse af flyttegodset efter Ordregivers anvisning på den nye plads....\n\nNo branch listed in Denmark: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
-  "meta": {
-   "name": "Tender ted:798286-2026",
-   "event": "tender",
-   "location": "Denmark",
-   "branch": "",
-   "link": "https://ted.europa.eu/en/notice/-/detail/798286-2026",
-   "score": 24.0
-  }
- },
- {
   "id": "TENDER:sam_gov:783d49b807eb4424a9dfa8996f116abf",
   "created": "2026-11-17",
   "to": [],
@@ -1698,6 +1668,66 @@
    "branch": "",
    "link": "https://ted.europa.eu/en/notice/-/detail/872737-2026",
    "score": 19.2
+  }
+ },
+ {
+  "id": "TENDER:ted:875896-2026",
+  "created": "2026-12-17",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Relocation services – Servicio de traslado de mobiliario, infraestructuras y otros materia (deadline 2027-01-25)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Spain – Relocation services – Servicio de traslado de mobiliario, infraestructuras y otros materiales y actividades auxiliares para Divertia Gijón S.A.\nBuyer:     Consejo de Administración de Divertia Gijón S.A.\nCountry:   Spain\nDeadline:  2027-01-25\nPublished: 2026-12-17\nValue:     292,687 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/875896-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Servicio de traslado de mobiliario, infraestructuras y otros materiales y actividades auxiliares para Divertia Gijón S.A. Servicio de traslado de mobiliario, infraestructuras y otros materiales y actividades auxiliares para Divertia Gijón S.A.\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:875896-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/875896-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:boamp:26-122113",
+  "created": "2026-12-17",
+  "to": [],
+  "subject": "[Tender Radar] France: Prestations de déménagement, démontage, montage et déplacement de meubles, et de collecte, (deadline 2027-01-18)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Prestations de déménagement, démontage, montage et déplacement de meubles, et de collecte, destruction et recyclage d’archives, pour l’Urssaf Paca\nBuyer:     URSSAF PROVENCE - ALPES - COTE D AZUR\nCountry:   France\nDeadline:  2027-01-18\nPublished: 2026-12-17\nValue:     not stated\nSource:    boamp\nLink:      https://www.boamp.fr/pages/avis/?q=idweb:26-122113\n\nWhy it scored:\n  records_management(12.0): archives*T | mobility(12.0): demenagement**T\n\nDescription (start of the notice):\n  Prestations de déménagement, démontage, montage et déplacement de meubles, et de collecte, destruction et recyclage d’archives, pour l’Urssaf Paca\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender boamp:26-122113",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://www.boamp.fr/pages/avis/?q=idweb:26-122113",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:875705-2026",
+  "created": "2026-12-17",
+  "to": [],
+  "subject": "[Tender Radar] France: Works of art – Conservation préventive, restauration et conditionnement des collections pa (deadline 2032-12-10)",
+  "body": "New tender above the alert threshold (score 21.6).\n\nTitle:     France – Works of art – Conservation préventive, restauration et conditionnement des collections patrimoniales de la Bibliothèque et des Archives de l’Assemblée nationale\nBuyer:     Assemblée nationale\nCountry:   France\nDeadline:  2032-12-10\nPublished: 2026-12-17\nValue:     525,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/875705-2026\n\nWhy it scored:\n  records_management(12.0): archives*T | heritage(2.2): conservation preventive*T~weak | fine_art(2.5): works of art*T~weak | support(4.9): conditionnement*T\n\nDescription (start of the notice):\n  Le présent système d'acquisition dynamique (SAD) a pour objet la réalisation d’opérations de restauration, conditionnement sur mesure et dépoussiérage sur des biens patrimoniaux appartenant aux collections et fonds de la Bibliothèque et des Archives de l’Assemblée nationale. Le présent système d'acquisition dynamique (SAD) a pour objet la réalisation d’opérations de restauration, conditionnement sur mesure et dépoussiérage sur des biens patrimoniaux appartenant aux collections et fonds de la Bibliothèque et des Archives de l’Assemblée nationale. Il comprend 14 catégories : - Cat 01 : Livres re...\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:875705-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/875705-2026",
+   "score": 21.6
+  }
+ },
+ {
+  "id": "TENDER:ted:878311-2026",
+  "created": "2026-12-17",
+  "to": [],
+  "subject": "[Tender Radar] Germany: Scanning services – RV Scan-Dienstleistungen (deadline 2027-01-22)",
+  "body": "New tender above the alert threshold (score 21.2).\n\nTitle:     Germany – Scanning services – RV Scan-Dienstleistungen\nBuyer:     Südwestfalen-IT\nCountry:   Germany\nDeadline:  2027-01-22\nPublished: 2026-12-17\nValue:     630,000 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/878311-2026\n\nWhy it scored:\n  digitisation(11.2): scanning*T | cpv(+10.0): cpv:79999100\n\nDescription (start of the notice):\n  Der Zweckverband Südwestfalen-IT (SIT) beabsichtigt die Vergabe eines neuen Rahmenvertrags zur Digitalisierung von Posteingängen für ihre Mitgliedskommunen insbesondere in den Bereichen Verkehrsordnungswidrigkeiten und Rechnungsverarbeitung. Hiervon umfasst sind u.a. die Bündelung von Posteingangsströmen für bestimmte Leistungsprozesse, die Digitalisierung und Indizierung der Posteingangsdokumente, deren sichere elektronische Bereitstellung sowie die Aufbewahrung der Original-Dokumente. Weitere Spezifikationen der benötigten Dienstleistungen sind der Leistungsbeschreibung zu entnehmen. Der Zwe...\n\nBranches in Germany (9):\n  - AGS Berlin\n  - AGS Berlin - Fine Art\n  - AGS Erlangen\n  - AGS Koblenz\n  - AGS Munich\n  - AGS Pietsch Berlin\n  - AGS Pietsch Koblenz\n  - Memorist Germany\n  - Winco\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:878311-2026",
+   "event": "tender",
+   "location": "Germany",
+   "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
+   "link": "https://ted.europa.eu/en/notice/-/detail/878311-2026",
+   "score": 21.2
   }
  }
 ]
