@@ -1,20 +1,5 @@
 [
  {
-  "id": "TENDER:sam_gov:783d49b807eb4424a9dfa8996f116abf",
-  "created": "2026-11-17",
-  "to": [],
-  "subject": "[Tender Radar] Tunisia: Packing and Crating Services at American Embassy Tunis (deadline 2026-12-28)",
-  "body": "New tender above the alert threshold (score 20.8).\n\nTitle:     Packing and Crating Services at American Embassy Tunis\nBuyer:     STATE, DEPARTMENT OF.STATE, DEPARTMENT OF.US EMBASSY TUNIS\nCountry:   Tunisia\nDeadline:  2026-12-28\nPublished: 2026-11-17\nValue:     not stated\nSource:    sam_gov\nLink:      https://sam.gov/workspace/contract/opp/783d49b807eb4424a9dfa8996f116abf/view\n\nWhy it scored:\n  fine_art(12.0): crating*T | support(0.8): packing*T~weak | buyer(+8.0): buyer:department of state\n\nDescription (start of the notice):\n  NAICS 488991 · Place of performance: TN-11\n\nBranches in Tunisia (3):\n  - AGS Tunisia Carthago\n  - CDIE\n  - Doc Archives Tunisia\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
-  "meta": {
-   "name": "Tender sam_gov:783d49b807eb4424a9dfa8996f116abf",
-   "event": "tender",
-   "location": "Tunisia",
-   "branch": "AGS Tunisia Carthago; CDIE; Doc Archives Tunisia",
-   "link": "https://sam.gov/workspace/contract/opp/783d49b807eb4424a9dfa8996f116abf/view",
-   "score": 20.8
-  }
- },
- {
   "id": "TENDER:ted:802551-2026",
   "created": "2026-11-18",
   "to": [],
@@ -1728,6 +1713,36 @@
    "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
    "link": "https://ted.europa.eu/en/notice/-/detail/878311-2026",
    "score": 21.2
+  }
+ },
+ {
+  "id": "TENDER:ted:883614-2026",
+  "created": "2026-12-18",
+  "to": [],
+  "subject": "[Tender Radar] Malta: Scanning services – CT2423/2026 - FRAMEWORK CONTRACT - TENDER TO PERFORM SCANNING AND CATA (deadline 2027-02-04)",
+  "body": "New tender above the alert threshold (score 36.0).\n\nTitle:     Malta – Scanning services – CT2423/2026 - FRAMEWORK CONTRACT - TENDER TO PERFORM SCANNING AND CATALOGUING AT THE NOTARIAL ARCHIVES, VALLETTA.\nBuyer:     Department of Contracts\nCountry:   Malta\nDeadline:  2027-02-04\nPublished: 2026-12-18\nValue:     993,028 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/883614-2026\n\nWhy it scored:\n  records_management(12.0): archives*T | digitisation(12.0): scanning*T | cpv(+12.0): cpv:79995100\n\nDescription (start of the notice):\n  CT2423/2026 - FRAMEWORK CONTRACT - TENDER TO PERFORM SCANNING AND CATALOGUING AT THE NOTARIAL ARCHIVES, VALLETTA. CT2423/2026 - FRAMEWORK CONTRACT - TENDER TO PERFORM SCANNING AND CATALOGUING AT THE NOTARIAL ARCHIVES, VALLETTA.\n\nNo branch listed in Malta: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:883614-2026",
+   "event": "tender",
+   "location": "Malta",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/883614-2026",
+   "score": 36.0
+  }
+ },
+ {
+  "id": "TENDER:ted:880523-2026",
+  "created": "2026-12-18",
+  "to": [],
+  "subject": "[Tender Radar] Italy: Document management services – GARA N. 74/2026: gara europea a procedura aperta per l’appa (deadline 2027-01-18)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Italy – Document management services – GARA N. 74/2026: gara europea a procedura aperta per l’appalto del Servizio di Digitalizzazione degli archivi delle pratiche edilizie del Comune di Venezia\nBuyer:     Comune di Venezia\nCountry:   Italy\nDeadline:  2027-01-18\nPublished: 2026-12-18\nValue:     1,475,410 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/880523-2026\n\nWhy it scored:\n  records_management(12.0): archivi*T, document management*T | digitisation(12.0): digitalizzazione*T\n\nDescription (start of the notice):\n  gara europea a procedura aperta per l’appalto del Servizio di Digitalizzazione degli archivi delle pratiche edilizie del Comune di Venezia gara europea a procedura aperta per l’appalto del Servizio di Digitalizzazione degli archivi delle pratiche edilizie del Comune di Venezia\n\nNo branch listed in Italy: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:880523-2026",
+   "event": "tender",
+   "location": "Italy",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/880523-2026",
+   "score": 24.0
   }
  }
 ]
