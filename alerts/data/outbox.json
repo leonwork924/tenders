@@ -1,20 +1,5 @@
 [
  {
-  "id": "TENDER:ted:807404-2026",
-  "created": "2026-11-20",
-  "to": [],
-  "subject": "[Tender Radar] Spain: Relocation services – Servicio de traslado de vehículos mediante grúa (deadline 2026-12-28)",
-  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Spain – Relocation services – Servicio de traslado de vehículos mediante grúa\nBuyer:     Gobierno Vasco - Seguridad\nCountry:   Spain\nDeadline:  2026-12-28\nPublished: 2026-11-20\nValue:     413,233 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/807404-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T, traslado*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Servicio de traslado de vehículos mediante grúa Servicio de traslado de vehículos mediante grúa Servicio de traslado de vehículos mediante grúa Servicio de traslado de vehículos mediante grúa\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
-  "meta": {
-   "name": "Tender ted:807404-2026",
-   "event": "tender",
-   "location": "Spain",
-   "branch": "AGS Barcelona; AGS Madrid",
-   "link": "https://ted.europa.eu/en/notice/-/detail/807404-2026",
-   "score": 24.0
-  }
- },
- {
   "id": "TENDER:ted:812540-2026",
   "created": "2026-11-23",
   "to": [],
@@ -1653,6 +1638,66 @@
    "branch": "",
    "link": "https://ted.europa.eu/en/notice/-/detail/880523-2026",
    "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:886837-2026",
+  "created": "2026-12-21",
+  "to": [],
+  "subject": "[Tender Radar] Germany: Relocation services – Umzüge Büro- und Seminarräume EF50 (deadline 2027-01-19)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Germany – Relocation services – Umzüge Büro- und Seminarräume EF50\nBuyer:     Technische Universität Dortmund\nCountry:   Germany\nDeadline:  2027-01-19\nPublished: 2026-12-21\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/886837-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Gegenstand der Ausschreibung sind Umzugsleistungen für loses Mobiliar, für IT-Geräte, für sonstiges Zubehör sowie für Schrank-, Regalinhalte von dem Ausgangsort zu den Zielorten. Dazu gehören die fachgerechte Demontage, Remontage und Ausrichtung von Mobiliar, die Transportvor- und Transportnachbereitung sowie der Transport und bei Bedarf die fachgerechte Entsorgung von Mobiliar. Der AN hat sämtliche zur leistungs- und termingerechten Durchführung der Umzugsarbeiten erforderlichen Fahrzeuge, Transportmittel (insbesondere den Einsatz von Hebebühnen und Außenaufzügen), Rampen, Werkzeuge, Umzugska...\n\nBranches in Germany (9):\n  - AGS Berlin\n  - AGS Berlin - Fine Art\n  - AGS Erlangen\n  - AGS Koblenz\n  - AGS Munich\n  - AGS Pietsch Berlin\n  - AGS Pietsch Koblenz\n  - Memorist Germany\n  - Winco\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:886837-2026",
+   "event": "tender",
+   "location": "Germany",
+   "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
+   "link": "https://ted.europa.eu/en/notice/-/detail/886837-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:889728-2026",
+  "created": "2026-12-21",
+  "to": [],
+  "subject": "[Tender Radar] Germany: Relocation services – Rahmenvertrag Durchführung von Transporten und Umzügen (deadline 2027-02-17)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Germany – Relocation services – Rahmenvertrag Durchführung von Transporten und Umzügen\nBuyer:     Landratsamt Rems-Murr-Kreis\nCountry:   Germany\nDeadline:  2027-02-17\nPublished: 2026-12-21\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/889728-2026\n\nWhy it scored:\n  mobility(12.0): relocation*T | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  Durchführung von Transporten und Umzügen Rahmenvertrag Durchführung von Transporten und Umzügen\n\nBranches in Germany (9):\n  - AGS Berlin\n  - AGS Berlin - Fine Art\n  - AGS Erlangen\n  - AGS Koblenz\n  - AGS Munich\n  - AGS Pietsch Berlin\n  - AGS Pietsch Koblenz\n  - Memorist Germany\n  - Winco\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:889728-2026",
+   "event": "tender",
+   "location": "Germany",
+   "branch": "AGS Berlin; AGS Berlin - Fine Art; AGS Erlangen; AGS Koblenz; AGS Munich",
+   "link": "https://ted.europa.eu/en/notice/-/detail/889728-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:885683-2026",
+  "created": "2026-12-21",
+  "to": [],
+  "subject": "[Tender Radar] Italy: Cargo handling and storage services – Procedura aperta sopra soglia comunitaria, ai sensi  (deadline 2027-01-29)",
+  "body": "New tender above the alert threshold (score 17.5).\n\nTitle:     Italy – Cargo handling and storage services – Procedura aperta sopra soglia comunitaria, ai sensi dell'art. 71 del D.lgs. n. 36/2023, articolata in un unico lotto, avente ad oggetto la messa a disposizione di un magazzino destinato alla conservazione a lungo termine, in condizioni di microclima controllato, di supporti su pellicola cinematografica, con servizi accessori.\nBuyer:     RAI - Radiotelevisione Italiana S.p.A. - A/LOV/SDL\nCountry:   Italy\nDeadline:  2027-01-29\nPublished: 2026-12-21\nValue:     407,800 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/885683-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(1.5): cargo handling*T~weak, storage*T~weak | cpv(+4.0): cpv:63100000\n\nDescription (start of the notice):\n  L’aggiudicatario è tenuto a garantire l’applicazione del contratto collettivo nazionale e territoriale (o dei contratti collettivi nazionali e territoriali di settore) di cui al paragrafo “OGGETTO E VALORE DELL’APPALTO” del Disciplinare di gara, oppure di un altro contratto che garantisca le stesse tutele economiche e normative per i propri lavoratori e per quelli in subappalto. Ferma restando la necessaria armonizzazione con la propria organizzazione e con le esigenze tecnico-organizzative e di manodopera previste nel nuovo contratto, l’aggiudicatario del contratto è tenuto a garantire la sta...\n\nNo branch listed in Italy: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:885683-2026",
+   "event": "tender",
+   "location": "Italy",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/885683-2026",
+   "score": 17.5
+  }
+ },
+ {
+  "id": "TENDER:ted:885928-2026",
+  "created": "2026-12-21",
+  "to": [],
+  "subject": "[Tender Radar] Italy: Cargo handling and storage services – Procedura aperta per l’affidamento di un partenariat (deadline 2027-01-28)",
+  "body": "New tender above the alert threshold (score 17.5).\n\nTitle:     Italy – Cargo handling and storage services – Procedura aperta per l’affidamento di un partenariato pubblico-privato avente ad oggetto un servizio integrato di logistica e sterilizzazione\nBuyer:     IRCCS GASLINI\nCountry:   Italy\nDeadline:  2027-01-28\nPublished: 2026-12-21\nValue:     96,168,502 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/885928-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(1.5): cargo handling*T~weak, storage*T~weak | cpv(+4.0): cpv:63100000\n\nDescription (start of the notice):\n  Procedura aperta per l’affidamento di un partenariato pubblico-privato avente ad oggetto un servizio integrato di logistica e sterilizzazione Procedura aperta per l’affidamento di un partenariato pubblico-privato avente ad oggetto un servizio integrato di logistica e sterilizzazione\n\nNo branch listed in Italy: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:885928-2026",
+   "event": "tender",
+   "location": "Italy",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/885928-2026",
+   "score": 17.5
   }
  }
 ]
