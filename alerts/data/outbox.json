@@ -1699,5 +1699,35 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/885928-2026",
    "score": 17.5
   }
+ },
+ {
+  "id": "TENDER:ted:891297-2026",
+  "created": "2026-12-22",
+  "to": [],
+  "subject": "[Tender Radar] Italy: Cargo handling and storage services – SERVIZI LOGISTICI VARI A SUPPORTO DELL'ATTIVITA' DEL (deadline 2027-02-01)",
+  "body": "New tender above the alert threshold (score 25.5).\n\nTitle:     Italy – Cargo handling and storage services – SERVIZI LOGISTICI VARI A SUPPORTO DELL'ATTIVITA' DELL'ASL BI\nBuyer:     ASL BI\nCountry:   Italy\nDeadline:  2027-02-01\nPublished: 2026-12-22\nValue:     1,159,143 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/891297-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(1.5): cargo handling*T~weak, storage*T~weak | cpv(+12.0): cpv:98392000\n\nDescription (start of the notice):\n  SERVIZIO DI FACCHINAGGIO E TRASPORTI SERVIZI DI SUPPORTO LOGISTICO AL BLOCCO OPERATORIO E ALLA FARMACIA OSPEDALIERA SERVIZI LOGISTICI VARI A SUPPORTO DELL'ATTIVITA' DELL'ASL BI\n\nNo branch listed in Italy: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:891297-2026",
+   "event": "tender",
+   "location": "Italy",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/891297-2026",
+   "score": 25.5
+  }
+ },
+ {
+  "id": "TENDER:ted:894302-2026",
+  "created": "2026-12-22",
+  "to": [],
+  "subject": "[Tender Radar] France: Photographic and ancillary services – PRESTATIONS DE NUMÉRISATION DE FONDS PHOTOGRAPHIQUES (deadline 2027-01-29)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     France – Photographic and ancillary services – PRESTATIONS DE NUMÉRISATION DE FONDS PHOTOGRAPHIQUES POUR L'INA\nBuyer:     Institut National Audiovisuel - INA\nCountry:   France\nDeadline:  2027-01-29\nPublished: 2026-12-22\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/894302-2026\n\nWhy it scored:\n  records_management(12.0): archives, fonds d'archives | digitisation(12.0): numerisation*T\n\nDescription (start of the notice):\n  Le marché a pour objet la réalisation de prestations de numérisation de fonds d'archives photographiques et prestations associées pour l'INA. Le marché a pour objet la réalisation de prestations de numérisation de fonds d'archives photographiques et prestations associées pour l'INA. Le marché est conclu sous la forme d'un accord-cadre qui fixe toutes les stipulations contractuelles, dont les prestations sont réglées à prix unitaires sur la base du bordereau des prix unitaires (BP), et exécuté au fur et à mesure de l'émission de bons de commande dans les conditions fixées aux articles R.2162-13...\n\nBranches in France (71):\n  - AGS Alsace\n  - AGS Bordeaux\n  - AGS Brest\n  - AGS Le Mans\n  - AGS Lille\n  - AGS Lorraine - Luxembourg\n  - AGS Marseille\n  - AGS Montpellier\n  - AGS Nantes\n  - AGS Nice\n  - AGS Paris\n  - AGS Poitou-Charentes - Poitiers\n  ... and 59 more\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:894302-2026",
+   "event": "tender",
+   "location": "France",
+   "branch": "AGS Alsace; AGS Bordeaux; AGS Brest; AGS Le Mans; AGS Lille",
+   "link": "https://ted.europa.eu/en/notice/-/detail/894302-2026",
+   "score": 24.0
+  }
  }
 ]
