@@ -1729,5 +1729,50 @@
    "link": "https://ted.europa.eu/en/notice/-/detail/894302-2026",
    "score": 24.0
   }
+ },
+ {
+  "id": "TENDER:ted:899444-2026",
+  "created": "2026-12-23",
+  "to": [],
+  "subject": "[Tender Radar] Spain: Content or data standardization and classification services – Servicios técnicos para la o (deadline 2027-01-25)",
+  "body": "New tender above the alert threshold (score 24.0).\n\nTitle:     Spain – Content or data standardization and classification services – Servicios técnicos para la organización, descripción, digitalización de los fondos documentales vinculados a la actividad minera en las cuencas de León y Palencia, así como su integración en el sistema integral electrónico de gestión de archivos de la Junta de Castilla y León (SIEGA). Programa del Fondo de Transición Justa de España 2021-2027 UE.\nBuyer:     Consejería de Cultura, Turismo y Deporte de la Junta de Castilla y León\nCountry:   Spain\nDeadline:  2027-01-25\nPublished: 2026-12-23\nValue:     1,149,480 EUR\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/899444-2026\n\nWhy it scored:\n  records_management(12.0): archivos*T, gestion de archivos*T | digitisation(12.0): digitalizacion*T\n\nDescription (start of the notice):\n  En cumplimiento de los principios de necesidad, idoneidad y eficiencia establecidos en el artículo 28 de la LCSP la naturaleza y extensión de las necesidades que pretenden cubrirse mediante la celebración del presente contrato, se encuadran dentro del ámbito de las funciones y competencias atribuidas a este Centro Directivo determinándose con precisión la idoneidad del objeto y contenido del contrato en el Pliego de Prescripciones Técnicas. Este contrato tiene por objeto la ejecución de diversas actuaciones en un entorno de digitalización virtual de archivos mineros de las provincias de León y...\n\nBranches in Spain (2):\n  - AGS Barcelona\n  - AGS Madrid\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:899444-2026",
+   "event": "tender",
+   "location": "Spain",
+   "branch": "AGS Barcelona; AGS Madrid",
+   "link": "https://ted.europa.eu/en/notice/-/detail/899444-2026",
+   "score": 24.0
+  }
+ },
+ {
+  "id": "TENDER:ted:895601-2026",
+  "created": "2026-12-23",
+  "to": [],
+  "subject": "[Tender Radar] Norway: Filing services – Archival adviser (deadline 2027-01-22)",
+  "body": "New tender above the alert threshold (score 18.0).\n\nTitle:     Norway – Filing services – Archival adviser\nBuyer:     Lånekassen\nCountry:   Norway\nDeadline:  2027-01-22\nPublished: 2026-12-23\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/895601-2026\n\nWhy it scored:\n  records_management(12.0): archival*T, archive | digitisation(5.6): digitisation | support(0.4): storage~weak\n\nDescription (start of the notice):\n  The procurement concerns the hiring of an archival adviser for a limited period. The tasks will include, among other things, preparing a new documentation and information plan, including the necessary mapping and documentation. Mapping and preparing a plan for handling the paper archive (remote archive), and assistance with carrying out prioritised measures. Preparing archival requirements and assisting in any procurement of digitisation services. Assistance with archival assessments and measures related to the structuring, storage and life cycle management of documentation. The procurement co...\n\nNo branch listed in Norway: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:895601-2026",
+   "event": "tender",
+   "location": "Norway",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/895601-2026",
+   "score": 18.0
+  }
+ },
+ {
+  "id": "TENDER:ted:894475-2026",
+  "created": "2026-12-23",
+  "to": [],
+  "subject": "[Tender Radar] Czechia: Cargo handling and storage services – 24-040 Instantní bramborová kaše – rezervace (deadline 2027-02-19)",
+  "body": "New tender above the alert threshold (score 17.5).\n\nTitle:     Czechia – Cargo handling and storage services – 24-040 Instantní bramborová kaše – rezervace\nBuyer:     Správa státních hmotných rezerv\nCountry:   Czechia\nDeadline:  2027-02-19\nPublished: 2026-12-23\nValue:     8,504,000 CZK\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/894475-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(1.5): cargo handling*T~weak, storage*T~weak | cpv(+4.0): cpv:63100000\n\nDescription (start of the notice):\n  Předmětem této části veřejné zakázky je zajištění státních hmotných rezerv formou rezervace 30 tun instantní bramborové kaše (v balení minimálně 80 g, maximálně 25 000 g) (dále také jen „kaše“ nebo „HR kaše“) s podmínkou možného budoucího odkoupení celého rezervovaného objemu kaše nebo jeho části. HR kaše bude v souladu se zákonem č. 97/1993 Sb., o působnosti Správy státních hmotných rezerv, ve znění pozdějších předpisů, považována za majetek České republiky s příslušností hospodařit pro zadavatele. Předmětem této části veřejné zakázky je zajištění státních hmotných rezerv formou rezervace 30 ...\n\nBranches in Czechia (1):\n  - AGS Prague\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:894475-2026",
+   "event": "tender",
+   "location": "Czechia",
+   "branch": "AGS Prague",
+   "link": "https://ted.europa.eu/en/notice/-/detail/894475-2026",
+   "score": 17.5
+  }
  }
 ]
