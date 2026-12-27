@@ -1,23 +1,11 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-27",
   "regions": {
     "Europe": [
       {
         "country": "Albania",
         "url": "https://punetejashtme.gov.al/",
         "diplomats": [
-          {
-            "name": "Eglantina Gjermeni",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2022-03-15",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Shkurti, Thanas",
             "title": "Ambassador",
@@ -193,30 +181,6 @@
         "url": "https://www.bmeia.gv.at/en/reports/diplomatic-list",
         "diplomats": [
           {
-            "name": "Gabriela Sellner",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2026-10-15",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Florian Raunig",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2018-12-10",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Waldheim, Kurt, 1918-2007",
             "title": "Ambassador|UNGA General Debate Speaker",
             "role": "org_delegate",
@@ -390,18 +354,6 @@
         "country": "Belgium",
         "url": "https://diplomatie.belgium.be/fr/protocole/coordonnees-du-corps-diplomatique-et-consulaire",
         "diplomats": [
-          {
-            "name": "Thomas Lambert",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2024-08-21",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Verbeke, Johan C.",
             "title": "Ambassador|Security Council Representative|Security Council President (June 2007)",
@@ -613,42 +565,6 @@
         "url": "https://mvp.gov.ba/",
         "diplomats": [
           {
-            "name": "Danka Savić",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2023-10-06",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Siniša Bencu",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2019-05-09",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Jugoslav Jovicic",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2018-10-16",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Zivalj, Husein",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -774,30 +690,6 @@
         "country": "Bulgaria",
         "url": "https://www.mfa.bg/",
         "diplomats": [
-          {
-            "name": "Ivan Gospodinov",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2025-11-03",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Emilia Kraleva",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2019-09-13",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Yankov, Alexander",
             "title": "Ambassador",
@@ -10765,42 +10657,6 @@
         "url": "https://www.diplomatie.gouv.fr/",
         "diplomats": [
           {
-            "name": "Fatène Benhabylès-Foeth",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2023-09-01",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Christine Fages",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2019-09-09",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Wang Yi",
-            "title": " entretenu aujourd’hui avec M.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.diplomatie.gouv.fr/",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Seydoux, Roger",
             "title": "Ambassador|Security Council Representative|Security Council President (Aug. 1967)|Security Council President (Jan. 1966)|Security Council President (Feb. 1965)|Security Council President (May 1964)|Security Council President (May 1963)",
             "role": "org_delegate",
@@ -10929,18 +10785,6 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Jean-Noël Barrot",
-            "title": "M.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.diplomatie.gouv.fr/",
             "email": null,
             "phone": null
           },
@@ -11107,30 +10951,6 @@
         "url": "https://www.auswaertiges-amt.de/",
         "diplomats": [
           {
-            "name": "Sabine Stöhr",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2026-07-06",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Susanne Schütz",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2023-07-28",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Wittig, Peter",
             "title": "Ambassador|Security Council Representative|Security Council President (Sept. 2012)|Security Council President (July 2011)",
             "role": "org_delegate",
@@ -11256,18 +11076,6 @@
         "country": "Hungary",
         "url": "https://mfa.gov.hu/",
         "diplomats": [
-          {
-            "name": "Ferenc Dancs",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2023-07-28",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Szarka, Károly",
             "title": "Ambassador|ECOSOC President (1972)",
@@ -11460,18 +11268,6 @@
         "url": "https://www.gov.me/en/mfa",
         "diplomats": [
           {
-            "name": "Mr. Djordje Radulovic",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2024-08-29",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Scépanovic, Milorad",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -11549,18 +11345,6 @@
         "country": "North Macedonia",
         "url": "https://mfa.gov.mk/",
         "diplomats": [
-          {
-            "name": "Pajo Avirovikj",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2024-01-24",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Danailov Frčkoski, Ljubomir",
             "title": "Ambassador",
@@ -11825,30 +11609,6 @@
         "country": "Poland",
         "url": "https://www.gov.pl/web/diplomacy",
         "diplomats": [
-          {
-            "name": "Marek Szczygiel",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2025-05-20",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Adam Hałaciński",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2020-01-23",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Wyzner, Eugeniusz",
             "title": "Ambassador|Security Council Representative",
@@ -12132,18 +11892,6 @@
         "url": "https://www.portaldiplomatico.mne.gov.pt/",
         "diplomats": [
           {
-            "name": "Pedro Nuno Bártolo",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2023-01-17",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Zacarias, Ana Paula",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -12389,18 +12137,6 @@
         "country": "Romania",
         "url": "https://www.mae.ro/",
         "diplomats": [
-          {
-            "name": "Stelian Stoian",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2022-02-09",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Tanasie, Petre",
             "title": "Ambassador|Security Council Representative",
@@ -28487,18 +28223,6 @@
         "url": "https://www.mzv.sk/",
         "diplomats": [
           {
-            "name": "Peter Burian",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2023-07-07",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Tomka, Péter",
             "title": "Ambassador|ICJ President (2012-2015)|ICJ Judge",
             "role": "org_delegate",
@@ -28703,30 +28427,6 @@
         "url": "https://www.exteriores.gob.es/",
         "diplomats": [
           {
-            "name": "Cristóbal Ramón Valdés",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2021-10-04",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Luis Manuel Cuesta Civis",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2019-04-04",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Yánez-Barnuevo, Juan Antonio",
             "title": "Ambassador|Security Council Representative|Security Council President (Sept. 2004)|Security Council President (Sept. 1994)|Security Council President (June 1993)",
             "role": "org_delegate",
@@ -28925,18 +28625,6 @@
         "url": "https://www.dfae.admin.ch/",
         "diplomats": [
           {
-            "name": "Raphael Nägeli",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2022-06-09",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Staehelin, Jeno",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -29002,30 +28690,6 @@
         "country": "Ukraine",
         "url": "https://mfa.gov.ua/",
         "diplomats": [
-          {
-            "name": "Yurii Vitrenko",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2025-02-03",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
-            "name": "Yevhenii Tsymbaliuk",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2019-07-03",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Yel'chenko, Volodymyr",
             "title": "Ambassador|Security Council Representative|Security Council President (Feb. 2017)",
@@ -31113,18 +30777,6 @@
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
             "email": null,
             "phone": null
-          },
-          {
-            "name": "Abdoulkader Abdourahman Abdoulkader",
-            "title": " ses lettres de provision à M.",
-            "role": "other",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://diplomatie.gouv.dj/",
-            "email": null,
-            "phone": null
           }
         ]
       },
@@ -31943,6 +31595,18 @@
             "phone": null
           },
           {
+            "name": "Recent Posts",
+            "title": "t sur les projets dans les secteurs de l’eau et de l’énergie",
+            "role": "ambassador",
+            "represented_country": "France",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://diplomatie.gouv.ga/annuaire-et-situation-geographique-du-corps-diplomatique-au-gabon/",
+            "email": null,
+            "phone": null
+          },
+          {
             "name": "Raymond Udoffe BROWN",
             "title": "S.E.M.",
             "role": "other",
@@ -32351,6 +32015,18 @@
             "phone": null
           },
           {
+            "name": "Brice Clotaire OLIGUI NGUEMA",
+            "title": "at, Chef du Gouvernement, S.E.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://diplomatie.gouv.ga/annuaire-et-situation-geographique-du-corps-diplomatique-au-gabon/",
+            "email": null,
+            "phone": null
+          },
+          {
             "name": "Biyogho, Jacques",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -32561,6 +32237,18 @@
             "phone": null
           },
           {
+            "name": "Thomas Pechacek",
+            "title": "Honorary Consul: Dr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "pechacek@gambia-consulate.de",
+            "phone": "+49 1732342456"
+          },
+          {
             "name": "Tangara, Mamadou",
             "title": "Ambassador|UNGA General Debate Speaker",
             "role": "org_delegate",
@@ -32571,6 +32259,18 @@
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
             "email": null,
             "phone": null
+          },
+          {
+            "name": "Sekou Jawara",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": null,
+            "phone": "+242066681400"
           },
           {
             "name": "Sallah, Ousman Ahmadou",
@@ -32585,6 +32285,78 @@
             "phone": null
           },
           {
+            "name": "Renata Norwak",
+            "title": "Honorary Consul: Mrs.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "consulate@gambia.pl",
+            "phone": "+48223929318"
+          },
+          {
+            "name": "Raja Aghzadi",
+            "title": "Honorary Consul: Dr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "aghdazadir@gmail.com",
+            "phone": "+212 661 14 7970"
+          },
+          {
+            "name": "Prof. Francesco Cristina Santamaria",
+            "title": "Honorary Consul: Dr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "gambiadiplomat@hotmail.it",
+            "phone": "+39 0254 116012"
+          },
+          {
+            "name": "Peter De Roo",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "consulate.gambia@peterderoo.be",
+            "phone": null
+          },
+          {
+            "name": "Opposite Yemen Embassy",
+            "title": " Al Safarat Street, Amhaz Building, Ground Floor, Bir Hassan",
+            "role": "consul",
+            "represented_country": "Gambia",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": null,
+            "phone": "+532 253 27 27"
+          },
+          {
+            "name": "Mustapha Tunkara",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": null,
+            "phone": "+243999970055"
+          },
+          {
             "name": "Momodou Sallah, Abdoulie",
             "title": "Ambassador|Security Council Representative|Security Council President (Mar. 1998)",
             "role": "org_delegate",
@@ -32597,6 +32369,18 @@
             "phone": null
           },
           {
+            "name": "Modibo Diarra",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "modibo.diarrah@yahoo.com",
+            "phone": "+223 66 73 30 97"
+          },
+          {
             "name": "Mbye, Lamin Abdou",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -32607,6 +32391,42 @@
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
             "email": null,
             "phone": null
+          },
+          {
+            "name": "Mamou Doukoure",
+            "title": "Honorary Consul: Mrs.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "socotradburkina@gmail.com",
+            "phone": "+22670204755"
+          },
+          {
+            "name": "Kabuneh Sakoli Kanteh",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "sakolikauneh@yahoo.com",
+            "phone": "+34 972 299 515"
+          },
+          {
+            "name": "Juan Antonio",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "consulado.gambia@arrakis.es",
+            "phone": "+34 93 265 37 96"
           },
           {
             "name": "Jallow, Tamsir",
@@ -32633,6 +32453,18 @@
             "phone": null
           },
           {
+            "name": "Jaime Ensenat Benlliure",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "info@consuladogambiamadrid.es",
+            "phone": "+34 91 420 35 17"
+          },
+          {
             "name": "Jagne, Baboucarr-Blaise",
             "title": "Ambassador|Security Council Representative|Security Council President (June 1999)|UNGA General Debate Speaker",
             "role": "org_delegate",
@@ -32645,6 +32477,42 @@
             "phone": null
           },
           {
+            "name": "International Organisations",
+            "title": "Honorary Consuls in The Gambia",
+            "role": "consul",
+            "represented_country": "Gambia",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/foreign-missions-in-the-gambia/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "International Organisations",
+            "title": "Honorary Consuls in The Gambia",
+            "role": "consul",
+            "represented_country": "Gambia",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Hajjie Jawara",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": null,
+            "phone": "+244923504040"
+          },
+          {
             "name": "Grey-Johnson, Crispin",
             "title": "Security Council Representative|Ambassador",
             "role": "org_delegate",
@@ -32653,6 +32521,42 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "George Bouche",
+            "title": "Honorary Consul: Dr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "info@honorary-consulate.de",
+            "phone": "+49 711 460 581 00"
+          },
+          {
+            "name": "Gambian Honorary Consuls Abroad",
+            "title": "Honorary Consuls in The Gambia",
+            "role": "consul",
+            "represented_country": "Gambia",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/foreign-missions-in-the-gambia/",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Gambian Honorary Consuls Abroad",
+            "title": "Honorary Consuls in The Gambia",
+            "role": "consul",
+            "represented_country": "Gambia",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
             "email": null,
             "phone": null
           },
@@ -32679,6 +32583,54 @@
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
             "email": null,
             "phone": null
+          },
+          {
+            "name": "Bintou Kujabi Jallow",
+            "title": "Honorary Consul: Mrs.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "bintoukujabi27@yahoo.com",
+            "phone": null
+          },
+          {
+            "name": "Bert Plusquin",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "info@cggambia.com",
+            "phone": "+31 20 672 25 15"
+          },
+          {
+            "name": "Athanasios Liagkos",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "gambiacon.gr@gmail.com",
+            "phone": "+30 210 4293 420"
+          },
+          {
+            "name": "Ahmedna Mohamed Abdellahi Ghaillani",
+            "title": "Honorary Consul: Mr.",
+            "role": "consul",
+            "represented_country": null,
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://mofa.gov.gm/gambian-honorary-consuls-abroad/",
+            "email": "consulhonoraire.gambie@yahoo.com",
+            "phone": "+222 36368910"
           }
         ]
       },
@@ -40043,6 +39995,18 @@
         "url": "https://www.mofa.go.ug/",
         "diplomats": [
           {
+            "name": "Adonia Ayebare",
+            "title": " of Foreign Affairs, Hon. Amb.",
+            "role": "other",
+            "represented_country": null,
+            "start_date": "2026-12-03",
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.go.ug/article/hon-minister-foreign-affairs-engages-honorary-consuls-advance-bilateral-and-economic",
+            "email": null,
+            "phone": null
+          },
+          {
             "name": "Wapenyi, Elidad Kanyanya",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -40051,6 +40015,18 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Tamouh Moustafa",
+            "title": "3. Dr.",
+            "role": "consul",
+            "represented_country": "Romania",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.go.ug/article/hon-minister-foreign-affairs-engages-honorary-consuls-advance-bilateral-and-economic",
             "email": null,
             "phone": null
           },
@@ -40183,6 +40159,30 @@
             "end_date": null,
             "data_source": "org_official",
             "source_url": "https://digitallibrary.un.org/record/4091498/files/2026_01_06_ambassadors.csv",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Gollapalli Naga Mohana Rao",
+            "title": "1. Mr.",
+            "role": "consul",
+            "represented_country": "Romania",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.go.ug/article/hon-minister-foreign-affairs-engages-honorary-consuls-advance-bilateral-and-economic",
+            "email": null,
+            "phone": null
+          },
+          {
+            "name": "Godwin Murungi",
+            "title": "2. Mr.",
+            "role": "consul",
+            "represented_country": "Colombia",
+            "start_date": null,
+            "end_date": null,
+            "data_source": "web_scrape",
+            "source_url": "https://www.mofa.go.ug/article/hon-minister-foreign-affairs-engages-honorary-consuls-advance-bilateral-and-economic",
             "email": null,
             "phone": null
           },
@@ -66048,18 +66048,6 @@
         "url": "https://www.international.gc.ca/protocol-protocole/reps.aspx?lang=eng",
         "diplomats": [
           {
-            "name": "Véronique Pepin-Hallé",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2024-08-27",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
-          {
             "name": "Tremblay, Paul",
             "title": "Ambassador",
             "role": "org_delegate",
@@ -66401,18 +66389,6 @@
         "country": "Latvia",
         "url": "https://www.mfa.gov.lv/en/diplomatic-missions-latvia",
         "diplomats": [
-          {
-            "name": "Raimonds Oškalns",
-            "title": "Ambassador and Permanent Representative to the OSCE",
-            "role": "org_delegate",
-            "represented_country": null,
-            "start_date": "2024-08-21",
-            "end_date": null,
-            "data_source": "org_official",
-            "source_url": "https://www.osce.org/node/108218",
-            "email": null,
-            "phone": null
-          },
           {
             "name": "Silkalna, Solveiga",
             "title": "Ambassador",
@@ -67743,20 +67719,7 @@
       {
         "country": "OSCE",
         "url": "https://www.osce.org/permanent-council",
-        "diplomats": [
-          {
-            "name": "The OSCE’s",
-            "title": "presenting the States under the leadership of an Ambassador.",
-            "role": "ambassador",
-            "represented_country": null,
-            "start_date": null,
-            "end_date": null,
-            "data_source": "web_scrape",
-            "source_url": "https://www.osce.org/permanent-council",
-            "email": null,
-            "phone": null
-          }
-        ]
+        "diplomats": []
       },
       {
         "country": "France (réseau de consuls honoraires français à l'étranger)",
@@ -99269,679 +99232,6 @@
         "start_date": null,
         "end_date": null,
         "source_url": "https://au.int/en/prc",
-        "email": null,
-        "phone": null
-      }
-    ],
-    "OSCE (Conseil permanent, Vienne)": [
-      {
-        "name": "Eglantina Gjermeni",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Albania",
-        "delegate_type": "member_state",
-        "start_date": "2022-03-15",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Andranik Hovhannisyan",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Armenia",
-        "delegate_type": "member_state",
-        "start_date": "2024-11-21",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Armen Papikyan",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Armenia",
-        "delegate_type": "member_state",
-        "start_date": "2019-01-17",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Florian Raunig",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Austria",
-        "delegate_type": "member_state",
-        "start_date": "2018-12-10",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Gabriela Sellner",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Austria",
-        "delegate_type": "member_state",
-        "start_date": "2026-10-15",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Kamil Khasiyev",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Azerbaijan",
-        "delegate_type": "member_state",
-        "start_date": "2026-09-08",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Thomas Lambert",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Belgium",
-        "delegate_type": "member_state",
-        "start_date": "2024-08-21",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Danka Savić",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Bosnia and Herzegovina",
-        "delegate_type": "member_state",
-        "start_date": "2023-10-06",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Jugoslav Jovicic",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Bosnia and Herzegovina",
-        "delegate_type": "member_state",
-        "start_date": "2018-10-16",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Siniša Bencu",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Bosnia and Herzegovina",
-        "delegate_type": "member_state",
-        "start_date": "2019-05-09",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Emilia Kraleva",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Bulgaria",
-        "delegate_type": "member_state",
-        "start_date": "2019-09-13",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Ivan Gospodinov",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Bulgaria",
-        "delegate_type": "member_state",
-        "start_date": "2025-11-03",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Véronique Pepin-Hallé",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Canada",
-        "delegate_type": "member_state",
-        "start_date": "2024-08-27",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Andreas Ignatiou",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Cyprus",
-        "delegate_type": "member_state",
-        "start_date": "2023-10-04",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Jan Marian",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Czechia",
-        "delegate_type": "member_state",
-        "start_date": "2026-01-07",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Christian Grønbech-Jensen",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Denmark",
-        "delegate_type": "member_state",
-        "start_date": "2022-08-30",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Kaja Tael",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Estonia",
-        "delegate_type": "member_state",
-        "start_date": "2023-09-11",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Sander Soone",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Estonia",
-        "delegate_type": "member_state",
-        "start_date": "2019-09-12",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Gesa Bräutigam",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Federal Republic of Germany",
-        "delegate_type": "member_state",
-        "start_date": "2019-09-09",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Outi Hyvärinen",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Finland",
-        "delegate_type": "member_state",
-        "start_date": "2026-09-01",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Christine Fages",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "France",
-        "delegate_type": "member_state",
-        "start_date": "2019-09-09",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Fatène Benhabylès-Foeth",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "France",
-        "delegate_type": "member_state",
-        "start_date": "2023-09-01",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Alexander Maisuradze",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Georgia",
-        "delegate_type": "member_state",
-        "start_date": "2025-03-07",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "David Dondua",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Georgia",
-        "delegate_type": "member_state",
-        "start_date": "2018-11-06",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Sabine Stöhr",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Germany",
-        "delegate_type": "member_state",
-        "start_date": "2026-07-06",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Susanne Schütz",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Germany",
-        "delegate_type": "member_state",
-        "start_date": "2023-07-28",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Ferenc Dancs",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Hungary",
-        "delegate_type": "member_state",
-        "start_date": "2023-07-28",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Bryndis Kjartansdottir",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Iceland",
-        "delegate_type": "member_state",
-        "start_date": "2026-09-08",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Helga Hauksdóttir",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Iceland",
-        "delegate_type": "member_state",
-        "start_date": "2023-08-18",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Anne-Marie Callan",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Ireland",
-        "delegate_type": "member_state",
-        "start_date": "2022-01-18",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Brian Flynn",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Ireland",
-        "delegate_type": "member_state",
-        "start_date": "2025-09-03",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Andrea Cascone",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Italy",
-        "delegate_type": "member_state",
-        "start_date": "2024-10-04",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Mukhtar Tileuberdi",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Kazakhstan",
-        "delegate_type": "member_state",
-        "start_date": "2023-08-25",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Yermek Kosherbayev",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Kazakhstan",
-        "delegate_type": "member_state",
-        "start_date": "2026-11-16",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Nurzhana Shaildabekova",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Kyrgyzstan",
-        "delegate_type": "member_state",
-        "start_date": "2025-05-23",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Raimonds Oškalns",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Latvia",
-        "delegate_type": "member_state",
-        "start_date": "2024-08-21",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Kęstutis Kudzmanas",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Lithuania",
-        "delegate_type": "member_state",
-        "start_date": "2026-06-09",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Christine Goy",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Luxembourg",
-        "delegate_type": "member_state",
-        "start_date": "2026-09-11",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Jean Graff",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Luxembourg",
-        "delegate_type": "member_state",
-        "start_date": "2022-08-30",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Natasha Meli Daudey",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Malta",
-        "delegate_type": "member_state",
-        "start_date": "2018-09-18",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Victoria Rosa",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Moldova",
-        "delegate_type": "member_state",
-        "start_date": "2024-09-03",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Mijiddorj Tsengeg",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Mongolia",
-        "delegate_type": "member_state",
-        "start_date": "2022-01-21",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Munkhtur Dorjraa",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Mongolia",
-        "delegate_type": "member_state",
-        "start_date": "2026-06-19",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Mr. Djordje Radulovic",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Montenegro",
-        "delegate_type": "member_state",
-        "start_date": "2024-08-29",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Pajo Avirovikj",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "North Macedonia",
-        "delegate_type": "member_state",
-        "start_date": "2024-01-24",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Ellen Svendsen",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Norway",
-        "delegate_type": "member_state",
-        "start_date": "2024-08-29",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Adam Hałaciński",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Poland",
-        "delegate_type": "member_state",
-        "start_date": "2020-01-23",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Marek Szczygiel",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Poland",
-        "delegate_type": "member_state",
-        "start_date": "2025-05-20",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Pedro Nuno Bártolo",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Portugal",
-        "delegate_type": "member_state",
-        "start_date": "2023-01-17",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Stelian Stoian",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Romania",
-        "delegate_type": "member_state",
-        "start_date": "2022-02-09",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Peter Burian",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Slovakia",
-        "delegate_type": "member_state",
-        "start_date": "2023-07-07",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Cristóbal Ramón Valdés",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Spain",
-        "delegate_type": "member_state",
-        "start_date": "2021-10-04",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Luis Manuel Cuesta Civis",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Spain",
-        "delegate_type": "member_state",
-        "start_date": "2019-04-04",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Anna Olsson Vrang",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Sweden",
-        "delegate_type": "member_state",
-        "start_date": "2022-08-31",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Martin Hagström",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Sweden",
-        "delegate_type": "member_state",
-        "start_date": "2026-09-01",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Raphael Nägeli",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Switzerland",
-        "delegate_type": "member_state",
-        "start_date": "2022-06-09",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Hemra Amannazarov",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Turkmenistan",
-        "delegate_type": "member_state",
-        "start_date": "2022-09-05",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Ms. Zeynep Kiziltan",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Türkiye",
-        "delegate_type": "member_state",
-        "start_date": "2024-12-17",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Yevhenii Tsymbaliuk",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Ukraine",
-        "delegate_type": "member_state",
-        "start_date": "2019-07-03",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Yurii Vitrenko",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Ukraine",
-        "delegate_type": "member_state",
-        "start_date": "2025-02-03",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
-        "email": null,
-        "phone": null
-      },
-      {
-        "name": "Bakhtiyor Ibragimov",
-        "title": "Ambassador and Permanent Representative to the OSCE",
-        "country_source": "Uzbekistan the Republic of Uzbekistan",
-        "delegate_type": "member_state",
-        "start_date": "2023-11-22",
-        "end_date": null,
-        "source_url": "https://www.osce.org/node/108218",
         "email": null,
         "phone": null
       }
