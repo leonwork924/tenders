@@ -1881,5 +1881,20 @@
    "branch": "Memorist USA",
    "link": "https://tenders-rho.vercel.app/?country=US"
   }
+ },
+ {
+  "id": "TENDER:ted:904169-2026",
+  "created": "2026-12-28",
+  "to": [],
+  "subject": "[Tender Radar] Slovenia: Cargo handling and storage services – IZBIRA IZVAJALCEV STORITEV NA TERMINALU ZA AVTOMOBIL (deadline 2027-01-25)",
+  "body": "New tender above the alert threshold (score 17.5).\n\nTitle:     Slovenia – Cargo handling and storage services – IZBIRA IZVAJALCEV STORITEV NA TERMINALU ZA AVTOMOBILE\nBuyer:     LUKA KOPER, pristaniški in logistični sistem, delniška družba\nCountry:   Slovenia\nDeadline:  2027-01-25\nPublished: 2026-12-28\nValue:     not stated\nSource:    ted\nLink:      https://ted.europa.eu/en/notice/-/detail/904169-2026\n\nWhy it scored:\n  mobility(12.0): storage services*T | support(1.5): cargo handling*T~weak, storage*T~weak | cpv(+4.0): cpv:63100000\n\nDescription (start of the notice):\n  Predmet javnega naročila je izvajanje storitev na terminalu naročnika za avtomobile za ladijski del in premiki vozil na terminalu. Predmet javnega naročila je izvajanje storitev na terminalu naročnika za avtomobile za ladijski del in premiki vozil na terminalu.\n\nNo branch listed in Slovenia: tender to be handled centrally.\n\nTEST MODE: this alert goes to Leon only. The branches above are the ones that WOULD be notified.\nAutomatic alert from Tender Radar: please check the notice before acting.",
+  "meta": {
+   "name": "Tender ted:904169-2026",
+   "event": "tender",
+   "location": "Slovenia",
+   "branch": "",
+   "link": "https://ted.europa.eu/en/notice/-/detail/904169-2026",
+   "score": 17.5
+  }
  }
 ]
